@@ -633,6 +633,430 @@ const PHOTO = null; // 예: {src:"photo.jpg", caption:"한 줄 설명", date:"20
 /* ===== DAYS: 날짜별 콘텐츠. 최신 날짜가 맨 앞. 매일 새 객체를 맨 앞에 추가하고 14일치만 유지. ===== */
 const DAYS = [
  {
+  "date": "2026-11-30",
+  "quote": {
+   "ko": "하지만 어제로 돌아가 봐야 소용없어요. 그때의 나는 지금과 다른 사람이었으니까요.",
+   "en": "…but it’s no use going back to yesterday, because I was a different person then.",
+   "by": "루이스 캐럴, 『이상한 나라의 앨리스』 (1865)",
+   "pick": {
+    "kind": "책",
+    "title": "엘리너 올리펀트는 괜찮아 (Eleanor Oliphant Is Completely Fine, 2017) · 게일 허니먼",
+    "gist": "스코틀랜드 글래스고의 한 그래픽 디자인 회사에서 경리로 일하는 스물아홉 살 엘리너 올리펀트는 점심시간마다 신문 십자말풀이를 풀고, 친구 없이 주말을 혼자 보내면서도 스스로를 ‘완전히 괜찮다’고 여깁니다. 어느 저녁 새로 온 동료 레이먼드와 함께 퇴근하다 길에서 쓰러진 노인 새미를 돕게 되면서, 단단히 닫혀 있던 그녀의 하루에 조금씩 다른 사람들이 들어옵니다. 게일 허니먼의 첫 소설인 이 책은, 사람이 어제와 다른 사람이 되어 가는 일이 얼마나 느리고 서툴면서도 따뜻할 수 있는지를 서두르지 않고 들려줍니다.",
+    "after": "어제의 나에게 머물지 않아도 된다면, 11월의 마지막 날인 오늘은 조금 다른 나로 하루를 시작해 봐도 좋겠지요."
+   }
+  },
+  "english": {
+   "title": "미용실에서 원하는 머리 설명하기",
+   "titleEn": "Explaining the Haircut You Want at the Salon",
+   "situation": "A가 단골 미용실에 예약하고 왔어요. 너무 짧지 않게 조금 바꿔 보고 싶다고 미용사 B에게 설명해요.",
+   "lines": [
+    [
+     "B",
+     "Hi! Come on in and have a seat. So, what are we doing today?",
+     "안녕하세요! 들어와서 앉으세요. 자, 오늘은 어떻게 해 드릴까요?"
+    ],
+    [
+     "A",
+     "I'm thinking of going a little shorter, but nothing too drastic.",
+     "조금 짧게 할까 하는데, 너무 확 바뀌는 건 싫어요."
+    ],
+    [
+     "B",
+     "Got it. Just a trim, or do you want to change things up a bit?",
+     "알겠어요. 그냥 다듬기만 할까요, 아니면 분위기를 좀 바꿔 볼까요?"
+    ],
+    [
+     "A",
+     "Let's change things up. Could you take about two inches off and add some layers?",
+     "좀 바꿔 보죠. 5센티 정도 자르고 층을 좀 내 주실 수 있어요?"
+    ],
+    [
+     "B",
+     "Sure. Do you usually blow-dry it, or just let it air-dry?",
+     "그럼요. 평소에 드라이하세요, 아니면 그냥 자연 건조하세요?"
+    ],
+    [
+     "A",
+     "Honestly, I'm pretty low-maintenance. I wash it and go.",
+     "솔직히 손 많이 가는 건 못 해요. 감고 그냥 나가요."
+    ],
+    [
+     "B",
+     "Then I'll keep the layers soft so it's easy to style.",
+     "그럼 손질하기 쉽게 층을 부드럽게 넣어 드릴게요."
+    ],
+    [
+     "A",
+     "Perfect. And could you leave the front long enough to tuck behind my ears?",
+     "좋아요. 그리고 앞머리는 귀 뒤로 넘길 수 있을 만큼 길게 남겨 주실래요?"
+    ],
+    [
+     "B",
+     "You got it. Just let me know if it starts looking too short.",
+     "그렇게 할게요. 너무 짧아 보이기 시작하면 바로 말씀해 주세요."
+    ],
+    [
+     "A",
+     "Will do. I'm a little nervous, but I'm in good hands.",
+     "그럴게요. 좀 떨리지만, 믿고 맡길게요."
+    ]
+   ],
+   "expressions": [
+    {
+     "en": "nothing too drastic",
+     "ko": "‘너무 확 바뀌는 건 말고’. drastic은 ‘극단적인, 과감한’이라는 뜻이라, 변화는 원하지만 지나친 건 싫다고 선을 그을 때 써요.",
+     "eg": "I want to repaint the living room, but nothing too drastic."
+    },
+    {
+     "en": "change things up",
+     "ko": "‘(늘 하던 것에서) 변화를 좀 주다’. 머리 모양, 일상, 메뉴처럼 익숙한 것을 살짝 바꿔 보고 싶을 때 자주 써요.",
+     "eg": "We always order pizza on Fridays. Let's change things up tonight."
+    },
+    {
+     "en": "take (an amount) off",
+     "ko": "‘(길이를) ~만큼 잘라 내다’. 미용실에서 Take an inch off.처럼 자를 길이를 말할 때 써요. 옷 수선에서 길이를 줄일 때도 써요.",
+     "eg": "Could you take just half an inch off the ends?"
+    },
+    {
+     "en": "low-maintenance",
+     "ko": "‘손이 많이 안 가는, 관리가 쉬운’. 머리, 식물, 반려동물은 물론 성격이 까다롭지 않은 사람을 말할 때도 써요. 반대는 high-maintenance예요.",
+     "eg": "I want a plant that's low-maintenance because I travel a lot."
+    },
+    {
+     "en": "be in good hands",
+     "ko": "‘믿을 만한 사람에게 맡겨져 있다’. 상대의 실력을 믿는다고 말하거나, 걱정하는 사람을 안심시킬 때 써요.",
+     "eg": "Don't worry about your dog while you're away. He's in good hands."
+    }
+   ],
+   "pattern": {
+    "en": "I'm thinking of ~ing.",
+    "ko": "‘~할까 생각 중이에요’. 아직 확실히 정하지 않은 계획을 부드럽게 꺼낼 때 써요. 대화의 ‘I'm thinking of going a little shorter’처럼 of 뒤에 동사 -ing를 붙여요.",
+    "examples": [
+     [
+      "I'm thinking of <b>signing up</b> for a <b>yoga</b> class.",
+      "요가 수업에 등록할까 생각 중이야."
+     ],
+     [
+      "We're thinking of <b>driving</b> to the <b>beach</b> this weekend.",
+      "이번 주말에 바닷가에 차로 갈까 생각 중이야."
+     ],
+     [
+      "I'm thinking of <b>getting</b> a <b>puppy</b>.",
+      "강아지를 한 마리 들일까 생각 중이야."
+     ]
+    ]
+   }
+  },
+  "news": [
+   {
+    "region": "말레이시아",
+    "tag": "교통",
+    "icon": "bus",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M8 20h36q16 0 20 18v6H8z\"/><rect x=\"6\" y=\"45\" width=\"60\" height=\"7\" rx=\"1.5\"/></g><g stroke=\"#2F3B45\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"46\" width=\"60\" height=\"6\" rx=\"1.5\" fill=\"#9AA6AE\"/><path d=\"M8 20h36q16 0 20 18v6H8z\" fill=\"#FBF7EF\"/><path d=\"M8 34h55.4l.6 4v6H8z\" fill=\"#2F6B5A\"/><rect x=\"12\" y=\"24\" width=\"8\" height=\"7\" rx=\"1.5\" fill=\"#A9D9EC\"/><rect x=\"23\" y=\"24\" width=\"8\" height=\"7\" rx=\"1.5\" fill=\"#A9D9EC\"/><rect x=\"34\" y=\"24\" width=\"8\" height=\"7\" rx=\"1.5\" fill=\"#A9D9EC\"/><path d=\"M46 24h3q7 0 10 8H46z\" fill=\"#A9D9EC\"/></g><path d=\"M9 37.5h54\" stroke=\"#F2CF6B\" stroke-width=\"1.6\"/><path d=\"M13 26.5q2-1.6 4-1.6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><g fill=\"#3B3B38\" stroke=\"#2F3B45\" stroke-width=\"1\"><circle cx=\"18\" cy=\"45\" r=\"3\"/><circle cx=\"29\" cy=\"45\" r=\"3\"/><circle cx=\"45\" cy=\"45\" r=\"3\"/><circle cx=\"55\" cy=\"45\" r=\"3\"/></g><circle cx=\"60.5\" cy=\"40.5\" r=\"1.7\" fill=\"#F7D36B\" stroke=\"#2F3B45\" stroke-width=\".8\"/><path d=\"M10 50h52\" stroke=\"#6E7B84\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>"
+    },
+    "title": "ECRL, 12월 12일부터 곰박~코타바루 4시간",
+    "titleEn": "ECRL Promises a Four-Hour Gombak to Kota Bharu Ride From December 12",
+    "lead": "동해안철도(ECRL)가 12월 12일 여객 운행을 시작하면 셀랑고르 곰박 통합교통터미널에서 클란탄 코타바루까지 약 4시간이면 간다고 말레이메일이 베르나마를 인용해 전했어요. 차로는 교통 상황에 따라 7시간 넘게 걸리곤 하는 길이에요.",
+    "pts": [
+     "11월 26일 언론 시승에서 오전 7시에 곰박을 떠난 열차가 오전 11시에 코타바루역에 닿았어요",
+     "최고 운행 속도는 시속 160km이고, 화장실, 기도실, 카페테리아가 있으며 좌석마다 전원 콘센트와 접이식 테이블이 있어요",
+     "665km 노선이 클란탄, 트렝가누, 파항을 지나 셀랑고르로 이어져요"
+    ],
+    "info": [
+     [
+      "운행",
+      "12월 12일부터 여객 운행"
+     ],
+     [
+      "구간",
+      "곰박 통합교통터미널 ~ 코타바루"
+     ]
+    ],
+    "src": "Malay Mail (Bernama) · 11.29",
+    "url": "https://www.malaymail.com/news/malaysia/2026/11/29/goodbye-seven-hour-drive-ecrl-promises-four-hour-gombakkota-bharu-ride-from-dec-12/245082"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "유산 · 고고학",
+    "icon": "art",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"30\" cy=\"28\" r=\"15\"/><path d=\"M7 49q1-7 10-7h36q8 0 10 7z\"/><ellipse cx=\"57\" cy=\"40\" rx=\"7\" ry=\"6\"/><path d=\"M54 36l-3-11M60 36l3-11\"/></g><path d=\"M54 36l-3-11M60 36l3-11\" stroke=\"#4A2E1A\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"51\" cy=\"25\" r=\"2\" fill=\"#D9B58A\" stroke=\"#4A2E1A\" stroke-width=\"1.1\"/><circle cx=\"63\" cy=\"25\" r=\"2\" fill=\"#D9B58A\" stroke=\"#4A2E1A\" stroke-width=\"1.1\"/><g stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M7 49q1-7 10-7h36q8 0 10 7z\" fill=\"#D9B58A\"/><ellipse cx=\"57\" cy=\"40\" rx=\"7\" ry=\"6\" fill=\"#D9B58A\"/><circle cx=\"30\" cy=\"28\" r=\"15\" fill=\"#C8553D\"/></g><path d=\"M30 28a2.5 2.5 0 1 1 2.5 2.5a6 6 0 1 1-6-6a9.5 9.5 0 1 1-1.5 18.5\" fill=\"none\" stroke=\"#F2CF6B\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"59\" cy=\"39\" r=\"1.3\" fill=\"#1B2321\"/><path d=\"M57 43.5q2 1 4 0\" fill=\"none\" stroke=\"#4A2E1A\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M20 21q3-5 8-6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\" opacity=\".7\"/>"
+    },
+    "title": "석기시대 동굴 사람들도 달팽이를 먹었대요",
+    "titleEn": "Stone Age Cave Dwellers in Negeri Sembilan Ate Snails Too",
+    "lead": "네그리슴빌란 파소 4(Pasoh 4)의 동굴 유적 구아 플랑이(Gua Pelangi)에서 나온 선사시대 유물이 스름반의 ‘야킨 마다니(Yakin Madani)’ 행사장 네그리슴빌란 주립박물관 부스에 전시 중이라고 말레이메일이 베르나마를 인용해 전했어요.",
+    "pts": [
+     "네그리슴빌란의 유일한 고고학 유적이자 말레이시아 남부에서 유일하게 석회암 동굴에 있는 유적이라고 박물관 측은 설명했어요",
+     "2015년부터 국가유산국, 말레이시아 과학대학교(USM)와 함께 발굴했고, 1~3단계 출토품을 전시하며 4단계는 USM이 아직 연구 중이에요",
+     "강 가까이 있는 동굴이라 달팽이가 주요 먹거리였던 것으로 박물관 측은 보고 있고, 달팽이 껍데기는 1만 4,000~9,000년 전 것으로 추정돼요"
+    ],
+    "info": [
+     [
+      "어디",
+      "스름반 야킨 마다니 행사장, 네그리슴빌란 주립박물관 부스"
+     ],
+     [
+      "출토",
+      "토기 조각, 자라 등딱지, 왕도마뱀·비단뱀 뼈 등"
+     ]
+    ],
+    "src": "Malay Mail (Bernama) · 11.29",
+    "url": "https://www.malaymail.com/news/malaysia/2026/11/29/love-escargot-your-stone-age-grandparents-probably-did-too-as-negeri-sembilan-cave-finds-show/245225"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "유산 · 이야기",
+    "icon": "shophouse",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"23\" cy=\"41\" r=\"12\"/><circle cx=\"49\" cy=\"41\" r=\"12\"/><circle cx=\"36\" cy=\"20\" r=\"12\"/></g><g stroke=\"#4A2E1A\" stroke-width=\"1.5\"><circle cx=\"23\" cy=\"41\" r=\"12\" fill=\"#6B3818\"/><circle cx=\"49\" cy=\"41\" r=\"12\" fill=\"#6B3818\"/><circle cx=\"36\" cy=\"20\" r=\"12\" fill=\"#6B3818\"/></g><g fill=\"#C98A4E\" stroke=\"#8C5A3A\" stroke-width=\"1\"><circle cx=\"23\" cy=\"41\" r=\"9\"/><circle cx=\"49\" cy=\"41\" r=\"9\"/><circle cx=\"36\" cy=\"20\" r=\"9\"/></g><g fill=\"none\" stroke=\"#8C5A3A\" stroke-width=\"1\"><circle cx=\"23\" cy=\"41\" r=\"5.6\"/><circle cx=\"49\" cy=\"41\" r=\"5.6\"/><circle cx=\"36\" cy=\"20\" r=\"5.6\"/><circle cx=\"23\" cy=\"41\" r=\"2.4\"/><circle cx=\"49\" cy=\"41\" r=\"2.4\"/><circle cx=\"36\" cy=\"20\" r=\"2.4\"/></g><path d=\"M30 41h-3M53 38l-2 2M36 14v2\" stroke=\"#6B3818\" stroke-width=\"1\" stroke-linecap=\"round\"/>"
+    },
+    "title": "56년 잊혔던 129년 된 철목 사원",
+    "titleEn": "Lost for 56 Years: Sarawak's 129-Year-Old Ironwood Temple",
+    "lead": "쿠칭에서 차로 30분쯤 떨어진 마탕산의 ‘마운트 마탕 스리 마하 마리암만 사원’은 사라왁의 주 나무인 벨리안(보르네오 철목)으로만 지은 129년 된 힌두 사원이라고 말레이메일이 베르나마를 인용해 전했어요.",
+    "pts": [
+     "제2대 백인 라자 찰스 브룩의 커피 농장에서 일하던 사람들이 1897년부터 썼는데, 1912년 농장이 문을 닫으며 56년 동안 버려졌어요",
+     "1968년 비다유-멜라나우 사냥꾼 아비 벵갈리가 뇌우를 피해 들어가면서 다시 알려졌고, 그 뒤 원래 설계와 자재를 살려 복원했어요",
+     "말레이시아에서 유일하게 철목으로만 지은 힌두 사원으로 여겨지고, 산의 물과 태양광 전기를 쓰며 108계단을 올라야 닿아요"
+    ],
+    "info": [
+     [
+      "어디",
+      "사라왁 쿠칭 근처 마탕산"
+     ],
+     [
+      "개방",
+      "매일 오전 8시~정오 기도"
+     ]
+    ],
+    "src": "Malay Mail (Bernama) · 11.28",
+    "url": "https://www.malaymail.com/news/life/2026/11/28/lost-for-56-years-how-a-hunter-rediscovered-sarawaks-129-year-old-ironwood-hindu-temple/245160"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "공예 · 유산",
+    "icon": "art",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M30 7h12v4q-2 1-2 4v7q14 6 14 20q0 13-18 13T18 42q0-14 14-20v-7q0-3-2-4z\"/></g><path d=\"M30 7h12v4q-2 1-2 4v7q14 6 14 20q0 13-18 13T18 42q0-14 14-20v-7q0-3-2-4z\" fill=\"#2B2420\" stroke=\"#1B1410\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><ellipse cx=\"36\" cy=\"8\" rx=\"6\" ry=\"1.8\" fill=\"#4A3A30\" stroke=\"#1B1410\" stroke-width=\"1\"/><g fill=\"none\" stroke=\"#D9A86B\" stroke-width=\"1.3\" stroke-linecap=\"round\"><path d=\"M22 38q14 5 28 0\"/><path d=\"M22 46q14 5 28 0\"/><path d=\"M33 17h6\"/></g><g fill=\"#D9A86B\"><circle cx=\"28\" cy=\"42\" r=\"1.6\"/><circle cx=\"36\" cy=\"43.4\" r=\"1.6\"/><circle cx=\"44\" cy=\"42\" r=\"1.6\"/></g><g fill=\"none\" stroke=\"#D9A86B\" stroke-width=\"1.1\" stroke-linecap=\"round\"><path d=\"M28 42q-2-3 0-5M36 43.4q-2-3 0-5M44 42q-2-3 0-5\"/></g><path d=\"M24 34q2-5 7-8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" opacity=\".55\"/>"
+    },
+    "title": "틀 없이 손으로 빚는 페락의 ‘라부 사용’",
+    "titleEn": "No Moulds Needed: A Perak Potter Keeps Labu Sayong in Shape",
+    "lead": "페락 쿠알라캉사르 사용의 캄풍 크팔라 븐당에서 틀 대신 손으로 박 모양 흙 물병 ‘라부 사용(labu sayong)’을 빚는 몇 안 되는 장인, 마르즈나 술라이만(63) 씨를 말레이메일이 베르나마를 인용해 소개했어요.",
+    "pts": [
+     "빚는 방법은 손으로 집어 빚기, 물레, 틀 세 가지인데, 그녀는 물레를 좋아해 높이 약 4cm 미니어처와 장미 장식도 만들어요",
+     "예전엔 강가의 흙을 자루에 담아 자전거로 날랐고, 지금은 흙을 사서 쓰지만 말리고 빻고 체에 치고 반죽하는 일은 직접 해요",
+     "마을에 남은 장인이 얼마 없어 학교와 대학에서 시연과 워크숍을 열고, 국립박물관 ‘Nostalgia Anak Kampung 2026’에서도 시연했어요"
+    ],
+    "info": [
+     [
+      "어디",
+      "페락 쿠알라캉사르 사용, 캄풍 크팔라 븐당"
+     ],
+     [
+      "장인",
+      "마르즈나 술라이만 (63)"
+     ]
+    ],
+    "src": "Malay Mail (Bernama) · 11.29",
+    "url": "https://www.malaymail.com/news/life/2026/11/29/clay-camaraderie-no-moulds-perak-potter-keeps-labu-sayong-in-shape/245221"
+   },
+   {
+    "region": "세계",
+    "tag": "영국 유학",
+    "icon": "passport",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"8\" y=\"24\" width=\"38\" height=\"16\" rx=\"3\"/><circle cx=\"10\" cy=\"32\" r=\"6\"/><circle cx=\"44\" cy=\"32\" r=\"6\"/><path d=\"M26 38l-3 12 4-2 3 3 1-12z\"/><rect x=\"50\" y=\"10\" width=\"16\" height=\"42\" rx=\"2\"/></g><g stroke=\"#4A2E1A\" stroke-width=\"1.4\" stroke-linejoin=\"round\"><path d=\"M26 38l-3 12 4-2 3 3 1-12z\" fill=\"#C8553D\"/><rect x=\"10\" y=\"26\" width=\"34\" height=\"12\" fill=\"#F4E9D2\"/><circle cx=\"10\" cy=\"32\" r=\"6\" fill=\"#E9DCC0\"/><circle cx=\"44\" cy=\"32\" r=\"6\" fill=\"#E9DCC0\"/></g><g fill=\"none\" stroke=\"#B9A27A\" stroke-width=\"1\"><circle cx=\"10\" cy=\"32\" r=\"3\"/><circle cx=\"44\" cy=\"32\" r=\"3\"/></g><path d=\"M22 26v12\" stroke=\"#C8553D\" stroke-width=\"3\"/><g stroke=\"#2F3B45\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><rect x=\"50\" y=\"10\" width=\"16\" height=\"4\" rx=\"1\" fill=\"#8C5A3A\"/><rect x=\"50\" y=\"48\" width=\"16\" height=\"4\" rx=\"1\" fill=\"#8C5A3A\"/><path d=\"M52 14h12q0 9-6 17q6 8 6 17H52q0-9 6-17q-6-8-6-17z\" fill=\"#DCE8E1\"/></g><path d=\"M54.5 46h7q-1-5-3.5-7q-2.5 2-3.5 7z\" fill=\"#E8B96A\"/><path d=\"M55 19h6q-1 4-3 6q-2-2-3-6z\" fill=\"#E8B96A\"/><path d=\"M58 25v12\" stroke=\"#E8B96A\" stroke-width=\"1\" stroke-dasharray=\"1 1.6\"/>"
+    },
+    "title": "영국 졸업생 비자, 1월 1일부터 18개월로",
+    "titleEn": "UK Graduate Visa Drops to 18 Months for Applications From January 1, 2027",
+    "lead": "영국 정부 안내 사이트 GOV.UK가 졸업생 비자(Graduate visa)를 2026년 12월 31일까지 신청하면 2년, 2027년 1월 1일부터 신청하면 18개월 동안 받는다고 안내하고 있어요. 영국에서 학생비자로 학위 과정을 마치는 학생과 학부모에게 해당돼요.",
+    "pts": [
+     "박사(PhD) 등 박사 학위 소지자는 신청 날짜와 상관없이 3년이에요",
+     "영국 안에서, 학생비자(Student 또는 Tier 4)가 끝나기 전에 신청해야 하고, 학교가 과정 수료를 내무부에 알린 뒤면 졸업식 전에도 신청할 수 있어요",
+     "비자 기간은 신청이 승인된 날부터 시작되고, 졸업생 비자는 연장할 수 없어요"
+    ],
+    "info": [
+     [
+      "시행",
+      "2027년 1월 1일 신청분부터 18개월"
+     ],
+     [
+      "대상",
+      "영국 학생비자로 학위 등 해당 과정을 마친 졸업생"
+     ],
+     [
+      "확인",
+      "GOV.UK 공식 안내"
+     ]
+    ],
+    "src": "GOV.UK 공식 안내",
+    "url": "https://www.gov.uk/graduate-visa"
+   },
+   {
+    "region": "세계",
+    "tag": "동물 · 이야기",
+    "icon": "turtle",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"21\" cy=\"17\" r=\"6.5\"/><circle cx=\"51\" cy=\"17\" r=\"6.5\"/><ellipse cx=\"36\" cy=\"34\" rx=\"23\" ry=\"21\"/></g><g stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><circle cx=\"21\" cy=\"17\" r=\"6.5\" fill=\"#E8A845\"/><circle cx=\"51\" cy=\"17\" r=\"6.5\" fill=\"#E8A845\"/><ellipse cx=\"36\" cy=\"34\" rx=\"23\" ry=\"21\" fill=\"#F2BD5C\"/></g><circle cx=\"21\" cy=\"17\" r=\"3\" fill=\"#F5E4BA\"/><circle cx=\"51\" cy=\"17\" r=\"3\" fill=\"#F5E4BA\"/><ellipse cx=\"36\" cy=\"44\" rx=\"13\" ry=\"9\" fill=\"#FBF3E0\" stroke=\"#4A2E1A\" stroke-width=\"1.2\"/><g fill=\"none\" stroke=\"#5A3A1A\" stroke-width=\"1.4\"><circle cx=\"19\" cy=\"32\" r=\"2.2\"/><circle cx=\"53\" cy=\"32\" r=\"2.2\"/><circle cx=\"30\" cy=\"20\" r=\"2\"/><circle cx=\"42\" cy=\"20\" r=\"2\"/><circle cx=\"36\" cy=\"17\" r=\"1.8\"/></g><g fill=\"#5A3A1A\"><circle cx=\"24\" cy=\"24\" r=\"1.6\"/><circle cx=\"48\" cy=\"24\" r=\"1.6\"/><circle cx=\"17\" cy=\"42\" r=\"1.4\"/><circle cx=\"55\" cy=\"42\" r=\"1.4\"/></g><circle cx=\"28\" cy=\"32\" r=\"2.4\" fill=\"#1B2321\"/><circle cx=\"44\" cy=\"32\" r=\"2.4\" fill=\"#1B2321\"/><circle cx=\"28.8\" cy=\"31.2\" r=\".8\" fill=\"#fff\"/><circle cx=\"44.8\" cy=\"31.2\" r=\".8\" fill=\"#fff\"/><path d=\"M33 39h6l-3 3.4z\" fill=\"#C8553D\" stroke=\"#4A2E1A\" stroke-width=\"1\" stroke-linejoin=\"round\"/><path d=\"M36 42.4v2.4M36 44.8q-3 2.6-5.6 .8M36 44.8q3 2.6 5.6 .8\" fill=\"none\" stroke=\"#4A2E1A\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><g fill=\"#5A3A1A\"><circle cx=\"29\" cy=\"47\" r=\".7\"/><circle cx=\"31\" cy=\"48.6\" r=\".7\"/><circle cx=\"43\" cy=\"47\" r=\".7\"/><circle cx=\"41\" cy=\"48.6\" r=\".7\"/></g>"
+    },
+    "title": "뱃살은 그대로, 할아버지 표범 판바오바오",
+    "titleEn": "China Zoo Lets Viral Leopard Pan Baobao Keep His Curves",
+    "lead": "중국 쓰촨성 판즈화 공원 동물원의 배 나온 표범 판바오바오(18~19살로 추정)가 이제 다이어트를 하지 않아도 된다고 말레이메일이 AFP를 인용해 전했어요.",
+    "pts": [
+     "2024년 초 영화 『주토피아』의 통통한 치타 경관을 닮았다며 영상이 퍼졌고, 인기로 방문객이 늘자 동물원은 우리를 넓히고 다이어트를 시켰어요",
+     "동물원 직원은 AFP와의 통화에서 이제 나이가 많아 살을 빼기 어렵고, 체중 감량보다 건강과 삶의 질이 먼저라고 했어요",
+     "수의사가 짠 식단대로 하루에 소고기 약 1파운드와 닭고기를 조금 먹고, 사육 표범은 20년 넘게 살 수 있대요"
+    ],
+    "info": [
+     [
+      "어디",
+      "중국 쓰촨성 판즈화 공원 동물원"
+     ],
+     [
+      "전한 곳",
+      "AFP"
+     ]
+    ],
+    "src": "Malay Mail (AFP) · 11.29",
+    "url": "https://www.malaymail.com/news/life/2026/11/29/age-before-abs-china-zoo-lets-viral-leopard-pan-baobao-keep-his-curves/245189"
+   }
+  ],
+  "trend": {
+   "title": "118 몰에 소고 5호점, 브랜드 250개",
+   "titleEn": "Sogo Opens Its Fifth Malaysian Store as 118 Mall's Anchor Tenant",
+   "asOf": "2026년 11월 20일 보도 기준",
+   "body": "백화점 소고(Sogo)가 쿠알라룸푸르 므르데카 118 단지의 118 몰에 말레이시아 다섯 번째 매장 ‘소고118(Sogo118)’을 열었다고 더 스타가 보도했습니다. 이 매장은 118 몰의 핵심 임차인으로, 두 층 7만 제곱피트에 브랜드 약 250개가 들어섰습니다.",
+   "points": [
+    "1층에는 화장품, 향수, 시계, 신발, 가방, 생활용품이, 2층에는 남녀·아동 패션과 장난감이 자리합니다.",
+    "말레이시아 브랜드 전용 공간 ‘더 홈그로운 에딧(The Homegrown Edit)’에는 Chantek Batek, Loka Made, Kamar Seri by Grand Atelier 등이 들어갔습니다.",
+    "한국 브랜드 스탠드오일(Stand Oil)이 이곳에 말레이시아 첫 백화점 매장을 열었고, KN Key Ng와 Champion은 클랑밸리 백화점에 처음 입점했습니다.",
+    "숀 총(Shaun Chong) 소고 그룹 CEO는 이 콘셉트의 매장을 몇 곳 더 열고 싶다고 말했습니다."
+   ],
+   "src": [
+    [
+     "The Star (2026.11.20)",
+     "https://www.thestar.com.my/metro/metro-news/2026/11/20/new-all-round-shopping-hub-in-kl"
+    ]
+   ]
+  },
+  "life": {
+   "title": "나시 칸다르와 ‘반지르’, 알고 먹으면 더 맛있어요",
+   "titleEn": "Nasi Kandar and Banjir: Getting to Know the Penang Rice Plate",
+   "intro": "밥 위에 여러 커리를 끼얹어 먹는 나시 칸다르(nasi kandar)는 페낭에서 시작된 말레이시아의 대표 밥 요리입니다. 이름과 유래, 그리고 ‘반지르’라는 말 하나만 알아 두면 진열대 앞에서 한결 여유로워집니다.",
+   "tips": [
+    [
+     "이름은 ‘어깨에 멘 밥’",
+     "nasi는 말레이어로 밥이고, kandar는 행상들이 밥과 반찬을 어깨에 메고 다니던 장대에서 온 말로 설명됩니다."
+    ],
+    [
+     "페낭 부두에서 시작",
+     "1900년대 초 인도계 무슬림 행상들이 조지타운 웰드 키(Weld Quay)의 부두 노동자들에게 커리와 밥을 팔던 데서 시작됐고, 1907년 레부 캠벨의 나무 아래에서 출발한 하미디야(Hameediyah)가 페낭에서 가장 오래된 나시 칸다르 식당으로 꼽힙니다."
+    ],
+    [
+     "‘반지르’는 커리 섞어 붓기",
+     "여러 커리 국물을 섞어 밥 위에 바로 끼얹는 것을 말레이어로 ‘물에 잠겼다’는 뜻의 반지르(banjir)라고 하며, 밥에 여러 가지 맛이 배어듭니다."
+    ],
+    [
+     "곁들이는 반찬",
+     "프라이드치킨(ayam goreng), 소고기·양고기 커리, 튀긴 생선 알과 새우, 오징어, 가지, 오크라, 여주 같은 반찬이 대표적이고, 요즘은 커리와 반찬이 수십 가지인 곳도 있습니다."
+    ],
+    [
+     "무슬림 식당과 ‘바나나 잎 식당’",
+     "나시 칸다르는 주로 무슬림이 운영하는 식당과 연결되고, 비무슬림이 운영하는 비슷한 식당은 보통 ‘바나나 잎 식당’이나 ‘커리 하우스’라고 부릅니다."
+    ]
+   ],
+   "src": [
+    [
+     "Wikipedia: Nasi kandar",
+     "https://en.wikipedia.org/wiki/Nasi_kandar"
+    ]
+   ]
+  },
+  "music": {
+   "title": "Manic Monday",
+   "artist": "뱅글스 (The Bangles)",
+   "year": "1985",
+   "mood": "11월의 마지막 월요일 아침에",
+   "why": "반짝이는 기타와 겹겹이 쌓인 화음이 경쾌하게 흐르는 팝 록 곡으로, 프린스가 ‘크리스토퍼’라는 가명으로 써 준 노래입니다. 1985년 12월 싱글로 나와 이듬해 앨범 『Different Light』에 실렸고 미국과 영국 차트에서 모두 2위까지 올랐으니, 알람이 야속한 월요일 출근길에 들어 보세요.",
+   "query": "The Bangles Manic Monday"
+  },
+  "shows": {
+   "intro": "쿠알라룸푸르와 클랑밸리에서 지금 볼 수 있거나 곧 열리는 전시와 공연입니다.",
+   "items": [
+    {
+     "kind": "전시",
+     "title": "쉬자웨이: 시간이 흐를수록 늘 모호한 (Chia-Wei Hsu: Always Ambiguous With the Passage of Time)",
+     "when": "11월 22일 개막",
+     "where": "일함 갤러리 (ILHAM Gallery) 3층, 쿠알라룸푸르",
+     "memo": "대만 작가 쉬자웨이가 영상, 가상현실, 3D 프린팅, 인터랙티브 AI, 드론 영상 등으로 동남아시아와 대만의 역사와 일상, 생태, 시간을 다룬 작품을 선보입니다.",
+     "url": "https://ilhamgallery.com/exhibitions/chiaweihsu/"
+    },
+    {
+     "kind": "음악",
+     "title": "테카 2026: 소프트 시그널스 (TEKKA 2026: Soft Signals)",
+     "when": "12월 4~6일 오후 8시",
+     "where": "KLPac 펜타스 2 (Pentas 2)",
+     "memo": "RHIZO와 klpac이 함께 여는 두 번째 시청각 축제로, 실험 음악과 소리, 영상이 어우러진 라이브 공연에 워크숍과 아티스트 토크가 이어지며 13세 이상에게 권합니다.",
+     "url": "https://www.klpac.org/shows/tekka-2026-soft-signals/"
+    },
+    {
+     "kind": "클래식",
+     "title": "코랄 스펙태큘러 (A Chorale Spectacular)",
+     "when": "12월 5일(토) 오후 8시",
+     "where": "데완 필하모닉 페트로나스 (Dewan Filharmonik PETRONAS)",
+     "memo": "말레이시아 필하모닉 오케스트라와 쿠알라룸푸르 시티 오페라 합창단이 히로카미 준이치의 지휘로 바그너, 베르디, 비제, 모차르트 등의 오페라 합창곡과 관현악곡을 들려줍니다.",
+     "url": "https://www.mpo.com.my/season-2026/a-chorale-spectacular"
+    },
+    {
+     "kind": "콘서트",
+     "title": "얼티밋 뮤직 크롤 II (Ultimate Music Crawl II with The klpac Symphonic Band)",
+     "when": "12월 5일(토) 오후 8시 30분, 6일(일) 오후 3시",
+     "where": "KLPac 펜타스 1 (Pentas 1)",
+     "memo": "klpac 심포닉 밴드가 음악감독 셰릴 마의 지휘로 포크 댄스, 행진곡, 재즈와 스윙, 1980년대풍 시티팝을 넘나드는 90분(휴식 15분 포함) 공연으로, 5세 이상에게 권합니다.",
+     "url": "https://www.klpac.org/shows/ultimate-music-crawl-ii/"
+    },
+    {
+     "kind": "무용",
+     "title": "댄스박스 12월 (Dancebox December 2026)",
+     "when": "12월 12일(토) 오후 3시",
+     "where": "KLPac 펜타스 2 (Pentas 2)",
+     "memo": "마이댄스 얼라이언스와 액터스 스튜디오가 선보이는 70분 공연으로, 중견 무용가의 실험작과 신진 무용가의 새 작품을 한 무대에 모았습니다.",
+     "url": "https://www.klpac.org/shows/dancebox-december-2026/"
+    },
+    {
+     "kind": "영화 콘서트",
+     "title": "나 홀로 집에 인 콘서트 (Home Alone in Concert)",
+     "when": "12월 12일(토) 오후 8시",
+     "where": "데완 필하모닉 페트로나스 (Dewan Filharmonik PETRONAS)",
+     "memo": "1990년 영화 『나 홀로 집에』를 상영하며 말레이시아 필하모닉 오케스트라가 제라드 살롱가의 지휘로 존 윌리엄스의 음악을 화면에 맞춰 라이브로 연주하고, 영 코랄 아카데미 합창단이 함께합니다.",
+     "url": "https://www.mpo.com.my/season-2026/home-alone-in-concert"
+    }
+   ]
+  },
+  "fact": {
+   "title": "1872년 11월 30일, 첫 축구 국가대항전이 열리다",
+   "titleEn": "November 30, 1872: Scotland and England Play the First Official International Football Match",
+   "body": "1872년 11월 30일, 스코틀랜드와 잉글랜드가 글래스고 파틱의 해밀턴 크레센트에서 축구 경기를 치렀습니다. FIFA가 공식 인정하는 첫 국가대항전으로, 성 앤드루의 날에 열렸고 0-0으로 비겼습니다.",
+   "more": [
+    "관중은 4,000명이었고, 입장료는 같은 해 FA컵 결승과 같은 1실링이었습니다.",
+    "스코틀랜드 축구협회가 아직 없던 때라, 잉글랜드의 찰스 앨콕이 낸 도전을 스코틀랜드 최고 클럽 퀸스 파크가 받아들였고 스코틀랜드 선수 11명이 모두 퀸스 파크 소속이었습니다.",
+    "경기는 오후 2시에 시작할 예정이었지만 20분 늦게 시작됐습니다."
+   ],
+   "src": [
+    [
+     "Wikipedia: 1872 Scotland v England football match",
+     "https://en.wikipedia.org/wiki/1872_Scotland_v_England_football_match"
+    ]
+   ]
+  }
+ },
+ {
   "date": "2026-11-29",
   "quote": {
    "ko": "친절하고, 너그럽고, 베풀고, 즐거운 때. 긴 한 해의 달력 가운데, 남자고 여자고 모두가 약속이라도 한 듯 꼭꼭 닫아 두었던 마음을 활짝 여는 것처럼 보이는, 내가 아는 유일한 때랍니다.",
@@ -2802,449 +3226,6 @@ const DAYS = [
     [
      "Wikipedia: The Mousetrap",
      "https://en.wikipedia.org/wiki/The_Mousetrap"
-    ]
-   ]
-  }
- },
- {
-  "date": "2026-11-24",
-  "quote": {
-   "ko": "“남을 비판하고 싶어질 때면 언제든, 세상 사람 모두가 너처럼 좋은 조건을 누리며 살아온 건 아니라는 걸 기억하렴.” 아버지는 내게 그렇게 말씀하셨다.",
-   "en": "“Whenever you feel like criticizing any one,” he told me, “just remember that all the people in this world haven't had the advantages that you've had.”",
-   "by": "F. 스콧 피츠제럴드, 『위대한 개츠비』 (1925)",
-   "pick": {
-    "kind": "책",
-    "title": "원더 (Wonder, 2012) · R. J. 팔라시오",
-    "gist": "뉴욕 맨해튼 북부에 사는 열 살 소년 어기 풀먼은 트리처 콜린스 증후군으로 얼굴이 남들과 다르게 생겼고, 이제 비처 프렙(Beecher Prep)에서 5학년을 시작합니다. 낯선 시선이 쏟아지는 교실에서 처음 다정하게 다가온 샬럿, 그리고 잭 윌과 서머를 만나며 한 해를 보내는 동안, 소설은 다른 사람이 지나온 사정을 다 알 수 없을 때 우리가 고를 수 있는 것이 결국 친절이라는 걸 서두르지 않고 들려줍니다.",
-    "after": "남을 판단하기 전에 그 사람이 지나온 길을 떠올려 보라는 오늘의 문장처럼, 오늘은 누군가에게 한 번 더 너그러워져 보세요."
-   }
-  },
-  "english": {
-   "title": "옷 가게에서 작은 스웨터 교환하기",
-   "titleEn": "Exchanging a Sweater That Doesn't Fit",
-   "situation": "A가 지난주에 산 스웨터가 어깨가 너무 끼어서, 영수증을 들고 옷 가게에 다시 왔어요. 점원 B에게 교환이 되는지 물어봐요.",
-   "lines": [
-    [
-     "B",
-     "Hi there! Can I help you find anything?",
-     "안녕하세요! 뭐 찾으시는 거 도와드릴까요?"
-    ],
-    [
-     "A",
-     "Actually, I picked up this sweater last week, but it's way too snug in the shoulders.",
-     "실은 지난주에 이 스웨터를 샀는데, 어깨가 너무 꽉 껴요."
-    ],
-    [
-     "B",
-     "Oh, no. Did you want to swap it for a bigger size or just return it?",
-     "어머, 저런. 큰 사이즈로 바꾸실래요, 아니면 그냥 환불하실래요?"
-    ],
-    [
-     "A",
-     "An exchange, if possible. I'm kind of obsessed with the color.",
-     "되면 교환하고 싶어요. 색깔이 너무 마음에 들어서요."
-    ],
-    [
-     "B",
-     "Totally get it. Let me check if we have a medium in the back. Do you have your receipt?",
-     "완전 이해해요. 창고에 미디엄 있는지 볼게요. 영수증 있으세요?"
-    ],
-    [
-     "A",
-     "Right here. Sorry, I hope it's not a hassle.",
-     "여기요. 번거롭게 해 드린 건 아니면 좋겠네요."
-    ],
-    [
-     "B",
-     "Not at all. Hmm, looks like we're out of medium in this color, but I can order one for you.",
-     "전혀요. 음, 이 색은 미디엄이 다 나갔네요. 그래도 주문해 드릴 수 있어요."
-    ],
-    [
-     "A",
-     "How long would that take?",
-     "얼마나 걸릴까요?"
-    ],
-    [
-     "B",
-     "Usually three to five business days. Or I can give you store credit if you'd like to shop around.",
-     "보통 영업일로 3~5일이요. 아니면 좀 둘러보고 싶으시면 스토어 크레딧으로 드릴게요."
-    ],
-    [
-     "A",
-     "Let's go ahead and order it. I'm in no rush.",
-     "그냥 주문해 주세요. 급할 거 없어요."
-    ]
-   ],
-   "expressions": [
-    {
-     "en": "pick up (something)",
-     "ko": "‘(물건을) 사다’. buy보다 가볍게, 지나가는 길에 하나 샀다는 느낌으로 자주 써요. 사람을 데리러 가거나 맡긴 물건을 찾아온다는 뜻도 있으니 문맥을 함께 보세요.",
-     "eg": "I picked up some bread on the way home."
-    },
-    {
-     "en": "snug",
-     "ko": "‘(옷이) 꼭 끼는, 딱 붙는’. 아늑하다는 좋은 뜻도 있지만 옷에 쓰면 꽉 낀다는 뜻일 때가 많아요. too snug이면 ‘너무 끼는’이에요.",
-     "eg": "These jeans feel a little snug after Thanksgiving dinner."
-    },
-    {
-     "en": "swap (A) for (B)",
-     "ko": "‘A를 B로 바꾸다’. exchange보다 캐주얼한 말로, 물건이나 메뉴, 자리를 맞바꿀 때 두루 써요.",
-     "eg": "Can I swap the fries for a side salad?"
-    },
-    {
-     "en": "a hassle",
-     "ko": "‘번거로운 일, 귀찮은 일’. 부탁할 때 I hope it's not a hassle(번거롭지 않으면 좋겠어요), 받는 쪽은 It's no hassle(별일 아니에요)처럼 자주 주고받아요.",
-     "eg": "Finding parking downtown is such a hassle."
-    },
-    {
-     "en": "shop around",
-     "ko": "‘(여러 가게를) 둘러보며 비교하다’. 바로 사지 않고 가격이나 물건을 비교해 볼 때 써요.",
-     "eg": "We shopped around for a while before we bought a new couch."
-    }
-   ],
-   "pattern": {
-    "en": "Did you want to ~ or ~?",
-    "ko": "‘~하시겠어요, 아니면 ~하시겠어요?’. 과거형 did를 쓰지만 지금 원하는 걸 묻는 말로, Do you want보다 한결 부드럽고 공손하게 들려요. 대화의 ‘Did you want to swap it for a bigger size or just return it?’처럼 가게나 식당에서 점원이 자주 써요.",
-    "examples": [
-     [
-      "Did you want to pay by <b>card</b> or <b>cash</b>?",
-      "카드로 하시겠어요, 아니면 현금으로 하시겠어요?"
-     ],
-     [
-      "Did you want to eat <b>here</b> or take it <b>to go</b>?",
-      "드시고 가시겠어요, 아니면 포장하시겠어요?"
-     ],
-     [
-      "Did you want to sit <b>inside</b> or out on the <b>patio</b>?",
-      "안에 앉으시겠어요, 아니면 테라스에 앉으시겠어요?"
-     ]
-    ]
-   }
-  },
-  "news": [
-   {
-    "region": "말레이시아",
-    "tag": "안전",
-    "important": true,
-    "icon": "news",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"20\" y=\"44\" width=\"32\" height=\"10\" rx=\"2\"/><path d=\"M24 44V30a12 12 0 0 1 24 0v14z\"/><path d=\"M15 22l-6-4M57 22l6-4M13 34H8M59 34h5M36 12V8\"/></g><path d=\"M15 22l-6-4M57 22l6-4M13 34H8M59 34h5M36 12V8\" stroke=\"#F2A33A\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><g stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M24 44V30a12 12 0 0 1 24 0v14z\" fill=\"#D9412B\"/><rect x=\"20\" y=\"44\" width=\"32\" height=\"10\" rx=\"2\" fill=\"#3B3B38\"/></g><path d=\"M29 31a7 7 0 0 1 6-7\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".8\"/><rect x=\"30\" y=\"36\" width=\"12\" height=\"5\" rx=\"1.5\" fill=\"#F7D36B\" stroke=\"#4A2E1A\" stroke-width=\"1.2\"/><circle cx=\"27\" cy=\"49\" r=\"1.4\" fill=\"#9AA6AE\"/><circle cx=\"45\" cy=\"49\" r=\"1.4\" fill=\"#9AA6AE\"/>"
-    },
-    "title": "29일 오전 10시 10분, 전국 ‘MySiren’ 경보 시험",
-    "titleEn": "MySiren Nationwide Alert Test Set for 10.10am on November 29",
-    "lead": "새 국가 조기경보 체계 ‘MySiren’이 11월 23일 국회에서 출범했고, 11월 29일 오전 10시 10분에 전국 시험을 한다고 말레이메일이 베르나마를 인용해 전했어요. 말레이시아에서 휴대폰을 쓰는 분이라면 알아 두세요.",
-    "pts": [
-     "앱 설치나 등록 없이 기지국 범위 안의 호환 휴대폰에 같은 경보가 한꺼번에 오고, 휴대폰의 정보를 가져가지 않으며 요금도 없어요",
-     "받으려면 OS를 최신으로(최소 iOS 27.2, 안드로이드 12, 화웨이 EMUI 16) 올리고 ‘Government Alerts’나 ‘Wireless Emergency Alerts(WEA)’를 켜 두라고 해요",
-     "지금은 홍수, 산사태 같은 자연재해 경보에 쓰이고, 앞으로 화재와 실종 아동 경보 등도 더할 계획이에요"
-    ],
-    "info": [
-     [
-      "시험",
-      "11월 29일(일) 오전 10시 10분"
-     ],
-     [
-      "수신",
-      "기기 호환성, 설정, 4G·5G 신호에 따라 달라요"
-     ],
-     [
-      "안내",
-      "www.mcmc.gov.my/mysiren"
-     ]
-    ],
-    "src": "Malay Mail (Bernama) · 11.23",
-    "url": "https://www.malaymail.com/news/malaysia/2026/11/23/no-app-no-personal-data-fahmi-says-mysiren-alerts-go-straight-to-phones/244453"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "공연",
-    "icon": "music",
-    "art": {
-     "vb": "0 0 66 92",
-     "tall": true,
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"30\" y=\"10\" width=\"6\" height=\"54\"/><path d=\"M29 5h8l-1 11h-6z\"/><rect x=\"17\" y=\"58\" width=\"32\" height=\"26\" rx=\"9\"/><path d=\"M26 11h-5M40 11h5M26 17h-5\"/></g><path d=\"M26 11h-5M40 11h5M26 17h-5\" stroke=\"#4A2E1A\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M26 11h-5M40 11h5M26 17h-5\" stroke=\"#E8B96A\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><g stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"10\" width=\"6\" height=\"54\" fill=\"#2B2420\"/><path d=\"M29 5h8l-1 11h-6z\" fill=\"#2B2420\"/><rect x=\"17\" y=\"58\" width=\"32\" height=\"26\" rx=\"9\" fill=\"#C8553D\"/><rect x=\"21\" y=\"62\" width=\"24\" height=\"18\" rx=\"6\" fill=\"#F4E9D2\"/></g><g fill=\"#3B3B38\" opacity=\".5\"><circle cx=\"25\" cy=\"66\" r=\"1.4\"/><circle cx=\"29\" cy=\"71\" r=\"1.6\"/><circle cx=\"39\" cy=\"66\" r=\"1.3\"/><circle cx=\"41\" cy=\"72\" r=\"1.5\"/><circle cx=\"25\" cy=\"76\" r=\"1.2\"/></g><path d=\"M31.6 14V75M33 14V75M34.4 14V75\" stroke=\"#E8DCC6\" stroke-width=\".6\"/><rect x=\"28\" y=\"74\" width=\"10\" height=\"2.6\" rx=\"1\" fill=\"#F2CF6B\" stroke=\"#4A2E1A\" stroke-width=\"1\"/>"
-    },
-    "title": "오키나와와 사바의 노래, 1월 ‘캄푸르’ 콘서트",
-    "titleEn": "Japan Foundation's 'Campur' Concert Mixes Okinawan and Malaysian Music",
-    "lead": "일본과 말레이시아 수교 70주년을 맞아 재팬 파운데이션 쿠알라룸푸르와 오키나와현 싱가포르 사무소가 2027년 1월 23일 Zepp 쿠알라룸푸르에서 기념 콘서트 ‘캄푸르(Campur)’를 연다고 말레이메일이 전했어요.",
-    "pts": [
-     "일본 듀오 키로로(Kiroro)의 공동 창립자 다마시로 지하루가 말레이시아에서 처음으로 본격 라이브 무대에 서요",
-     "오키나와 가수이자 산신 연주자 이나미네 유키노가 사바의 다브라 시아, 투니 순다탕과 함께 무대를 꾸미고, UiTM 전통공연단도 나와요",
-     "제목 ‘캄푸르’는 말레이어와 오키나와어 모두에서 ‘섞다’라는 뜻이고, 15세기 류큐 왕국과 말라카 술탄국의 바닷길 교류에서 출발한 무대래요"
-    ],
-    "info": [
-     [
-      "언제",
-      "2027년 1월 23일(토) 오후 4시 (입장 3시)"
-     ],
-     [
-      "어디",
-      "Zepp 쿠알라룸푸르"
-     ],
-     [
-      "표",
-      "RM30 · RM50 (수수료 별도), CloudJoi 판매"
-     ]
-    ],
-    "src": "Malay Mail · 11.23",
-    "url": "https://www.malaymail.com/news/life/2026/11/23/japan-foundation-to-stage-malaysia-okinawa-concert-celebrating-70-years-of-diplomatic-ties/244380"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "음식",
-    "icon": "bowl",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"36\" cy=\"28\" rx=\"27\" ry=\"8\"/><path d=\"M9 28q2 24 27 24t27-24z\"/><path d=\"M28 16q-2-3 0-6M36 15q-2-3 0-6M44 16q-2-3 0-6\"/></g><path d=\"M9 28q2 24 27 24t27-24z\" fill=\"#F4F1EA\" stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M12 37q24 9 48 0\" fill=\"none\" stroke=\"#2F6B5A\" stroke-width=\"2.6\"/><ellipse cx=\"36\" cy=\"28\" rx=\"27\" ry=\"8\" fill=\"#F4F1EA\" stroke=\"#4A2E1A\" stroke-width=\"1.5\"/><ellipse cx=\"36\" cy=\"28.6\" rx=\"23\" ry=\"6\" fill=\"#E3C27E\"/><g fill=\"none\" stroke=\"#FFF1CF\" stroke-width=\"3.6\" stroke-linecap=\"round\"><path d=\"M16 28q5-3 10 0t10 0 10 0 9 0\"/><path d=\"M21 31.6q5-3 10 0t10 0 10 0\"/></g><g fill=\"none\" stroke=\"#C9A15C\" stroke-width=\".8\" stroke-linecap=\"round\"><path d=\"M16 29.8q5-3 10 0t10 0 10 0 9 0\"/><path d=\"M21 33.4q5-3 10 0t10 0 10 0\"/></g><g fill=\"#5FAE84\" stroke=\"#2F5D49\" stroke-width=\".9\"><ellipse cx=\"22\" cy=\"25.4\" rx=\"4\" ry=\"1.8\" transform=\"rotate(-15 22 25.4)\"/><ellipse cx=\"48\" cy=\"31\" rx=\"3.6\" ry=\"1.6\" transform=\"rotate(12 48 31)\"/></g><g fill=\"#B7894B\" stroke=\"#4A2E1A\" stroke-width=\".7\" stroke-linejoin=\"round\"><ellipse cx=\"38\" cy=\"25.4\" rx=\"3.2\" ry=\"1.1\"/><path d=\"M41 25.4l2.2-1.3v2.6z\"/><ellipse cx=\"31\" cy=\"33\" rx=\"3.2\" ry=\"1.1\"/><path d=\"M34 33l2.2-1.3v2.6z\"/><ellipse cx=\"46\" cy=\"25\" rx=\"2.6\" ry=\"1\"/><path d=\"M48.4 25l2-1.2v2.4z\"/></g><g fill=\"#F2A65A\" stroke=\"#8A5A12\" stroke-width=\".6\"><circle cx=\"27\" cy=\"29\" r=\"1.1\"/><circle cx=\"42\" cy=\"30\" r=\"1\"/><circle cx=\"34\" cy=\"27\" r=\"1\"/></g><g fill=\"none\" stroke=\"#B9AE97\" stroke-width=\"1.6\" stroke-linecap=\"round\"><path d=\"M28 16q-2-3 0-6\"/><path d=\"M36 15q-2-3 0-6\"/><path d=\"M44 16q-2-3 0-6\"/></g>"
-    },
-    "title": "PJ 섹션 1, 손으로 늘린 판미 한 그릇",
-    "titleEn": "Hand-Pulled Pan Mee Worth the Wait at Big Brother Cafe in PJ",
-    "lead": "페탈링자야 섹션 1의 ‘레스토란 빅 브러더 카페(Restoran Big Brother Cafe)’ 판미 가게가 반죽을 손으로 길고 넓적하게 늘려 내는 국물 판미로 말레이메일 음식 칼럼에 소개됐어요.",
-    "pts": [
-     "인도네시아 여성 세 명이 꾸리는 가게로, 커피숍 주인이 판미 조리법을 가르쳐 주고 지금은 임대료만 받는대요",
-     "물에 불린 반죽을 넓고 납작하게 늘려 바로 삶고, 맑고 달큰한 국물에 튀긴 멸치(ikan bilis), 샬롯, 사요르 마니스를 올려요",
-     "점심 피크에는 거의 한 시간을 기다렸는데, 손님의 약 90%는 기다리는 쪽을 택한대요"
-    ],
-    "info": [
-     [
-      "어디",
-      "2, Jalan 1/10, Section 1, Petaling Jaya"
-     ],
-     [
-      "운영",
-      "오전 7시~오후 2시 또는 재료 소진 시, 일요일 휴무"
-     ],
-     [
-      "가격",
-      "한 그릇 RM9"
-     ]
-    ],
-    "src": "Malay Mail · 11.23",
-    "url": "https://www.malaymail.com/news/eat-drink/2026/11/23/worth-the-wait-hand-pulled-pan-mee-with-soup-from-restoran-big-brother-cafe-in-pj-section-1/244401"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "커뮤니티",
-    "icon": "heart",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 40V28l8-10h22l6 10h14v12z\"/><path d=\"M44 19V9h5\"/><circle cx=\"21\" cy=\"42\" r=\"7\"/><circle cx=\"51\" cy=\"42\" r=\"7\"/><path d=\"M7 46q4.8-4 9.6 0t9.6 0 9.6 0 9.6 0 9.6 0 9.6 0v8H7z\"/></g><path d=\"M44 20V9h5\" fill=\"none\" stroke=\"#2F3B45\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g stroke=\"#2F3B45\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M10 40V28l8-10h22l6 10h14v12z\" fill=\"#6E8B3D\"/><path d=\"M20 21h8v7h-12z\" fill=\"#A9D9EC\"/><path d=\"M31 21h7l4 7h-11z\" fill=\"#A9D9EC\"/><rect x=\"59\" y=\"32\" width=\"5\" height=\"6\" rx=\"1\" fill=\"#3B3B38\"/><circle cx=\"21\" cy=\"42\" r=\"7\" fill=\"#2F3B45\"/><circle cx=\"51\" cy=\"42\" r=\"7\" fill=\"#2F3B45\"/><circle cx=\"21\" cy=\"42\" r=\"2.8\" fill=\"#9AA6AE\"/><circle cx=\"51\" cy=\"42\" r=\"2.8\" fill=\"#9AA6AE\"/></g><path d=\"M17 16h22\" stroke=\"#2F3B45\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"57\" cy=\"31\" r=\"1.8\" fill=\"#F7D36B\" stroke=\"#2F3B45\" stroke-width=\"1\"/><path d=\"M12 33h46\" stroke=\"#55702E\" stroke-width=\"1.2\"/><path d=\"M7 46q4.8-4 9.6 0t9.6 0 9.6 0 9.6 0 9.6 0 9.6 0v8H7z\" fill=\"#5BA7D6\" fill-opacity=\".92\" stroke=\"#2F4F6B\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M12 50.5q3.5-3 7 0M30 50.5q3.5-3 7 0M48 50.5q3.5-3 7 0\" fill=\"none\" stroke=\"#DDF0FA\" stroke-width=\"1.4\" stroke-linecap=\"round\"/>"
-    },
-    "title": "물이 차오르면 달려가는 베숫 4x4 봉사대",
-    "titleEn": "When Floods Rise, Besut's 4x4 Volunteers Go Where Others Cannot",
-    "lead": "베숫의 사륜구동 동호회 ‘클럽 블란타라 4X4 베숫(Belantara)’ 회원들이 홍수 때 보통 차가 갈 수 없는 곳까지 들어가 주민을 대피시키고 구호품을 나른다고 말레이메일이 베르나마를 인용해 전했어요.",
-    "pts": [
-     "회원 약 200명 가운데 20명 넘게 차체와 엔진을 높이고 물길용 스노클과 견인용 윈치를 단 차를 꾸렸어요",
-     "회원들은 홍수철마다 차량 정비에 최대 RM3,000을 스스로 들이고, 클럽은 자체 기금 RM2,000으로 구명조끼 30여 벌을 샀어요",
-     "클럽의 ResQ 팀은 당국의 지시를 기다리며 대기 중이고, 위험한 길은 피하고 당국과 장소를 확인한 뒤 움직여요"
-    ],
-    "info": [
-     [
-      "모임",
-      "클럽 블란타라 4X4 베숫"
-     ],
-     [
-      "회장",
-      "완 나들린 완 모하메드"
-     ]
-    ],
-    "src": "Malay Mail (Bernama) · 11.23",
-    "url": "https://www.malaymail.com/news/life/2026/11/23/when-floodwaters-rise-these-4x4-volunteers-step-in-where-others-cannot/244301"
-   },
-   {
-    "region": "세계",
-    "tag": "시험 일정",
-    "icon": "school",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"12\" y=\"7\" width=\"44\" height=\"40\" rx=\"2\"/><circle cx=\"50\" cy=\"40\" r=\"9\"/><path d=\"M45 46l-3 8 5-2 3 4 1-6zM55 46l3 8-5-2-3 4-1-6z\"/></g><g stroke=\"#2F3B45\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"7\" width=\"44\" height=\"40\" rx=\"2\" fill=\"#FBF7EF\"/></g><rect x=\"16\" y=\"11\" width=\"36\" height=\"32\" rx=\"1\" fill=\"none\" stroke=\"#D9A441\" stroke-width=\"1.1\"/><g stroke=\"#9AA6AE\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M22 18h24M21 24h22M21 30h16M21 36h10\"/></g><g stroke=\"#7A2E1E\" stroke-width=\"1.1\" stroke-linejoin=\"round\"><path d=\"M45 46l-3 8 5-2 3 4 1-6z\" fill=\"#C8553D\"/><path d=\"M55 46l3 8-5-2-3 4-1-6z\" fill=\"#B5462F\"/></g><circle cx=\"50\" cy=\"40\" r=\"9\" fill=\"#F7D36B\" stroke=\"#8A5A12\" stroke-width=\"1.5\"/><circle cx=\"50\" cy=\"40\" r=\"5.6\" fill=\"none\" stroke=\"#C98B1E\" stroke-width=\"1.1\"/><path d=\"M50 36.2l1.1 2.4 2.6.3-1.9 1.8.5 2.6-2.3-1.3-2.3 1.3.5-2.6-1.9-1.8 2.6-.3z\" fill=\"#C98B1E\"/>"
-    },
-    "title": "케임브리지 11월 시험 결과, 1월 7일·14일",
-    "titleEn": "Cambridge November 2026 Results Out on January 7 and 14",
-    "lead": "케임브리지 인터내셔널이 2026년 11월 시리즈 결과를 AS·A 레벨은 2027년 1월 7일, IGCSE와 O 레벨은 1월 14일에 발표한다고 안내했어요. 이번 11월 시험을 치른 학생과 학부모에게 해당돼요.",
-    "pts": [
-     "두 날 모두 그리니치 표준시(GMT) 오전 6시에 나오며, 말레이시아 시간으로는 오후 2시예요",
-     "AICE와 CIPQ는 1월 7일, ICE는 1월 14일에 함께 나오고, 학교는 결과를 받는 즉시 학생에게 알려 줄 수 있어요",
-     "대부분의 학교에 해당하는 날짜이고 일부 기관은 다른 날 받을 수 있으니, 궁금한 점은 학교 시험 담당자(exams officer)에게 물어보래요"
-    ],
-    "info": [
-     [
-      "AS·A",
-      "2027년 1월 7일(목) 오후 2시 (말레이시아)"
-     ],
-     [
-      "IGCSE",
-      "2027년 1월 14일(목) 오후 2시 (말레이시아)"
-     ]
-    ],
-    "src": "Cambridge International 공식 안내",
-    "url": "https://help.cambridgeinternational.org/hc/en-gb/articles/29567611785234-When-will-November-2026-results-be-released"
-   },
-   {
-    "region": "세계",
-    "tag": "과학",
-    "icon": "turtle",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M14 46q0-16 18-16q14 0 20 10l8 4-8 3q-4 3-12 3H18q-4 0-4-4z\"/><circle cx=\"40\" cy=\"31\" r=\"5\"/><path d=\"M15 46q-9 1-8 6t8 3\" fill=\"none\"/><rect x=\"51\" y=\"10\" width=\"14\" height=\"16\" rx=\"2\"/></g><path d=\"M15 46q-9 1-8 6t8 3\" fill=\"none\" stroke=\"#C98A8A\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><g stroke=\"#2F3B45\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M14 46q0-16 18-16q14 0 20 10l8 4-8 3q-4 3-12 3H18q-4 0-4-4z\" fill=\"#9AA6AE\"/><circle cx=\"40\" cy=\"31\" r=\"5\" fill=\"#C9CFC9\"/></g><circle cx=\"40\" cy=\"31\" r=\"2.6\" fill=\"#F5A3A3\"/><path d=\"M20 47q12 3 28-1\" fill=\"none\" stroke=\"#C9CFC9\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"49\" cy=\"39\" r=\"1.7\" fill=\"#1B2321\"/><circle cx=\"49.5\" cy=\"38.5\" r=\".6\" fill=\"#fff\"/><circle cx=\"59.6\" cy=\"44\" r=\"1.5\" fill=\"#E07A7A\" stroke=\"#2F3B45\" stroke-width=\".8\"/><path d=\"M56 42.5l5-2.5M56 45l5 1.5\" stroke=\"#2F3B45\" stroke-width=\".8\" stroke-linecap=\"round\"/><g fill=\"#C9CFC9\" stroke=\"#2F3B45\" stroke-width=\"1\"><ellipse cx=\"25\" cy=\"50\" rx=\"3\" ry=\"1.4\"/><ellipse cx=\"40\" cy=\"50\" rx=\"3\" ry=\"1.4\"/></g><g stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><rect x=\"52\" y=\"14\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#C98A4E\"/><rect x=\"51\" y=\"10\" width=\"14\" height=\"4.4\" rx=\"1.2\" fill=\"#C8553D\"/></g><path d=\"M55 17v6\" stroke=\"#E8B97A\" stroke-width=\"1.6\" stroke-linecap=\"round\"/>"
-    },
-    "title": "‘품절 미끼’에 넘어간 쥐들, 마케팅 실험",
-    "titleEn": "Rats Lured Into Traps With a Retail Marketing Trick",
-    "lead": "시드니대학교 피터 뱅크스 교수 연구진이 사람에게 통하는 판매 기법으로 침입종 곰쥐를 덫 쪽으로 더 많이 끌어들였다는 연구를 『응용생태학 저널(Journal of Applied Ecology)』에 발표했다고 호주 ABC가 전했어요.",
-    "pts": [
-     "인기 상품을 ‘품절’로 내걸어 더 싼 물건을 사게 만드는 상술처럼, 냄새는 나도 닿을 수 없는 땅콩버터 미끼를 터널 입구에 두었어요",
-     "시드니 도심 숲 226곳에서 2년 동안 실험했더니, 빵만 넣은 터널에 쥐가 들어간 횟수가 이 ‘가짜 미끼’가 있을 때 83% 늘었어요",
-     "연구에 참여하지 않은 에디스코완대학교 롭 데이비스 박사는 쥐약을 덜 써서 다른 야생동물의 2차 중독을 줄일 수 있다고 했어요"
-    ],
-    "info": [
-     [
-      "어디",
-      "호주 시드니 도심 숲 226곳"
-     ],
-     [
-      "대상",
-      "곰쥐 (Rattus rattus)"
-     ]
-    ],
-    "src": "ABC News · 11.23",
-    "url": "https://www.abc.net.au/news/science/2026-11-23/tricking-rats-into-traps-with-human-marketing-psychology/107409412"
-   }
-  ],
-  "trend": {
-   "cat": "세계 트렌드 · 브랜드",
-   "title": "GS25, 캄보디아 진출…10년 안에 500곳",
-   "titleEn": "Korea's GS25 Enters Cambodia, Eyeing 500 Stores in 10 Years",
-   "asOf": "2026년 11월 23일 보도 기준",
-   "body": "한국 편의점 GS25가 현지 기업 메타 리테일(Meta Retail)과 마스터 프랜차이즈 계약을 맺고 캄보디아 프놈펜에 첫 플래그십 매장을 열었다고 인사이드 리테일 아시아가 보도했습니다. GS25는 10년 안에 매장 500곳을 더할 것으로 내다봤습니다.",
-   "points": [
-    "모회사 GS리테일과 메타 리테일은 계약에 앞서 약 1년 동안 실사와 공동 검토를 거쳤습니다.",
-    "첫 매장은 400㎡ 규모로, 자체 브랜드 Youus와 Real Price를 포함해 약 3,000가지 상품을 갖췄습니다.",
-    "1990년에 시작해 한국에서 약 2만 곳을 운영하는 GS25는 2018년 베트남(현재 450곳 이상), 2021년 몽골(280곳 이상)에 진출했습니다.",
-    "말레이시아 진출 계획은 2023년 초 현지 파트너 KK 그룹과 계약을 마무리하지 못하면서 멈췄습니다."
-   ],
-   "src": [
-    [
-     "Inside Retail Asia (2026.11.23)",
-     "https://insideretail.asia/2026/11/23/gs25-enters-cambodia-eyes-500-stores/"
-    ]
-   ]
-  },
-  "life": {
-   "title": "판미 한 그릇, 알고 먹으면 더 맛있어요",
-   "titleEn": "Know Your Pan Mee: A Guide to Malaysia's Board Noodles",
-   "intro": "오늘 소식에 나온 판미는 클랑밸리 커피숍에서 흔히 만나는 면 요리입니다. 이름과 종류를 알아 두면 메뉴판 앞에서 한결 여유로워집니다.",
-   "tips": [
-    [
-     "이름은 ‘판자 면’",
-     "판미(pan mee)는 板麵을 민난어로 읽은 이름으로 ‘판자 면’이라는 뜻입니다. 나무판을 자처럼 대고 반죽을 곧게 자르던 하카식 방법에서 나왔습니다."
-    ],
-    [
-     "손으로 뜯으면 미훈쿠이",
-     "호키엔 사람들은 반죽을 크고 납작하게 밀어 한 입 크기로 손으로 뜯었고, 호키엔어로는 미훈쿠이(麵粉粿)라고 불렀습니다. 납작하고 얇은 네모 조각 면을 따로 미훈쿠이라 부르기도 합니다."
-    ],
-    [
-     "기본은 멸치 국물",
-     "국물은 주로 생선 육수, 흔히 멸치 육수로 내고, 바삭하게 튀긴 멸치(ikan bilis), 다진 돼지고기, 버섯, 사요르 마니스 같은 잎채소를 올립니다."
-    ],
-    [
-     "면과 국물이 따로",
-     "말레이시아에서는 비빔(dry) 면과 국물을 따로 내어 줍니다."
-    ],
-    [
-     "매운 판미는 KL 초킷에서",
-     "드라이 칠리 판미는 쿠알라룸푸르 초킷에서 생겨나 클랑밸리에서 흔합니다. 다진 돼지고기, 튀긴 양파, 멸치, 수란을 올려 수란을 면에 비벼 먹고, 마른 고추나 삼발을 곁들입니다."
-    ]
-   ],
-   "src": [
-    [
-     "Wikipedia: Banmian",
-     "https://en.wikipedia.org/wiki/Pan_mee"
-    ]
-   ]
-  },
-  "music": {
-   "title": "Lean on Me",
-   "artist": "빌 위더스 (Bill Withers)",
-   "year": "1972",
-   "mood": "서로 기대고 싶은 화요일 아침에",
-   "why": "피아노와 담백한 목소리로 시작해 소울의 온기가 천천히 번지는 곡으로, 1972년 빌보드 핫 100 1위에 3주 동안 머물렀습니다. 누군가를 쉽게 판단하지 말자는 오늘의 문장과 함께, 출근길에 조용히 들어 보세요.",
-   "query": "Bill Withers Lean on Me"
-  },
-  "shows": {
-   "intro": "쿠알라룸푸르와 클랑밸리에서 지금 볼 수 있거나 곧 열리는 전시와 공연입니다.",
-   "items": [
-    {
-     "kind": "전시",
-     "title": "쉬자웨이: 시간이 흐를수록 늘 모호한 (Chia-Wei Hsu: Always Ambiguous With the Passage of Time)",
-     "when": "11월 22일 개막",
-     "where": "일함 갤러리 (ILHAM Gallery) 3층, 쿠알라룸푸르",
-     "memo": "대만 작가 쉬자웨이가 영상, 가상현실, 3D 프린팅, 인터랙티브 AI, 드론 영상 등으로 동남아시아와 대만의 역사와 일상, 생태, 시간을 다룬 작품을 선보입니다.",
-     "url": "https://ilhamgallery.com/exhibitions/chiaweihsu/"
-    },
-    {
-     "kind": "콘서트",
-     "title": "MPO 자선 콘서트: 쉴라 마지드 ‘레겐다’ 35주년 (MPO Benefit Concert: Sheila Majid 35th Legenda Anniversary)",
-     "when": "11월 27일(금) 오후 8시",
-     "where": "데완 필하모닉 페트로나스 (Dewan Filharmonik PETRONAS)",
-     "memo": "말레이시아 필하모닉 오케스트라가 쉴라 마지드의 ‘레겐다’ 35주년을 기념해 여는 자선 콘서트입니다.",
-     "url": "https://klconcert.com/concert/mpo-benefit-concert-sheila-majid-35th-legenda-anniversary"
-    },
-    {
-     "kind": "연극",
-     "title": "데이비드 글래스의 템페스트 (David Glass's TEMPEST)",
-     "when": "11월 27~28일 오후 8시, 29일 오후 3시",
-     "where": "KLPac 펜타스 2 (Pentas 2)",
-     "memo": "영국 신체극의 개척자 데이비드 글래스와 함께 만들어 2019년 klpac에서 초연한 작품으로, KL 셰익스피어 플레이어스가 셰익스피어의 『템페스트』에서 출발해 배우 일곱 명과 움직임, 음악, 조명으로 90분 동안 쉬는 시간 없이 펼칩니다.",
-     "url": "https://www.klpac.org/shows/david-glasss-tempest/"
-    },
-    {
-     "kind": "콘서트",
-     "title": "에젠 알리 인 콘서트: 10주년 (Ejen Ali in Concert: 10th Anniversary)",
-     "when": "11월 28일(토) 오후 8시",
-     "where": "KL 컨벤션 센터 플레너리 홀 (Plenary Hall)",
-     "memo": "말레이시아 애니메이션 『에젠 알리』의 10주년을 기념하는 콘서트로, 말레이시아 방송사 RTM이 주최합니다.",
-     "url": "https://klconcert.com/concert/ejen-ali-in-concert-2026"
-    },
-    {
-     "kind": "음악",
-     "title": "테카 2026: 소프트 시그널스 (TEKKA 2026: Soft Signals)",
-     "when": "12월 4~6일 오후 8시",
-     "where": "KLPac 펜타스 2 (Pentas 2)",
-     "memo": "RHIZO와 klpac이 함께 여는 두 번째 시청각 축제로, 실험 음악과 소리, 영상이 어우러진 라이브 공연에 워크숍과 아티스트 토크가 이어지며 13세 이상에게 권합니다.",
-     "url": "https://www.klpac.org/shows/tekka-2026-soft-signals/"
-    },
-    {
-     "kind": "콘서트",
-     "title": "얼티밋 뮤직 크롤 II (Ultimate Music Crawl II with The klpac Symphonic Band)",
-     "when": "12월 5일(토) 오후 8시 30분, 6일(일) 오후 3시",
-     "where": "KLPac 펜타스 1 (Pentas 1)",
-     "memo": "klpac 심포닉 밴드가 음악감독 셰릴 마의 지휘로 포크 댄스, 행진곡, 재즈와 스윙, 1980년대풍 시티팝을 넘나드는 90분(휴식 15분 포함) 공연으로, 5세 이상에게 권합니다.",
-     "url": "https://www.klpac.org/shows/ultimate-music-crawl-ii/"
-    },
-    {
-     "kind": "무용",
-     "title": "댄스박스 12월 (Dancebox December 2026)",
-     "when": "12월 12일(토) 오후 3시",
-     "where": "KLPac 펜타스 2 (Pentas 2)",
-     "memo": "마이댄스 얼라이언스와 액터스 스튜디오가 선보이는 70분 공연으로, 중견 무용가의 실험작과 신진 무용가의 새 작품을 한 무대에 모았습니다.",
-     "url": "https://www.klpac.org/shows/dancebox-december-2026/"
-    }
-   ]
-  },
-  "fact": {
-   "title": "1859년 11월 24일, 『종의 기원』이 나오다",
-   "titleEn": "November 24, 1859: Darwin's On the Origin of Species Is Published",
-   "body": "1859년 11월 24일, 찰스 다윈의 『종의 기원』이 런던의 출판사 존 머리에서 15실링에 나왔습니다. 원래 제목은 『자연선택에 의한 종의 기원, 또는 생존 경쟁에서 유리한 종족의 보존에 대하여』였습니다.",
-   "more": [
-    "첫 판은 1,250부를 찍었고, 판매용 약 1,170부는 출간 이틀 전인 11월 22일 머리의 가을 판매회에서 모두 주문됐습니다.",
-    "다윈은 ‘evolution(진화)’이라는 단어를 1872년 제6판에서야 처음 썼지만, 모든 판은 ‘evolved’라는 단어로 끝납니다.",
-    "‘적자생존’은 허버트 스펜서가 1864년에 만든 말로, 다윈은 1869년 제5판부터 이 표현을 넣었습니다."
-   ],
-   "src": [
-    [
-     "Wikipedia: On the Origin of Species",
-     "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
     ]
    ]
   }
