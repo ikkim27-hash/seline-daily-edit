@@ -684,6 +684,214 @@ const PHOTO = null; // 예: {src:"photo.jpg", caption:"한 줄 설명", date:"20
 /* ===== DAYS: 날짜별 콘텐츠. 최신 날짜가 맨 앞. 매일 새 객체를 맨 앞에 추가하고 14일치만 유지. ===== */
 const DAYS = [
  {
+  "date": "2026-12-10",
+  "quote": {
+   "ko": "“내 말 믿게, 젊은 친구. 그냥 배를 타고 이리저리 노니는 일의 반만큼이라도 해 볼 만한 일은, 아무것도, 정말 아무것도 없다네.”",
+   "en": "“Believe me, my young friend, there is nothing—absolute nothing—half so much worth doing as simply messing about in boats.”",
+   "by": "케네스 그레이엄, 『버드나무에 부는 바람』 (1908)",
+   "pick": {
+    "kind": "책",
+    "title": "소년과 두더지와 여우와 말 (The Boy, the Mole, the Fox and the Horse, 2019) · 찰리 맥커시",
+    "gist": "외롭고 마음이 흔들리는 한 소년이 강과 폭풍, 넓은 들판이 이어지는 자연 속을 걷다가 두더지를 만나고, 이어 여우와 말을 차례로 만납니다. 넷은 함께 길을 걸으며 사랑과 소속감, 희망에 대해 짧은 대화를 나누고, 찰리 맥커시가 직접 그린 그림이 그 길을 따라 펼쳐지지요. 2019년 10월 영국에서 나온 이 그림책은 무엇을 이루지 않아도 곁에 있어 주는 친구와 천천히 걷는 시간이 얼마나 큰 위로가 되는지를 넉넉한 여백으로 들려줍니다.",
+    "after": "목적지 없이 강물에 배를 띄우는 하루처럼, 오늘 누군가와 아무 계획 없이 걷는 시간도 충분히 해 볼 만한 일일 거예요."
+   }
+  },
+  "english": {
+   "title": "세일하는 코트, 살까 말까 친구와 고민하기",
+   "titleEn": "Talking It Over Before Buying a Coat on Sale",
+   "situation": "옷 가게에서 할인하는 코트를 입어 본 A가 함께 쇼핑하던 친구 B에게 살지 말지 의견을 물어요.",
+   "lines": [
+    ["A", "Okay, be honest. What do you think of this coat?", "자, 솔직하게 말해 줘. 이 코트 어때?"],
+    ["B", "It looks great on you. How much is it?", "너한테 정말 잘 어울려. 얼마야?"],
+    ["A", "It's forty percent off, so it's kind of a steal. But it's still two hundred bucks.", "40% 할인이라 거의 거저나 마찬가지야. 근데 그래도 200달러야."],
+    ["B", "Hmm. Didn't you just buy a winter jacket last month?", "음. 너 지난달에 겨울 재킷 새로 사지 않았어?"],
+    ["A", "Yeah, but this one's dressier. I'm still on the fence about it.", "응, 근데 이건 더 격식 있는 거잖아. 아직 살까 말까 고민 중이야."],
+    ["B", "If I were you, I'd sleep on it. The sale runs through the weekend, right?", "나라면 하룻밤 자면서 생각해 볼래. 세일 주말까지 하잖아, 그치?"],
+    ["A", "True. I just don't want to miss out if they sell out of my size.", "맞아. 그냥 내 사이즈가 다 팔려서 놓칠까 봐 그래."],
+    ["B", "Then ask them to hold it for you. A lot of stores will do that.", "그럼 따로 빼 둬 달라고 부탁해 봐. 그렇게 해 주는 가게 많아."],
+    ["A", "Good idea. You're really talking me out of a splurge here.", "좋은 생각이다. 네 덕분에 지름신을 막는 중이네."],
+    ["B", "Hey, that's what friends are for. If you still want it tomorrow, go for it.", "친구 좋다는 게 뭐야. 내일도 갖고 싶으면 그땐 사."]
+   ],
+   "expressions": [
+    {"en": "a steal", "ko": "‘거저나 다름없는 물건, 횡재’. 값에 비해 아주 싸게 샀거나 살 수 있을 때 써요. It's a steal!처럼 감탄하듯 말하기도 해요.", "eg": "These boots were only thirty dollars. What a steal!"},
+    {"en": "on the fence (about something)", "ko": "‘(~을 두고) 마음을 못 정한, 망설이는’. 담장 위에 앉아 어느 쪽으로도 내려가지 못하는 모습에서 나온 말이에요.", "eg": "I'm on the fence about going to the party tonight."},
+    {"en": "sleep on it", "ko": "‘하룻밤 자며 생각해 보다’. 중요한 결정을 바로 내리지 않고 하루쯤 두고 생각해 보겠다고 할 때 써요.", "eg": "It's a big decision. Let me sleep on it."},
+    {"en": "sell out (of something)", "ko": "‘(~이) 다 팔리다, 매진되다’. 가게를 주어로 하면 sell out of my size처럼 무엇이 떨어졌는지를 of 뒤에 넣어요.", "eg": "The bakery sold out of croissants by nine."},
+    {"en": "talk (someone) out of (something)", "ko": "‘(누구를) 설득해서 ~을 그만두게 하다’. 반대로 하게 만드는 건 talk (someone) into예요.", "eg": "My sister talked me out of getting bangs."}
+   ],
+   "pattern": {
+    "en": "If I were you, I'd ~.",
+    "ko": "‘내가 너라면 ~할 것 같아’. 상대에게 부드럽게 조언할 때 써요. 대화의 ‘If I were you, I'd sleep on it.’처럼 I'd 뒤에 동사원형을 붙이고, 주어가 I여도 were를 써요.",
+    "examples": [
+     ["If I were <b>you</b>, I'd <b>wait</b> a little.", "내가 너라면 조금 기다리겠어."],
+     ["If I were <b>you</b>, I'd call the <b>landlord</b>.", "내가 너라면 집주인한테 전화하겠어."],
+     ["If I were <b>you</b>, I'd take an <b>umbrella</b>.", "내가 너라면 우산 챙기겠어."]
+    ]
+   }
+  },
+  "news": [
+   {
+    "region": "말레이시아",
+    "tag": "생활 · 학교",
+    "icon": "school",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><path d="M30 12q6-9 12 0"/><rect x="18" y="12" width="36" height="44" rx="9"/></g><path d="M30 12q6-9 12 0" fill="none" stroke="#4A2E1A" stroke-width="2.6" stroke-linecap="round"/><g stroke="#4A2E1A" stroke-width="1.5" stroke-linejoin="round"><rect x="18" y="12" width="36" height="44" rx="9" fill="#3A6EA5"/><path d="M18.5 25q17.5 8 35 0" fill="none"/><rect x="24" y="34" width="24" height="16" rx="4" fill="#5B8FC4"/></g><path d="M24.6 40h22.8" stroke="#F2CF6B" stroke-width="1.6"/><circle cx="36" cy="22" r="2.2" fill="#F2CF6B" stroke="#4A2E1A" stroke-width="1"/><path d="M23 17q3-2.4 7-2.6" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>'},
+    "title": "2027학년도, 1월 4일 개학",
+    "titleEn": "Malaysian Schools Reopen on January 4, 2027",
+    "lead": "교육부가 2027학년도 학사 일정을 정했다고 말레이메일이 베르나마를 인용해 전했어요. 2026년 SPM 시험 일부 과목의 일정 변경을 고려해 학생들의 학습에 차질이 없도록 짰다고 해요.",
+    "pts": [
+     "일반 학교는 1월 4일, 직업대학(vocational college)은 1월 5일에 새 학년을 시작해요",
+     "특수학교 재학생은 1월 3일 기숙사로 돌아오고 수업은 1월 4일부터, 새로 입학하는 폼 1(Form One) 학생은 1월 19일부터예요",
+     "파들리나 시덱 교육부 장관은 학부모가 개학 준비를 할 수 있도록 페이스북에 일정을 올렸어요"
+    ],
+    "info": [["개학", "2027년 1월 4일 (일반 학교)"], ["대상", "교육부 산하 학교 학생과 학부모"]],
+    "src": "Malay Mail (Bernama) · 12.09",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/09/schools-reopen-from-jan-4-2027-as-moe-works-to-limit-impact-of-spm-delays/246540"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "외국인 생활",
+    "icon": "passport",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><rect x="12" y="7" width="30" height="46" rx="3"/><rect x="36" y="30" width="26" height="20" rx="2" transform="rotate(-8 49 40)"/></g><rect x="12" y="7" width="30" height="46" rx="3" fill="#2F4F6B" stroke="#1B2321" stroke-width="1.5"/><path d="M15 10v40" stroke="#24405A" stroke-width="1.2"/><circle cx="27" cy="23" r="7" fill="none" stroke="#DDA22F" stroke-width="1.4"/><path d="M20 23h14M27 16q-4 7 0 14M27 16q4 7 0 14" fill="none" stroke="#DDA22F" stroke-width="1" stroke-linecap="round"/><path d="M20 39h14M22 43h10" stroke="#DDA22F" stroke-width="1.4" stroke-linecap="round"/><g transform="rotate(-8 49 40)"><rect x="36" y="30" width="26" height="20" rx="2" fill="#FBF7EF" stroke="#B5462F" stroke-width="1.6"/><rect x="39" y="33" width="20" height="14" rx="1" fill="none" stroke="#C8553D" stroke-width="1" stroke-dasharray="2 1.5"/><path d="M43 40l4 4 8-8" fill="none" stroke="#B5462F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>'},
+    "title": "인도 국적자, 1월 1일부터 입국 비자 필요",
+    "titleEn": "Indian Nationals Will Need Visas to Enter Malaysia From January 1",
+    "lead": "2027년 1월 1일부터 인도 국적자는 말레이시아에 들어오기 전에 비자를 받아야 한다고 베르나마가 전했어요. 지금의 30일 무비자 입국을 끝내는 조치로, 인도 국적의 가족이나 손님을 맞을 분은 미리 확인하세요.",
+    "pts": [
+     "샴술 아누아르 나사라 내무부 차관이 12월 7일 상원(Dewan Negara)의 2027년 예산안 토론을 마무리하며 밝혔어요",
+     "이민국(JIM)은 말레이시아~태국 육로 국경에서 출국 기록이 남지 않은 인도 국적 사회방문 패스 사례가 늘었고, 체류 초과와 패스 오용도 확인됐다고 했어요",
+     "비자를 다시 요구하면 입국 전에 여행 목적과 서류를 심사할 수 있다는 설명이에요"
+    ],
+    "info": [["대상", "인도 국적자 (단기 사회 방문)"], ["시행", "2027년 1월 1일"]],
+    "src": "Bernama · 12.07",
+    "url": "https://bernama.com/en/news.php?id=2645051"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "전시 · 예술",
+    "icon": "art",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><circle cx="36" cy="34" r="21"/><path d="M36 13q-9-8-14-1q7 5 14 1zM36 13q7-9 13-3q-6 5-13 3z"/></g><circle cx="36" cy="34" r="21" fill="#8C5A3A" stroke="#4A2E1A" stroke-width="1.5"/><g stroke="#C98A4E" stroke-width="1.3" stroke-linecap="round"><path d="M22 21l3 3M50 21l-3 3M17 34h4M51 34h4M22 47l3-3M50 47l-3-3M36 51v4M28 16l1.5 3.5M44 16l-1.5 3.5"/></g><circle cx="36" cy="34" r="14" fill="#FBF7EF" stroke="#4A2E1A" stroke-width="1.3"/><circle cx="36" cy="34" r="9.5" fill="#EDE3D2" stroke="#D6C9B3" stroke-width="1"/><path d="M31 30q3-2.4 6-2.4" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><g stroke="#2F5D49" stroke-width="1.3" stroke-linejoin="round"><path d="M36 13q-9-8-14-1q7 5 14 1z" fill="#6BAF5B"/><path d="M36 13q7-9 13-3q-6 5-13 3z" fill="#8ED1AE"/></g>'},
+    "title": "코코넛 껍질 300kg, 높이 427cm 조각으로",
+    "titleEn": "300kg of Coconut Husk Becomes a 14ft Sculpture at the National Art Gallery",
+    "lead": "농업 부산물인 코코넛 껍질로 만든 높이 14피트(427cm)의 조각 『툼부(Tumbuh)』가 쿠알라룸푸르 국립미술관에 놓였다고 말레이메일이 베르나마를 인용해 전했어요. 시각예술가 아잠 아리스와 유키 문의 작품이에요.",
+    "pts": [
+     "페를리스에서 가져온 코코넛 껍질 300kg에 짚과 코이어 밧줄을 더해, 네 부분으로 된 구조를 만드는 데 거의 여섯 달이 걸렸어요",
+     "쇠로 뼈대를 세우고 껍질과 짚을 철사로 하나하나 붙였으며, 다른 작품에 벌레나 곰팡이가 생기지 않도록 재료를 물 기반 방식으로 처리했어요",
+     "아잠(43) 씨는 숲을 지키는 보이지 않는 수호자 민담에서 영감을 받아, 사람과 자연의 관계를 다시 생각해 보게 하는 작품이라고 했어요"
+    ],
+    "info": [["어디", "국립미술관 (National Art Gallery), 쿠알라룸푸르"], ["언제", "12월 20일까지"]],
+    "src": "Malay Mail (Bernama) · 12.08",
+    "url": "https://www.malaymail.com/news/life/2026/12/08/from-farm-waste-to-art-300kg-of-coconut-husk-becomes-14ft-sculpture-at-national-art-gallery/246294"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "음식",
+    "icon": "bowl",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><path d="M10 31h52a26 19 0 0 1-52 0z"/><rect x="28" y="47" width="16" height="7" rx="2"/><path d="M30 29q9-15 23-9l7-5v15z"/></g><rect x="28" y="47" width="16" height="6" rx="2" fill="#E9DFC9" stroke="#4A2E1A" stroke-width="1.5"/><ellipse cx="36" cy="31" rx="25" ry="5" fill="#F2E3C2" stroke="#4A2E1A" stroke-width="1.3"/><path d="M30 29q9-15 23-9l7-5v15z" fill="#B8C0C4" stroke="#2F3B45" stroke-width="1.4" stroke-linejoin="round"/><path d="M45 19q-3 5 0 10" fill="none" stroke="#6E7B84" stroke-width="1.2" stroke-linecap="round"/><circle cx="38" cy="23.5" r="1.7" fill="#1B2321"/><g fill="none" stroke="#E0B44A" stroke-width="1.4" stroke-linecap="round"><path d="M16 31q3-2 6 0t6 0"/><path d="M48 32q3-2 6 0"/></g><circle cx="22" cy="29.5" r="1.4" fill="#6BAF5B"/><path d="M10 31h52a26 19 0 0 1-52 0z" fill="#FBF7EF" stroke="#4A2E1A" stroke-width="1.5" stroke-linejoin="round"/><path d="M13 37q23 7 46 0" fill="none" stroke="#3F7FA6" stroke-width="2"/><path d="M17 41q3 3 6 4" fill="none" stroke="#D6C9B3" stroke-width="1.2" stroke-linecap="round"/>'},
+    "title": "푸두 큰 나무 아래, 이름 없는 생선머리 국수",
+    "titleEn": "Fish Head Noodles Under a Big Tree on Jalan Brunei in Pudu",
+    "lead": "쿠알라룸푸르 푸두의 잘란 브루나이, 큰 나무 그늘 아래 함석지붕을 얹은 이름 없는 생선머리 국수 노점을 말레이메일 음식 칼럼이 소개했어요.",
+    "pts": [
+     "그루퍼 생선머리 국수는 RM20, 가볍게 튀긴 송피시(Song fish) 생선머리 국수는 RM12이고, 어묵(yee wat)은 RM2를 더하면 돼요",
+     "칼럼은 생선이 신선하고 비린내가 없다고 했고, 무가당 연유를 넣은 국물은 맛을 조금 흐린다고 평했어요",
+     "바로 옆 포피아 노점에서는 전통 포피아를 RM4, 망고와 김을 넣은 포피아를 RM7에 팔아요"
+    ],
+    "info": [["어디", "1 Jalan Brunei Selatan / Jalan Brunei Utara, Pudu"], ["운영", "오전 7시~오후 2시 (월요일 휴무)"]],
+    "src": "Malay Mail · 12.09",
+    "url": "https://www.malaymail.com/news/eat-drink/2026/12/09/pudu-is-the-place-for-fish-head-noodles-and-this-stall-under-a-big-tree-along-jalan-brunei-doesnt-disappoint/246500"
+   },
+   {
+    "region": "세계",
+    "tag": "영국 입시",
+    "icon": "school",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><path d="M24 24v10q12 7 24 0V24z"/><polygon points="36,8 60,18 36,28 12,18"/><path d="M36 18L54 23V35"/><rect x="10" y="42" width="44" height="10" rx="5"/></g><g stroke="#4A2E1A" stroke-width="1.5" stroke-linejoin="round"><rect x="10" y="42" width="44" height="10" rx="5" fill="#F4EEDD"/><ellipse cx="15" cy="47" rx="3" ry="5" fill="#EADFC6"/></g><path d="M30 42v10" stroke="#B5462F" stroke-width="3"/><path d="M30 52l-3 5M30 52l3 5" stroke="#B5462F" stroke-width="1.8" stroke-linecap="round"/><path d="M24 24v10q12 7 24 0V24z" fill="#2F3B45" stroke="#1B2321" stroke-width="1.5" stroke-linejoin="round"/><polygon points="36,8 60,18 36,28 12,18" fill="#3B4A52" stroke="#1B2321" stroke-width="1.5" stroke-linejoin="round"/><path d="M36 18L54 23V35" fill="none" stroke="#DDA22F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="18" r="2.4" fill="#DDA22F" stroke="#4A2E1A" stroke-width="1"/><path d="M51.5 35h5l1 6h-7z" fill="#DDA22F" stroke="#4A2E1A" stroke-width="1.1" stroke-linejoin="round"/>'},
+    "title": "케임브리지 합격 결과, 1월 말 발표",
+    "titleEn": "Cambridge Applicants Who Applied in October Will Hear Their Outcome in Late January",
+    "lead": "케임브리지대는 10월에 지원한 학부 지원자 모두가 1월 말에 결과를 알게 된다고 공식 안내 페이지에서 밝혔어요. 올해 케임브리지에 지원해 12월 면접을 본 자녀를 둔 가정에 해당돼요.",
+    "pts": [
+     "칼리지마다 결정 속도가 달라, 친구가 먼저 소식을 들었다고 해서 불합격은 아니라고 학교는 설명해요",
+     "지원서가 1월에 다른 칼리지의 심사를 받는 ‘윈터 풀(Winter Pool)’에 오를 수 있고, 지원한 적 없는 칼리지에서 합격 통보를 받기도 해요",
+     "2025년 10월 지원서의 약 18%가 윈터 풀에 올랐고, 2026년 1월 풀에 오른 지원자 1,060명이 다른 칼리지의 합격을 받았어요"
+    ],
+    "info": [["대상", "10월에 지원한 케임브리지 학부 지원자"], ["발표", "1월 말"], ["확인", "University of Cambridge 공식 안내"]],
+    "src": "University of Cambridge 공식 안내",
+    "url": "https://www.undergraduate.study.cam.ac.uk/apply/after/application-decisions"
+   },
+   {
+    "region": "세계",
+    "tag": "예술 · 동물",
+    "icon": "art",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><path d="M24 55L32 12M48 55L40 12M36 40v15"/><rect x="16" y="10" width="40" height="30" rx="1"/><path d="M52 50L64 36"/></g><g stroke="#6B3818" stroke-width="3" stroke-linecap="round"><path d="M24 55L32 12M48 55L40 12M36 40v15"/></g><rect x="16" y="10" width="40" height="30" rx="1" fill="#FBF7EF" stroke="#4A2E1A" stroke-width="1.5"/><ellipse cx="44" cy="20" rx="6" ry="4.5" fill="#F2CF6B"/><g fill="none" stroke-linecap="round"><path d="M21 33q6-13 13-4t14-4" stroke="#C8553D" stroke-width="3"/><path d="M22 17q9 1 11 11" stroke="#3A6EA5" stroke-width="2.6"/><path d="M38 33q5 2 12 0" stroke="#6BAF5B" stroke-width="2.4"/></g><rect x="14" y="40" width="44" height="3.6" rx="1.5" fill="#A46B35" stroke="#4A2E1A" stroke-width="1.2"/><path d="M52 50L62 38" stroke="#C98A4E" stroke-width="3" stroke-linecap="round"/><path d="M62 38l2.5-3.5" stroke="#4A2E1A" stroke-width="3.4" stroke-linecap="round"/><path d="M64 34.6l1.6-2.4" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>'},
+    "title": "침팬지 루시의 그림, 폴란드 국립박물관에",
+    "titleEn": "A Chimpanzee's Painting Goes on Show at Poland's National Museum",
+    "lead": "폴란드 바르샤바 국립박물관이 사람과 동물의 관계를 다룬 전시 『동물 우화집(Bestiary)』에 바르샤바 동물원에 사는 침팬지 루시의 추상화를 걸었다고 더스타가 AP를 인용해 전했어요.",
+    "pts": [
+     "23살 루시가 2016년에 완성한 그림 『날아가는 나비(Butterfly In Flight)』로, 루시는 아일랜드에서 태어나 2008년 바르샤바 동물원으로 왔어요",
+     "사육사 카타지나 베이헤르트가 우리 근처에서 그림 그리는 모습을 본 루시가 연필, 붓 순서로 관심을 보였고, 다른 침팬지들과 어울리면서 그림에 대한 흥미는 줄었다고 해요",
+     "큐레이터 그라지나 바스테크는 비버가 깎은 나무줄기, 새 둥지도 함께 전시하며 동물이 열등하다는 생각에 질문을 던지고 싶었다고 했어요"
+    ],
+    "info": [["어디", "폴란드 국립박물관, 바르샤바"], ["전시", "3월 중순까지"], ["전한 곳", "AP"]],
+    "src": "The Star (AP) · 12.09",
+    "url": "https://www.thestar.com.my/lifestyle/culture/2026/12/09/polands-national-museum-displays-a-chimpanzee039s-painting-in-its-039bestiary039-exhibition"
+   }
+  ],
+  "trend": {
+   "title": "버버리 뷰티, 파빌리온 KL에 말레이시아 첫 플래그십",
+   "titleEn": "Burberry Beauty Opens Its First Malaysian Flagship at Pavilion KL",
+   "asOf": "2026년 12월 9일 보도 기준",
+   "body": "버버리가 12월 1일 쿠알라룸푸르 파빌리온 KL 3층에 말레이시아 첫 버버리 뷰티 플래그십 매장을 열었다고 말레이메일이 보도했습니다. 그동안 버버리의 메이크업과 향수는 말레이시아 백화점 카운터에서만 팔렸고, 이번 매장은 버버리의 첫 뷰티 전용 공간입니다.",
+   "points": [
+    "매장에서는 메이크업과 함께 대표 향수 라인인 버버리 갓데스(Goddess), 허(Her), 히어로(Hero)를 선보입니다.",
+    "2027년에는 니치 향수 라인 버버리 프로섬(Prorsum)이 들어오며, 말레이시아에서 이 라인을 파는 것은 처음입니다.",
+    "방문객은 매장 안 우체통에 무료 엽서를 넣어 말레이시아 안의 누군가에게 보낼 수 있고, 연말 한정 메이크업 컬렉션도 나왔습니다.",
+    "기사는 이번 개점을 명품 패션 하우스들이 쿠알라룸푸르에 뷰티 전용 부티크를 따로 여는 흐름의 하나로 소개했습니다."
+   ],
+   "src": [["Malay Mail (2026.12.09)", "https://www.malaymail.com/news/life/2026/12/09/burberry-beauty-opens-first-malaysian-flagship-at-pavilion-kl-prorsum-fragrances-coming-in-2027/246604"]]
+  },
+  "life": {
+   "title": "12월의 동해안 섬은 ‘쉬는 철’이에요",
+   "titleEn": "Why Pulau Perhentian Goes Quiet in December: Know the Monsoon Season",
+   "intro": "연말 휴가로 프르헨티안 같은 동해안 섬을 떠올렸다면 먼저 몬순 달력을 확인하세요. 북동 몬순 동안에는 섬의 숙소 대부분이 문을 닫아, 사진 속 풍경과 전혀 다른 섬을 만나게 됩니다.",
+   "tips": [
+    ["10월부터 3월은 북동 몬순", "말레이시아의 북동 몬순은 10월부터 3월까지 이어지며, 5월 말~9월의 남서 몬순보다 비를 더 많이 뿌립니다."],
+    ["프르헨티안 숙소 90%가 휴업", "더스타에 따르면 거친 바다 때문에 10월 말부터 프르헨티안섬 숙소 80여 곳 가운데 약 90%가 문을 닫았고, 관계 당국은 쿠알라 베숫 관광 선착장도 닫았습니다."],
+    ["배는 바다 사정에 따라", "방파제가 완공돼 사정이 나아져 바다가 허락하면 관광선이 다닐 수 있지만, 숙소와 가게 대부분은 쉬고 있어 머물 곳과 배편을 운영자에게 먼저 확인해야 합니다."],
+    ["성수기는 3월부터 10월", "방문객이 가장 많은 성수기는 3월부터 10월까지이고, 성수기에는 바다가 잔잔해 다이빙하기에도 좋습니다."],
+    ["가는 길은 쿠알라 베숫", "섬에는 주로 본토 쿠알라 베숫 선착장에서 스피드보트로 들어가며, 위키백과는 관광부(MOTAC) 허가를 받은 Bofeso.com에서 배표를 확인할 수 있다고 안내합니다."]
+   ],
+   "src": [["The Star (2026.11.04)", "https://www.thestar.com.my/news/nation/2026/11/04/northeast-monsoon-rough-seas-shut-most-pulau-perhentian-accommodation"], ["Wikipedia: Climate of Malaysia", "https://en.wikipedia.org/wiki/Climate_of_Malaysia"], ["Wikipedia: Perhentian Islands", "https://en.wikipedia.org/wiki/Perhentian_Islands"]]
+  },
+  "music": {
+   "title": "Last Christmas",
+   "artist": "왬! (Wham!)",
+   "year": "1984",
+   "mood": "크리스마스를 2주 앞둔 목요일 저녁",
+   "why": "조지 마이클이 혼자 쓰고 프로듀싱하며 모든 파트를 직접 맡은 곡으로, 1984년 영국 차트 2위에 머물렀다가 2021년 1월 1일에야 처음 1위에 올랐습니다. 반짝이는 신시사이저 위로 쓸쓸한 마음을 가볍게 실어 보내는 노래라, 퇴근길 거리의 연말 장식을 보며 들어 보세요.",
+   "query": "Wham! Last Christmas"
+  },
+  "shows": {
+   "intro": "쿠알라룸푸르와 클랑밸리에서 지금 볼 수 있거나 곧 열리는 전시와 공연입니다.",
+   "items": [
+    {"kind": "전시", "title": "쉬자웨이: 시간이 흐를수록 늘 모호한 (Chia-Wei Hsu: Always Ambiguous With the Passage of Time)", "when": "11월 22일 개막", "where": "일함 갤러리 (ILHAM Gallery) 3층, 쿠알라룸푸르", "memo": "대만 작가 쉬자웨이가 영상, 가상현실, 3D 프린팅, 인터랙티브 AI, 드론 영상 등으로 동남아시아와 대만의 역사와 일상, 생태, 시간을 다룬 작품을 선보입니다.", "url": "https://ilhamgallery.com/exhibitions/chiaweihsu/"},
+    {"kind": "전시", "title": "툼부 (Tumbuh)", "when": "12월 20일까지", "where": "국립미술관 (National Art Gallery), 쿠알라룸푸르", "memo": "시각예술가 아잠 아리스와 유키 문이 코코넛 껍질 300kg과 짚, 코이어 밧줄로 만든 높이 14피트(427cm)의 조각입니다.", "url": "https://www.malaymail.com/news/life/2026/12/08/from-farm-waste-to-art-300kg-of-coconut-husk-becomes-14ft-sculpture-at-national-art-gallery/246294"},
+    {"kind": "무용", "title": "댄스박스 12월 (Dancebox December 2026)", "when": "12월 12일(토) 오후 3시", "where": "KLPac 펜타스 2 (Pentas 2)", "memo": "마이댄스 얼라이언스와 액터스 스튜디오가 선보이는 70분 공연으로, 중견 무용가의 실험작과 신진 무용가의 새 작품을 한 무대에 모았습니다.", "url": "https://www.klpac.org/shows/dancebox-december-2026/"},
+    {"kind": "영화 콘서트", "title": "나 홀로 집에 인 콘서트 (Home Alone in Concert)", "when": "12월 12일(토) 오후 8시", "where": "데완 필하모닉 페트로나스 (Dewan Filharmonik PETRONAS)", "memo": "1990년 영화 『나 홀로 집에』를 상영하며 말레이시아 필하모닉 오케스트라가 제라드 살롱가의 지휘로 존 윌리엄스의 음악을 화면에 맞춰 라이브로 연주하고, 영 코랄 아카데미 합창단이 함께합니다.", "url": "https://www.mpo.com.my/season-2026/home-alone-in-concert"},
+    {"kind": "K팝", "title": "BTS 월드 투어 ‘아리랑’ 쿠알라룸푸르 (BTS WORLD TOUR 'ARIRANG' IN KUALA LUMPUR)", "when": "12월 12일(토)·13일(일) 오후 7시 30분", "where": "TM 국립경기장 (TM Stadium Nasional), 부킷잘릴", "memo": "BTS가 2015년 이후 11년 만에 말레이시아에서 여는 두 차례의 스타디움 공연으로, 공식 티켓 판매처는 골라이브 아시아(Golive Asia)뿐이라고 공식 페이지는 안내합니다.", "url": "https://www.livenation.my/bts-world-tour-arirang-in-kuala-lumpur-kuala-lumpur-edp1675786"},
+    {"kind": "무용", "title": "타크타 마하사리 (TAKHTA MAHASARI)", "when": "12월 18~20일 오후 8시 30분", "where": "KLPac 펜타스 1 (Pentas 1)", "memo": "냘라 댄스 시어터(Nyala Dance Theatre)가 안무가 케롤 모타르와 함께 말레이-누산타라의 예술과 전통을 새롭게 풀어낸 90분(휴식 없음) 신작 무용으로, 말레이어로 공연합니다.", "url": "https://www.klpac.org/shows/takhta-mahasari/"},
+    {"kind": "콘서트", "title": "랜시 페스트: 더 파이널 (LANXY FEST: THE FINAL)", "when": "12월 19일(토) 오후 5시", "where": "KLPac 펜타스 2 (Pentas 2)", "memo": "랜시 레코드(Lanxy Records)가 말레이시아 중국어권 음악 신의 얼터너티브, 인디, 팝, 록 음악인을 모은 360분(휴식 없음) 공연으로, HOW1E, J308, sunOceanus 등이 무대에 섭니다.", "url": "https://www.klpac.org/shows/lanxy-fest-the-final/"}
+   ]
+  },
+  "fact": {
+   "title": "노벨상은 왜 12월 10일에 줄까",
+   "titleEn": "Why the Nobel Prizes Are Presented on December 10",
+   "body": "노벨상 시상식은 해마다 12월 10일에 열리는데, 이날은 알프레드 노벨이 세상을 떠난 날입니다. 노벨은 1896년 12월 10일 이탈리아 산레모의 별장에서 숨졌고, 상은 1901년에 처음 수여됐습니다.",
+   "more": [
+    "노벨은 1895년 11월 27일 파리의 스웨덴-노르웨이 클럽에서 마지막 유언장에 서명했습니다.",
+    "평화상은 노르웨이 오슬로에서, 나머지 상은 스웨덴 스톡홀름에서 시상합니다.",
+    "수상자는 24캐럿 금으로 도금한 메달과 증서, 상금을 받습니다."
+   ],
+   "src": [["Wikipedia: Nobel Prize", "https://en.wikipedia.org/wiki/Nobel_Prize"]]
+  }
+ },
+ {
   "date": "2026-12-09",
   "quote": {
    "ko": "“누군가를 비판하고 싶어질 때면,” 아버지는 내게 말씀하셨다. “세상 사람들이 모두 너처럼 좋은 조건을 누리며 살아온 건 아니라는 걸 기억하렴.”",
@@ -2844,16 +3052,9 @@ const DAYS = [
     ]
    ]
   }
- },
- {
-  "date": "2026-12-04",
-  "quote": {
-   "ko": "내일은 아직 아무 실수도 하지 않은 새로운 날이라고 생각하면 기분 좋지 않아요, 마릴라?",
-   "en": "Marilla, isn't it nice to think that tomorrow is a new day with no mistakes in it yet?",
-   "by": "루시 모드 몽고메리, 『빨강 머리 앤』 (1908)",
-   "pick": {
-    "kind": "책",
-    "title": "커피가 식기 전에 (コーヒーが冷めないうちに · Before the Coffee Gets Cold, 2015) · 가와구치 도시카즈",
+ }
+];
+/* ===== REMOVED-ENTRY
     "gist": "도쿄의 좁은 뒷골목에 있는 작은 카페 ‘푸니쿨리 푸니쿨라’에는 단 하나의 자리에 앉으면 과거로 돌아갈 수 있다는 이야기가 전해집니다. 다만 그 자리에서 일어날 수 없고, 과거에서 무엇을 해도 현재는 바뀌지 않으며, 커피가 식기 전에 돌아와야 한다는 규칙이 있지요. 회사원 후미코를 비롯한 네 손님이 저마다 다시 마주하고 싶은 사람을 품고 바리스타 가즈가 내리는 커피 앞에 앉고, 2010년 연극에서 시작된 이 소설은 지나간 일은 고칠 수 없어도 앞으로의 날들은 아직 열려 있다는 것을 따뜻한 커피 한 잔처럼 조용히 건넵니다.",
     "after": "어제의 실수는 식은 커피처럼 그대로 두고, 아직 아무것도 적히지 않은 내일을 생각하며 이번 주를 가볍게 닫아 보세요."
    }
@@ -3281,7 +3482,7 @@ const DAYS = [
    ]
   }
  }
-];
+REMOVED-ENTRY ===== */
 /* ===== /DAYS ===== */
 
 const $ = id => document.getElementById(id);
