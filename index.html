@@ -684,6 +684,401 @@ const PHOTO = null; // 예: {src:"photo.jpg", caption:"한 줄 설명", date:"20
 /* ===== DAYS: 날짜별 콘텐츠. 최신 날짜가 맨 앞. 매일 새 객체를 맨 앞에 추가하고 14일치만 유지. ===== */
 const DAYS = [
  {
+  "date": "2026-12-17",
+  "quote": {
+   "ko": "내 말 믿어, 젊은 친구. 그저 배를 띄워 놓고 느긋하게 노니는 일만큼 해 볼 만한 건 없어. 정말이지 하나도 없다니까.",
+   "en": "Believe me, my young friend, there is nothing—absolute nothing—half so much worth doing as simply messing about in boats.",
+   "by": "케네스 그레이엄, 『버드나무에 부는 바람』 (1908)",
+   "pick": {
+    "kind": "영화",
+    "title": "퍼펙트 데이즈 (Perfect Days, 2023) · 빔 벤더스 감독",
+    "gist": "도쿄 시부야의 공공 화장실을 청소하는 히라야마는 동이 틀 무렵 일을 시작해 한 곳 한 곳을 정성스레 닦습니다. 일터로 가는 승합차에서는 카세트테이프를 듣고, 점심은 신사의 나무 그늘에서 샌드위치로 먹으며 나뭇잎 사이로 내리는 햇살 ‘코모레비’를 필름 카메라에 담고, 밤마다 책을 읽다 잠이 들지요. 이 역으로 2023년 칸 영화제 남우주연상을 받은 야쿠쇼 고지의 조용한 얼굴을 따라가다 보면, 크게 이루는 것 없이 하루를 아끼며 사는 일이 얼마나 충만할 수 있는지 영화가 말없이 보여 줍니다.",
+    "after": "꼭 어딘가에 닿지 않아도 괜찮은 하루, 오늘은 그런 시간을 나에게 조금 허락해 보면 어떨까요."
+   }
+  },
+  "english": {
+   "title": "친구에게 책장 조립 도와 달라고 부탁하기",
+   "titleEn": "Asking a Friend to Help Put Together a Bookshelf",
+   "situation": "새로 산 책장을 혼자 조립하다 막힌 A가 친구 B에게 도움을 청해요.",
+   "lines": [
+    [
+     "A",
+     "Hey, are you busy Saturday? Could you give me a hand with something?",
+     "토요일에 바빠? 뭐 좀 도와줄 수 있어?"
+    ],
+    [
+     "B",
+     "Sure, what's up?",
+     "그럼, 무슨 일인데?"
+    ],
+    [
+     "A",
+     "I bought a bookshelf, and I've been trying to put it together myself. It's not going well.",
+     "책장을 샀는데 혼자 조립해 보려니 영 잘 안 되네."
+    ],
+    [
+     "B",
+     "Ha, let me guess. You skipped the instructions?",
+     "하하, 맞혀 볼까. 설명서 건너뛰었지?"
+    ],
+    [
+     "A",
+     "Guilty. I figured I could just eyeball it. Now I've got six screws left over.",
+     "들켰네. 그냥 대충 보고 하면 될 줄 알았지. 근데 나사가 여섯 개나 남았어."
+    ],
+    [
+     "B",
+     "Yeah, that's never a good sign. Honestly, some of those are a two-person job.",
+     "응, 그건 절대 좋은 징조가 아니야. 솔직히 그런 건 두 사람이 해야 하는 일이야."
+    ],
+    [
+     "A",
+     "Tell me about it. I'm all thumbs with this stuff.",
+     "내 말이. 나 이런 거엔 완전 똥손이야."
+    ],
+    [
+     "B",
+     "No worries. I'll bring my drill, and we'll knock it out in an hour.",
+     "걱정 마. 내가 드릴 가져갈게. 한 시간이면 끝내자."
+    ],
+    [
+     "A",
+     "You're the best. Pizza's on me, obviously.",
+     "역시 너밖에 없다. 피자는 당연히 내가 살게."
+    ],
+    [
+     "B",
+     "Now you're talking. See you around noon?",
+     "그래야지. 정오쯤 볼까?"
+    ]
+   ],
+   "expressions": [
+    {
+     "en": "give (someone) a hand",
+     "ko": "‘(손을 보태) 도와주다’. 짐 옮기기나 조립처럼 몸을 써서 도와야 하는 일을 부탁할 때 자주 써요.",
+     "eg": "Can you give me a hand with these grocery bags?"
+    },
+    {
+     "en": "put (something) together",
+     "ko": "‘(부품을) 조립하다’. 가구, 장난감, 퍼즐처럼 조각을 맞춰 완성할 때 써요.",
+     "eg": "It took us all night to put the crib together."
+    },
+    {
+     "en": "eyeball it",
+     "ko": "‘눈대중으로 하다, 대충 보고 하다’. 자로 재거나 계량하지 않고 감으로 맞출 때 쓰는 편한 말이에요.",
+     "eg": "I never measure the rice. I just eyeball it."
+    },
+    {
+     "en": "be all thumbs",
+     "ko": "‘손재주가 없다, 손이 서툴다’. 손가락이 다 엄지인 것처럼 손으로 하는 일이 어설프다는 뜻이에요.",
+     "eg": "I'm all thumbs when it comes to wrapping presents."
+    },
+    {
+     "en": "knock (something) out",
+     "ko": "‘(일을) 후딱 해치우다’. 해야 할 일을 빠르게 끝내 버린다는 느낌의 구어 표현이에요.",
+     "eg": "Let's knock out the dishes before the movie starts."
+    }
+   ],
+   "pattern": {
+    "en": "I figured I could just ~.",
+    "ko": "‘그냥 ~하면 될 줄 알았어’. 대화의 ‘I figured I could just eyeball it.’처럼 쉽게 될 거라 생각했는데 예상과 달랐을 때, 가볍게 털어놓으며 써요. figured는 여기서 ‘생각했다, 짐작했다’는 뜻이에요.",
+    "examples": [
+     [
+      "I <b>figured</b> I could just <b>wing</b> it.",
+      "그냥 즉석에서 하면 될 줄 알았어."
+     ],
+     [
+      "I <b>figured</b> we could just <b>walk</b> there.",
+      "그냥 걸어가면 될 줄 알았지."
+     ],
+     [
+      "I <b>figured</b> I could <b>fix</b> it myself.",
+      "내가 혼자 고칠 수 있을 줄 알았어."
+     ]
+    ]
+   }
+  },
+  "news": [
+   {
+    "region": "말레이시아",
+    "tag": "교통 · 생활비",
+    "important": true,
+    "icon": "bus",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"8\" y=\"18\" width=\"16\" height=\"34\" rx=\"2\"/><path d=\"M22 30h44v7H22z\"/><path d=\"M6 52h60\"/></g><path d=\"M6 52h60\" stroke=\"#4A2E1A\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"8\" y=\"18\" width=\"16\" height=\"34\" rx=\"2\" fill=\"#3A6EA5\" stroke=\"#1F2A36\" stroke-width=\"1.5\"/><path d=\"M6 19l10-7 10 7z\" fill=\"#C8553D\" stroke=\"#7A2E1E\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><rect x=\"11\" y=\"23\" width=\"10\" height=\"8\" rx=\"1\" fill=\"#A9D9EC\" stroke=\"#1F2A36\" stroke-width=\"1.1\"/><rect x=\"22\" y=\"30\" width=\"44\" height=\"7\" rx=\"3.5\" fill=\"#FBF7EF\" stroke=\"#4A2E1A\" stroke-width=\"1.5\"/><path d=\"M30 30l-3 7M40 30l-3 7M50 30l-3 7M60 30l-3 7\" stroke=\"#C8553D\" stroke-width=\"3.2\"/><rect x=\"22\" y=\"30\" width=\"44\" height=\"7\" rx=\"3.5\" fill=\"none\" stroke=\"#4A2E1A\" stroke-width=\"1.5\"/><circle cx=\"23\" cy=\"33.5\" r=\"3.2\" fill=\"#F2CF6B\" stroke=\"#8A5A12\" stroke-width=\"1.1\"/><circle cx=\"16\" cy=\"40\" r=\"2.2\" fill=\"#6BAF5B\" stroke=\"#2F5D49\" stroke-width=\"1\"/><path d=\"M10 46h12\" stroke=\"#A9D9EC\" stroke-width=\"1.4\" stroke-linecap=\"round\"/>"
+    },
+    "title": "성탄 연휴 통행료 50% 할인, 23~24일",
+    "titleEn": "Highway Tolls Cut by 50% for Christmas, December 23–24",
+    "lead": "크리스마스를 앞두고 12월 23일 0시부터 24일 밤 11시 59분까지 48시간 동안 전국 고속도로 통행료가 반값이 된다고, 파미 파질 통신부 장관이 12월 16일 내각 회의 뒤 브리핑에서 밝혔다고 말레이메일이 전했어요. 자가용(1종)으로 고속도로를 오가는 분들이 대상이에요.",
+    "pts": [
+     "전국 모든 요금소의 1종 자가용과 페낭 대교의 2종 차량이 할인을 받아요",
+     "싱가포르로 이어지는 조호르의 술탄 이스칸다르 빌딩(BSI)과 세컨드 링크 탄중 쿠팡(TTK) 요금소는 할인에서 빠져요",
+     "춘절 할인은 2027년 2월 4~5일이고, 하리 라야 아이딜피트리 할인 날짜는 공공사업부가 나중에 발표해요"
+    ],
+    "info": [
+     [
+      "할인",
+      "12월 23일 0:00 ~ 24일 23:59"
+     ],
+     [
+      "대상",
+      "1종 자가용 (페낭 대교는 2종 포함)"
+     ],
+     [
+      "준비",
+      "터치앤고 카드 · RFID 전자지갑 잔액 확인"
+     ]
+    ],
+    "src": "Malay Mail · 12.16",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/16/putrajaya-announces-50pc-highway-toll-discount-for-christmas-cny-and-hari-raya/247424"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "음식",
+    "icon": "bowl",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M9 29h54a27 21 0 0 1-54 0z\"/><path d=\"M44 27L58 9M50 28L64 12\"/><rect x=\"27\" y=\"48\" width=\"18\" height=\"6\" rx=\"2\"/></g><path d=\"M44 27L58 9M50 28L64 12\" stroke=\"#2B2B28\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"27\" y=\"48\" width=\"18\" height=\"6\" rx=\"2\" fill=\"#E9DFD1\" stroke=\"#4A2E1A\" stroke-width=\"1.3\"/><ellipse cx=\"36\" cy=\"29\" rx=\"27\" ry=\"6\" fill=\"#F3E6CC\" stroke=\"#4A2E1A\" stroke-width=\"1.4\"/><path d=\"M15 29q3-2.5 6 0t6 0 6 0 6 0 6 0 6 0\" fill=\"none\" stroke=\"#E0B44A\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M18 31.5q3-2.5 6 0t6 0 6 0\" fill=\"none\" stroke=\"#E0B44A\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M37 26q2-3 6-2l7-1q3 0 3 2.5t-3 2.5l-7-1q-4 1-6-1z\" fill=\"#F7EEDC\" stroke=\"#8A6A3A\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M20 26.5h9l1 3h-9z\" fill=\"#C8553D\" stroke=\"#7A2E1E\" stroke-width=\"1\"/><circle cx=\"47\" cy=\"31\" r=\"1.4\" fill=\"#6BAF5B\"/><circle cx=\"51\" cy=\"30\" r=\"1.2\" fill=\"#6BAF5B\"/><path d=\"M9 29h54a27 21 0 0 1-54 0z\" fill=\"#FBF7EF\" stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M13 36q23 7 46 0\" fill=\"none\" stroke=\"#3A6EA5\" stroke-width=\"2\"/><path d=\"M20 44q16 5 32 0\" fill=\"none\" stroke=\"#3A6EA5\" stroke-width=\"1.2\"/>"
+    },
+    "title": "케퐁 밍샨의 돼지뼈 국수와 새우 토스트",
+    "titleEn": "Pork Bone Noodles and Shrimp Toast at Kepong's Restoran Ming Shan",
+    "lead": "쿠알라룸푸르 케퐁의 ‘밍샨 레스토랑(Restoran Ming Shan)’을 말레이메일 음식 칼럼이 소개했어요. 홍콩풍 메뉴를 곁들인, 조금 색다른 돼지고기 국수집이에요.",
+    "pts": [
+     "대표 메뉴 돼지뼈 국수(RM17.70)는 진화햄과 돼지갈비를 넣은 크리미한 육수에 손으로 뽑은 면을 내요",
+     "발효 홍두부 바삭 돼지고기 국수(RM12.85)는 라드 향 진한 검은 소스에 온센 달걀을 올려요",
+     "칼럼니스트가 직접 값을 낸 독립 리뷰로, 육수와 비빔면, 새우 토스트(RM12.50)는 칭찬했지만 닭날개 소스는 묽다고 했어요"
+    ],
+    "info": [
+     [
+      "어디",
+      "38 Jalan Ambong 4, Kepong, KL"
+     ],
+     [
+      "운영",
+      "매일 오전 8시~오후 3시"
+     ]
+    ],
+    "src": "Malay Mail · 12.16",
+    "url": "https://www.malaymail.com/news/eat-drink/2026/12/16/kepongs-restoran-ming-shan-offers-a-different-kind-of-pork-noodles-and-other-hong-kong-inspired-bites-like-shrimp-toast/247313"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "유산 · 이야기",
+    "icon": "leaf",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M8 20v24M64 20v24\"/><path d=\"M8 20q28 22 56 0\"/><path d=\"M6 38h60v8H6z\"/><ellipse cx=\"36\" cy=\"52\" rx=\"28\" ry=\"5\"/></g><ellipse cx=\"36\" cy=\"52\" rx=\"28\" ry=\"5\" fill=\"#5BA7D6\" stroke=\"#2F4F6B\" stroke-width=\"1.4\"/><path d=\"M20 52q4-2 8 0M40 53q4-2 8 0\" fill=\"none\" stroke=\"#DDF0FA\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><path d=\"M8 20q28 22 56 0\" fill=\"none\" stroke=\"#4A2E1A\" stroke-width=\"1.6\"/><path d=\"M16 26v12M24 31v7M32 33v5M40 33v5M48 31v7M56 26v12\" stroke=\"#4A2E1A\" stroke-width=\"1.1\"/><rect x=\"6\" y=\"38\" width=\"60\" height=\"5\" rx=\"1\" fill=\"#B07A4A\" stroke=\"#4A2E1A\" stroke-width=\"1.4\"/><path d=\"M14 38v5M22 38v5M30 38v5M38 38v5M46 38v5M54 38v5\" stroke=\"#8C5A3A\" stroke-width=\"1\"/><rect x=\"5.5\" y=\"17\" width=\"5\" height=\"27\" rx=\"1.5\" fill=\"#8C5A3A\" stroke=\"#4A2E1A\" stroke-width=\"1.4\"/><rect x=\"61.5\" y=\"17\" width=\"5\" height=\"27\" rx=\"1.5\" fill=\"#8C5A3A\" stroke=\"#4A2E1A\" stroke-width=\"1.4\"/><path d=\"M14 48q-3-6 2-9\" fill=\"none\" stroke=\"#5FAE78\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M58 48q3-6-2-9\" fill=\"none\" stroke=\"#5FAE78\" stroke-width=\"2\" stroke-linecap=\"round\"/>"
+    },
+    "title": "현수교 옆 물웅덩이, 루복 안투의 전설",
+    "titleEn": "The Iban Legends Behind the Name of Lubok Antu",
+    "lead": "사라왁 스리아만에서 차로 한 시간 반쯤 가면 나오는 루복 안투(Lubok Antu)에는, 마을 이름의 유래가 됐다는 강가 물웅덩이가 오래된 현수교 옆에 있다고 FMT가 베르나마를 인용해 전했어요. 이 웅덩이에는 이반족 전설이 두 가지 전해 와요.",
+    "pts": [
+     "부이 판자이의 앙기 루뭇(58) 씨가 전하는 이야기로는, 바탕 아이 상류를 치러 온 침입자들이 병에 걸려 하나둘 숨졌고 불어난 강물이 이들을 웅덩이로 실어 왔대요",
+     "또 다른 전설에서는 영혼의 세계 판가우 리바우의 전사 붕아이 누잉이 치리·잠피 형제와 칼날 겨루기를 하다 웅덩이 옆 큰 바위를 내리쳤대요",
+     "‘안투(antu)’는 죽은 이나 그 영혼을 뜻하고, 마을은 쿠칭에서 약 260km 떨어진 서칼리만탄 국경 가까이에 있어요"
+    ],
+    "info": [
+     [
+      "어디",
+      "루복 안투, 사라왁 (스리아만 인근)"
+     ],
+     [
+      "가까이",
+      "바탕 아이 댐 · 바탕 아이 국립공원"
+     ]
+    ],
+    "src": "FMT (Bernama) · 12.16",
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/16/the-iban-legends-behind-lubok-antu"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "커뮤니티 · 배움",
+    "icon": "book",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"10\" y=\"10\" width=\"34\" height=\"42\" rx=\"2\"/><path d=\"M46 50L60 14l5 2-14 36-5 4z\"/></g><rect x=\"10\" y=\"10\" width=\"34\" height=\"42\" rx=\"2\" fill=\"#FBF7EF\" stroke=\"#2F3B45\" stroke-width=\"1.5\"/><path d=\"M10 10h8v42h-8z\" fill=\"#C8553D\" stroke=\"#2F3B45\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M23 20h16M23 27h16M23 34h12\" stroke=\"#9FAAB0\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M23 41q3-4 6 0t6 0\" fill=\"none\" stroke=\"#2F3B45\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><g stroke=\"#4A2E1A\" stroke-width=\"1.3\" stroke-linejoin=\"round\"><path d=\"M46 50L60 14l5 2-14 36z\" fill=\"#F2CF6B\"/><path d=\"M60 14l1-3 5 2-1 3z\" fill=\"#E58C8C\"/><path d=\"M46 50l5 2-5 4z\" fill=\"#F0C987\"/></g><g stroke=\"#4A2E1A\" stroke-width=\".9\"><circle cx=\"14\" cy=\"56\" r=\"2.4\" fill=\"#C8553D\"/><circle cx=\"19.5\" cy=\"57\" r=\"2.4\" fill=\"#F2CF6B\"/><circle cx=\"25\" cy=\"57.5\" r=\"2.4\" fill=\"#2F3B45\"/><circle cx=\"30.5\" cy=\"57\" r=\"2.4\" fill=\"#FBF7EF\"/><circle cx=\"36\" cy=\"56\" r=\"2.4\" fill=\"#C8553D\"/></g>"
+    },
+    "title": "구슬 공예 장인들, 마을 교실에서 글을 배우다",
+    "titleEn": "Sabah's Rungus Craftswomen Find Independence in a Village Classroom",
+    "lead": "사바 마퉁공의 룽구스족 마을 캄풍 이누키란에서 여성 18명이 성인 문해 교실에 등록해 읽기와 쓰기, 셈을 배우고 있다고 FMT가 베르나마를 인용해 전했어요. 지역개발부의 기능 문해 교육 프로그램으로, 일주일에 세 번씩 1년 동안 열려요.",
+    "pts": [
+     "룽구스 전통 의상에 쓰는 구슬 장신구를 만드는 크리스닐 둥우톤(55) 씨는 이제 휴대폰으로 메시지를 쓰고, 판매 기록을 남기고, SNS로 작품을 알려요",
+     "형편 때문에 학교에 가지 못했던 로스나 발란다(59) 씨는 약 봉투 설명을 읽고 서류를 채워, 주택 지원 신청도 혼자 해냈어요",
+     "인구 약 400명의 이 마을에서는 구슬 공예와 손으로 짠 직물, 리부리부 줄기로 엮은 리나고 바구니를 만들어요"
+    ],
+    "info": [
+     [
+      "어디",
+      "캄풍 이누키란, 마퉁공 (사바)"
+     ],
+     [
+      "수업",
+      "주 3회, 1년 과정"
+     ]
+    ],
+    "src": "FMT (Bernama) · 12.15",
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/15/sabahs-rungus-craftswomen-find-independence-in-village-classroom"
+   },
+   {
+    "region": "세계",
+    "tag": "시험 일정",
+    "icon": "school",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"12\" y=\"7\" width=\"36\" height=\"46\" rx=\"2\"/><circle cx=\"50\" cy=\"42\" r=\"11\"/><path d=\"M44 50l-3 9 5-2 3 4 2-9M56 50l3 9-5-2-3 4-2-9\"/></g><rect x=\"12\" y=\"7\" width=\"36\" height=\"46\" rx=\"2\" fill=\"#FBF7EF\" stroke=\"#2F3B45\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"7\" width=\"36\" height=\"7\" rx=\"2\" fill=\"#2F6B5A\" stroke=\"#2F3B45\" stroke-width=\"1.5\"/><path d=\"M17 21h18M17 27h24M17 33h14M17 39h10\" stroke=\"#9FAAB0\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"34\" y=\"19\" width=\"8\" height=\"5\" rx=\"1\" fill=\"#F2CF6B\" stroke=\"#8A5A12\" stroke-width=\"1\"/><g stroke=\"#7A2E1E\" stroke-width=\"1.2\" stroke-linejoin=\"round\"><path d=\"M44 50l-3 9 5-2 3 4 2-9z\" fill=\"#C8553D\"/><path d=\"M56 50l3 9-5-2-3 4-2-9z\" fill=\"#C8553D\"/></g><circle cx=\"50\" cy=\"42\" r=\"11\" fill=\"#F2CF6B\" stroke=\"#8A5A12\" stroke-width=\"1.5\"/><circle cx=\"50\" cy=\"42\" r=\"7.5\" fill=\"#F7D36B\" stroke=\"#C98B1E\" stroke-width=\"1.2\"/><path d=\"M50 37.5l1.4 2.9 3.2.5-2.3 2.2.5 3.2-2.8-1.5-2.8 1.5.5-3.2-2.3-2.2 3.2-.5z\" fill=\"#FFF6D6\" stroke=\"#8A5A12\" stroke-width=\".8\" stroke-linejoin=\"round\"/>"
+    },
+    "title": "에덱셀 IGCSE 11월 결과, 1월 21일 공개",
+    "titleEn": "Pearson Edexcel International GCSE November 2026 Results Out January 21",
+    "lead": "피어슨 에덱셀이 2026~2027년 주요 일정표에서 2026년 11월 시리즈 International GCSE 결과를 2027년 1월 21일 학생들에게 공개한다고 안내했어요. 지난 11월 시험을 본 자녀나 내년 시험을 준비하는 가정에 해당돼요.",
+    "pts": [
+     "11월 International GCSE 결과는 1월 20일 학교(시험 센터)에 먼저, 1월 21일 학생에게 공개돼요",
+     "1월 International A 레벨(IAL) 결과는 학교에 3월 3일, 학생에게 3월 4일 공개돼요",
+     "2027년 6월 IAL과 International GCSE의 국제 센터 접수 마감은 3월 21일이고, 22일부터 지연 접수 수수료가 붙어요"
+    ],
+    "info": [
+     [
+      "대상",
+      "에덱셀 International GCSE · IAL 응시생"
+     ],
+     [
+      "결과",
+      "1월 21일 (IGCSE 11월) · 3월 4일 (IAL 1월)"
+     ],
+     [
+      "확인",
+      "Pearson 공식 일정표 · 학교 시험 담당"
+     ]
+    ],
+    "src": "Pearson 공식 안내",
+    "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Information-manual/1-key-dates-2026-2027.pdf"
+   },
+   {
+    "region": "세계",
+    "tag": "자연 · 과학",
+    "icon": "turtle",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M14 40q-4-6 2-10\"/><ellipse cx=\"32\" cy=\"36\" rx=\"17\" ry=\"11\"/><path d=\"M44 30q10 0 19 7q-9 4-19 3z\"/><path d=\"M8 50h56\"/></g><path d=\"M8 50h56\" stroke=\"#2F5D49\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M14 41q-6-3-6-9\" fill=\"none\" stroke=\"#7A5A44\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><g stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M24 44l-2 6M38 44l2 6M44 42l3 7\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"32\" cy=\"36\" rx=\"17\" ry=\"11\" fill=\"#9A7A5E\"/><path d=\"M44 29q10 0 19 8q-9 4-19 3z\" fill=\"#B08F70\"/></g><path d=\"M20 44q10 4 22 0\" fill=\"none\" stroke=\"#D8C2A6\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"62.5\" cy=\"37\" r=\"1.8\" fill=\"#E58C8C\" stroke=\"#4A2E1A\" stroke-width=\".9\"/><ellipse cx=\"44\" cy=\"29\" rx=\"3.6\" ry=\"3\" fill=\"#C7A486\" stroke=\"#4A2E1A\" stroke-width=\"1.2\"/><circle cx=\"51\" cy=\"33\" r=\"1.6\" fill=\"#1B2321\"/><circle cx=\"51.5\" cy=\"32.5\" r=\".55\" fill=\"#fff\"/><path d=\"M60 38l5 2M60 36l5-1\" stroke=\"#4A2E1A\" stroke-width=\".8\" stroke-linecap=\"round\"/><path d=\"M22 31q6-5 14-5\" fill=\"none\" stroke=\"#C7A486\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M48 49l3-5 3 5M54 49l2-4 2 4\" fill=\"none\" stroke=\"#5FAE78\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+    },
+    "title": "80여 년 만의 미국 새 포유류, 작은 뒤쥐",
+    "titleEn": "A Tiny Colorado Shrew Is the First New US Land Mammal in More Than 80 Years",
+    "lead": "미국 콜로라도대 볼더 캠퍼스의 크리스티 매케인 교수 연구팀이 콜로라도 샌후안산맥에서 새로운 뒤쥐 ‘미푸부치 뒤쥐(Sorex miipuvuchi)’를 찾아냈다고 USA투데이가 전했어요. 연구 결과는 12월 14일 학술지 『저널 오브 매멀로지』에 실렸어요.",
+    "pts": [
+     "새로 채집한 표본으로 확인한 미국의 새 육상 포유류는 1938년 텍사스의 포켓마우스(Perognathus collis) 이후 처음이에요",
+     "몸길이는 약 3인치, 무게는 5센트 동전보다 가볍고, 해발 7,600~8,500피트의 좁은 지역에서만 발견됐어요",
+     "2012년 첫 표본 뒤 2024년 두 마리를 더 잡아 마이크로 CT와 DNA 분석으로 새 종임을 확인했고, 이름은 유트족 말로 ‘아주 작은’이라는 뜻이에요"
+    ],
+    "info": [
+     [
+      "어디",
+      "샌후안산맥, 콜로라도 (미국)"
+     ],
+     [
+      "학술지",
+      "Journal of Mammalogy (12월 14일)"
+     ],
+     [
+      "지금까지",
+      "9마리 확인"
+     ]
+    ],
+    "src": "USA TODAY · 12.16",
+    "url": "https://www.yahoo.com/news/science/articles/scientists-discover-us-mammal-first-184219512.html"
+   }
+  ],
+  "trend": {
+   "title": "이케아, 동말레이시아 첫 매장을 쿠칭에",
+   "titleEn": "IKEA Opens Its First East Malaysia Store, a Small-Format Outlet in Kuching",
+   "asOf": "2026년 12월 5일 보도 기준",
+   "body": "이케아(IKEA) 말레이시아가 사라왁 쿠칭 바투 카와의 파인스 몰(The Pines Mall)에 동말레이시아 첫 매장이자 말레이시아 첫 소형 매장인 ‘이케아 쿠칭’을 열었다고 보르네오 포스트가 보도했습니다. 같은 날인 11월 27일에는 쿠칭 국제공항 수하물 컨베이어 벨트에 이케아 제품과 선물 가방을 올려 도착 승객들을 맞았습니다.",
+   "points": [
+    "매장에는 약 5,000가지 홈퍼니싱 제품이 있고, 가격은 말레이반도 매장과 같습니다.",
+    "일부 제품은 그 자리에서 사 갈 수 있고, 나머지는 배달이나 픽업으로 받을 수 있습니다.",
+    "공항 이벤트에서는 약 800개 품목을 도착 승객에게 나눠 주었고, 출구 기둥에는 ‘이케아가 왔다’는 뜻의 사라왁 말 ‘IKEA Dah Sampei’가 걸렸습니다.",
+    "이케아 푸드는 스웨덴 미트볼, 커리퍼프, 치킨 소시지 번, 소프트 아이스크림을 들고 가는(grab-and-go) 방식으로 팝니다."
+   ],
+   "src": [
+    [
+     "The Borneo Post (2026.12.05)",
+     "https://www.theborneopost.com/2026/12/05/ikea-welcomes-arriving-passengers-at-kuching-airport-on-store-opening-day/"
+    ]
+   ]
+  },
+  "life": {
+   "title": "몬순 철 동해안 섬 여행, 알고 가세요",
+   "titleEn": "East Coast Islands in Monsoon Season: What to Know Before You Go",
+   "intro": "연말 휴가철이지만 말레이반도 동해안은 북동 몬순이 한창이에요. 페르헨티안이나 르당 같은 섬 여행을 생각한다면 이 시기의 사정을 먼저 알아 두세요.",
+   "tips": [
+    [
+     "성수기는 3~10월",
+     "더스타가 전한 베르나마 보도에 따르면 페르헨티안섬은 3~10월이 성수기이고, 몬순 철에는 찾는 사람이 훨씬 적습니다."
+    ],
+    [
+     "숙소 열에 아홉은 문을 닫아요",
+     "2026년 11월 보도 기준 페르헨티안섬 숙소 80여 곳 가운데 약 90%가 거친 바다 때문에 10월 말부터 문을 닫았고, 운영자 대부분은 이 기간에 수리와 단장을 합니다."
+    ],
+    [
+     "‘섬 폐쇄’ 공식 발표는 없어요",
+     "트렝가누 주정부는 몬순 철에 섬을 닫으라는 공식 지시를 내리지 않고 운영 여부는 업체가 정합니다. 2025년 베르나마 보도에 따르면 르당과 페르헨티안의 큰 리조트 몇 곳은 수요에 따라 문을 엽니다."
+    ],
+    [
+     "비가 내내 오는 건 아니에요",
+     "주정부 관계자는 몬순이 11월부터 2~3월까지 이어지지만 비가 계속 오지는 않아 한 달에 서너 번은 배가 들어갈 수 있고, 파도가 높으면 배가 뜨지 않는다고 설명했습니다."
+    ],
+    [
+     "구명조끼는 필수",
+     "같은 관계자는 구명조끼 착용이 매우 중요하고 의무라고 강조했습니다. 올해는 쿠알라 브숫 관광 선착장도 몬순으로 당국이 닫았습니다."
+    ]
+   ],
+   "src": [
+    [
+     "The Star (Bernama, 2026.11.04)",
+     "https://www.thestar.com.my/news/nation/2026/11/04/northeast-monsoon-rough-seas-shut-most-pulau-perhentian-accommodation"
+    ],
+    [
+     "Bernama (2025.10.15)",
+     "https://bernama.com/misc/rss/news.php?id=2479224"
+    ]
+   ]
+  },
+  "music": {
+   "title": "This Christmas",
+   "artist": "태연 (Taeyeon)",
+   "year": "2017",
+   "mood": "크리스마스를 여드레 앞둔 목요일 저녁",
+   "why": "2017년 12월 12일 크리스마스 미니앨범 『This Christmas: Winter Is Coming』의 타이틀곡으로 나와 가온 디지털 차트 2위로 데뷔한 발라드입니다. 웅장한 오케스트라 위에서 섬세하게 시작해 힘 있게 뻗어 가는 목소리가 돋보이니, 트리 조명을 켜 둔 저녁에 들어 보세요.",
+   "query": "Taeyeon This Christmas 태연"
+  },
+  "shows": {
+    "intro": "쿠알라룸푸르와 클랑밸리에서 지금 볼 수 있거나 곧 열리는 전시와 공연입니다.",
+    "items": [
+     {"kind": "전시", "title": "오늘까지 이 땅을 누리며 (until today to enjoy this land)", "when": "12월 13일 ~ 2027년 5월 9일", "where": "일함 갤러리 (ILHAM Gallery) 5층, 쿠알라룸푸르", "memo": "네팔의 칼라 쿨로(Kalā Kulo)와 함께 꾸민 전시로, 여러 작가와 그룹이 가족의 기억과 삶의 경험을 바탕으로 거의 두 세기에 걸친 이주와 이산을 풀어냅니다.", "url": "https://ilhamgallery.com/exhibitions/until-today/"},
+     {"kind": "전시", "title": "쉬자웨이: 시간이 흐를수록 늘 모호한 (Chia-Wei Hsu: Always Ambiguous With the Passage of Time)", "when": "2027년 2월 28일까지", "where": "일함 갤러리 (ILHAM Gallery) 3층, 쿠알라룸푸르", "memo": "대만 작가 쉬자웨이가 영상, 가상현실, 3D 프린팅, 인터랙티브 AI, 드론 영상 등으로 동남아시아와 대만의 역사와 일상, 생태, 시간을 다룬 작품을 선보입니다.", "url": "https://ilhamgallery.com/exhibitions/chiaweihsu/"},
+     {"kind": "전시", "title": "1MDB: 소유를 넘어 (1MDB: Beyond Ownership)", "when": "2027년 5월 1일까지, 매일 오전 9시~오후 5시", "where": "국립미술관 (National Art Gallery) 갤러리 2B, 쿠알라룸푸르", "memo": "1MDB 사건과 관련된 미술품 가운데 파블로 피카소, 모리스 위트릴로, 발튀스, 호안 미로의 작품 네 점을 선보이며, 국립미술관 숍에서 RM5짜리 엽서를 사면 관람할 수 있습니다.", "url": "https://bernama.com/en/news.php?id=2645073"},
+     {"kind": "전시", "title": "툼부 (Tumbuh)", "when": "12월 20일까지", "where": "국립미술관 (National Art Gallery), 쿠알라룸푸르", "memo": "시각예술가 아잠 아리스와 유키 문이 코코넛 껍질 300kg과 짚, 코이어 밧줄로 만든 높이 14피트(427cm)의 조각입니다.", "url": "https://www.malaymail.com/news/life/2026/12/08/from-farm-waste-to-art-300kg-of-coconut-husk-becomes-14ft-sculpture-at-national-art-gallery/246294"},
+     {"kind": "무용", "title": "타크타 마하사리 (TAKHTA MAHASARI)", "when": "12월 18~20일 오후 8시 30분", "where": "KLPac 펜타스 1 (Pentas 1)", "memo": "냘라 댄스 시어터(Nyala Dance Theatre)가 안무가 케롤 모타르와 함께 말레이-누산타라의 예술과 전통을 새롭게 풀어낸 90분(휴식 없음) 신작 무용으로, 말레이어로 공연합니다.", "url": "https://www.klpac.org/shows/takhta-mahasari/"},
+     {"kind": "콘서트", "title": "랜시 페스트: 더 파이널 (LANXY FEST: THE FINAL)", "when": "12월 19일(토) 오후 5시", "where": "KLPac 펜타스 2 (Pentas 2)", "memo": "랜시 레코드(Lanxy Records)가 말레이시아 중국어권 음악 신의 얼터너티브, 인디, 팝, 록 음악인을 모은 360분(휴식 없음) 공연으로, HOW1E, J308, sunOceanus 등이 무대에 섭니다.", "url": "https://www.klpac.org/shows/lanxy-fest-the-final/"}
+    ]
+   },
+  "fact": {
+   "title": "1903년 12월 17일, 라이트 형제의 첫 비행",
+   "titleEn": "December 17, 1903: The Wright Brothers' First Flights",
+   "body": "1903년 12월 17일, 오빌과 윌버 라이트 형제는 미국 노스캐롤라이나주 키티호크 부근(지금의 킬데빌힐스)에서 직접 만든 ‘라이트 플라이어’로 네 차례 비행했습니다. 오빌이 조종한 첫 비행은 12초 동안 120피트(37m)를 날았고, 사진으로 남은 바로 그 비행입니다. 그날 마지막인 네 번째 비행에서는 윌버가 59초 동안 852피트(260m)를 날았습니다.",
+   "more": [
+    "형제는 번갈아 조종했고, 비행 높이는 약 10피트(3m)였으며 모두 거의 직선으로 날았습니다.",
+    "네 번째 착륙 몇 분 뒤 강한 돌풍에 기체가 뒤집혀 크게 부서졌고, 플라이어는 다시 날지 못했습니다.",
+    "기체는 1928년 런던 과학박물관으로 갔다가 1948년 미국으로 돌아왔고, 지금은 워싱턴 D.C.의 국립항공우주박물관에 전시돼 있습니다."
+   ],
+   "src": [
+    [
+     "Wikipedia: Wright Flyer",
+     "https://en.wikipedia.org/wiki/Wright_Flyer"
+    ]
+   ]
+  }
+ },
+ {
   "date": "2026-12-16",
   "quote": {
    "ko": "자부심은 우리가 스스로를 어떻게 여기느냐에 더 가깝고, 허영심은 남들이 우리를 어떻게 생각해 주기를 바라느냐에 더 가깝다.",
@@ -2303,446 +2698,6 @@ const DAYS = [
     [
      "Wikipedia: Guglielmo Marconi",
      "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
-    ]
-   ]
-  }
- },
- {
-  "date": "2026-12-11",
-  "quote": {
-   "ko": "처음에 사람들은 낯설고 새로운 일이 이루어질 수 있다는 것을 믿으려 하지 않는다. 그러다 이루어질 수도 있겠다고 바라기 시작하고, 이루어질 수 있음을 보게 되고, 마침내 그 일이 이루어지면 온 세상은 왜 몇백 년 전에는 그것을 하지 못했을까 의아해한다.",
-   "en": "At first people refuse to believe that a strange new thing can be done, then they begin to hope it can be done, then they see it can be done—then it is done and all the world wonders why it was not done centuries ago.",
-   "by": "프랜시스 호지슨 버넷, 『비밀의 화원』 (1911)",
-   "pick": {
-    "kind": "영화",
-    "title": "옥토버 스카이 (October Sky, 1999) · 조 존스턴 감독",
-    "gist": "1957년 10월, 미국 웨스트버지니아의 탄광 마을 콜우드에 사는 열일곱 살 호머 히컴(제이크 질렌할)은 마을 하늘 위를 지나가는 소련의 인공위성 스푸트니크 1호를 보고 로켓을 만들어 보기로 마음먹습니다. 탄광을 이끄는 아버지 존(크리스 쿠퍼)은 아들이 탄광에서 일하기를 바라지만, 영리한 친구 퀜틴을 비롯한 친구들과 아이들을 격려하는 라일리 선생님(로라 던)이 그 곁에 함께하지요. 호머 히컴 주니어의 회고록 『로켓 보이즈』를 바탕으로 한 이 영화는, 처음엔 아무도 믿지 않던 꿈이 몇 번이고 다시 쏘아 올려지며 조금씩 하늘에 가까워지는 과정을 담담하고 따뜻하게 보여 줍니다.",
-    "after": "아직 누구도 믿어 주지 않는 일을 붙들고 있다면, 그건 이제 막 ‘바라기 시작하는’ 자리에 와 있다는 뜻일지도 몰라요."
-   }
-  },
-  "english": {
-   "title": "금요일 밤, 룸메이트와 저녁 배달 메뉴 고르기",
-   "titleEn": "Deciding What to Order for Dinner on a Friday Night",
-   "situation": "한 주를 마친 금요일 저녁, 지친 A와 룸메이트 B가 오늘 저녁을 시켜 먹을지, 무엇을 먹을지 의논해요.",
-   "lines": [
-    [
-     "A",
-     "I'm starving. Want to just order in tonight?",
-     "배고파 죽겠다. 오늘은 그냥 시켜 먹을래?"
-    ],
-    [
-     "B",
-     "Totally. I'm way too tired to cook. What are you in the mood for?",
-     "완전 좋아. 너무 피곤해서 요리는 못 하겠어. 뭐 먹고 싶은데?"
-    ],
-    [
-     "A",
-     "I could go for Thai, but we just had that on Tuesday.",
-     "태국 음식이 당기긴 하는데, 화요일에 먹었잖아."
-    ],
-    [
-     "B",
-     "True. How about that new ramen place on Fifth? I've heard good things.",
-     "맞다. 5번가에 새로 생긴 라멘집은 어때? 괜찮다는 얘기 들었어."
-    ],
-    [
-     "A",
-     "Oh, I've been dying to try it. Do they deliver, though?",
-     "아, 거기 진짜 가 보고 싶었어. 근데 배달 돼?"
-    ],
-    [
-     "B",
-     "Let me check. Yep, but it says it'll take about an hour.",
-     "잠깐 볼게. 응, 되는데 한 시간쯤 걸린대."
-    ],
-    [
-     "A",
-     "An hour? I'll be hangry by then. Why don't we just pick it up?",
-     "한 시간? 그때쯤이면 배고파서 짜증 날 거야. 그냥 우리가 가지러 가는 건 어때?"
-    ],
-    [
-     "B",
-     "Fine by me. It's only a ten-minute walk anyway.",
-     "난 좋아. 어차피 걸어서 10분밖에 안 걸려."
-    ],
-    [
-     "A",
-     "Perfect. And dinner's on me this time. You got it last week.",
-     "좋아. 그리고 이번 저녁은 내가 살게. 지난주엔 네가 샀잖아."
-    ],
-    [
-     "B",
-     "Deal. A hot bowl of ramen is going to hit the spot tonight.",
-     "콜. 오늘 같은 밤엔 뜨끈한 라멘 한 그릇이 딱이겠다."
-    ]
-   ],
-   "expressions": [
-    {
-     "en": "order in",
-     "ko": "‘(음식을) 시켜 먹다, 배달시키다’. 밖에 나가 먹는 eat out의 반대로, 집에서 음식을 주문해 먹을 때 써요.",
-     "eg": "It's raining hard. Let's just order in."
-    },
-    {
-     "en": "be in the mood for (something)",
-     "ko": "‘(~이) 당기다, ~하고 싶은 기분이다’. 음식이나 활동을 고를 때 지금 마음이 어떤지 물을 때 자연스러워요.",
-     "eg": "I'm not really in the mood for pizza tonight."
-    },
-    {
-     "en": "I could go for (something)",
-     "ko": "‘(~이) 당기는데, ~ 좀 먹고 싶다’. 강하게 주장하기보다 가볍게 바람을 말하는 부드러운 표현이에요.",
-     "eg": "I could go for a cold drink right now."
-    },
-    {
-     "en": "hangry",
-     "ko": "hungry와 angry를 합친 말로 ‘배가 고파서 짜증 난’. 친구 사이에서 장난스럽게 쓰는 구어예요.",
-     "eg": "Sorry I snapped at you. I get hangry before lunch."
-    },
-    {
-     "en": "hit the spot",
-     "ko": "‘(음식이나 음료가) 딱 원하던 그 맛이다, 딱 좋다’. 먹고 나서 만족스러울 때나 먹기 전에 기대할 때 써요.",
-     "eg": "That iced coffee really hit the spot."
-    }
-   ],
-   "pattern": {
-    "en": "I could go for ~.",
-    "ko": "‘~가 당기는데, ~ 좀 먹고(하고) 싶다’. 대화의 ‘I could go for Thai’처럼 for 뒤에 음식이나 하고 싶은 것을 넣어요. could를 써서 ‘꼭 그래야 한다’는 느낌 없이 부드럽게 들려요.",
-    "examples": [
-     [
-      "I could go for a <b>coffee</b> right now.",
-      "지금 커피 한잔 당긴다."
-     ],
-     [
-      "I could <b>really</b> go for some <b>noodles</b>.",
-      "국수가 정말 먹고 싶다."
-     ],
-     [
-      "I could go for a <b>nap</b> after lunch.",
-      "점심 먹고 낮잠 좀 자고 싶다."
-     ]
-    ]
-   }
-  },
-  "news": [
-   {
-    "region": "말레이시아",
-    "tag": "영화 · 문화",
-    "icon": "art",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"12\" y=\"29\" width=\"48\" height=\"25\" rx=\"2\"/><g transform=\"rotate(-14 12 28)\"><rect x=\"12\" y=\"20\" width=\"48\" height=\"8\" rx=\"1\"/></g></g><rect x=\"12\" y=\"29\" width=\"48\" height=\"25\" rx=\"2\" fill=\"#E8892F\" stroke=\"#4A2E1A\" stroke-width=\"1.5\"/><path d=\"M21 31q4 6 0 11M32 31q-3 5 1 9M45 31q4 6-1 11M55 33q-3 4 0 8M23 52q3-5 7-6M43 52q2-5 6-6\" fill=\"none\" stroke=\"#2B2B28\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"27\" width=\"48\" height=\"4\" fill=\"#2F3B45\" stroke=\"#1B2321\" stroke-width=\"1.2\"/><g transform=\"rotate(-14 12 28)\"><rect x=\"12\" y=\"20\" width=\"48\" height=\"8\" rx=\"1\" fill=\"#FBF7EF\" stroke=\"#1B2321\" stroke-width=\"1.5\"/><path d=\"M19 21l-3 6M29 21l-3 6M39 21l-3 6M49 21l-3 6M58 21l-3 6\" stroke=\"#2F3B45\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></g><circle cx=\"14\" cy=\"28\" r=\"2\" fill=\"#C9A36A\" stroke=\"#4A2E1A\" stroke-width=\"1\"/>"
-    },
-    "title": "P. 람리 고전에서 온 『시토라』, 선댄스 경쟁 부문에",
-    "titleEn": "Malaysian Film Sitora Selected for Sundance 2027's World Cinema Dramatic Competition",
-    "lead": "디판 시나 노르만 감독의 말레이시아 영화 『시토라(Sitora)』가 2027 선댄스 영화제 월드 시네마 드라마 경쟁 부문에 뽑혔다고 베르나마가 전했어요. 파미 파질 통신부 장관이 페이스북으로 소식을 알리며 제작진을 축하했어요.",
-    "pts": [
-     "말레이시아 영화의 전설 P. 람리의 1964년 작품 『시토라 하리마우 자디안(Sitora Harimau Jadian)』에서 영감을 받아, 원작이 나온 지 60여 년 만에 새로 태어난 영화예요",
-     "국립영화개발공사(FINAS)의 ‘필름 인 말레이시아 인센티브(FIMI)’ 지원을 받았어요",
-     "파미 장관은 말레이시아 창작물과 문화유산을 세계 무대에 선보일 기회가 늘어날 것이라고 했어요"
-    ],
-    "info": [
-     [
-      "영화제",
-      "2027 선댄스 영화제 (미국)"
-     ],
-     [
-      "기간",
-      "2027년 1월 21~31일"
-     ],
-     [
-      "부문",
-      "월드 시네마 드라마 경쟁"
-     ]
-    ],
-    "src": "Bernama · 12.10",
-    "url": "https://www.bernama.com/en/news.php?id=2646343"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "유산 · 축제",
-    "icon": "turtle",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"31\" cy=\"34\" rx=\"19\" ry=\"11\"/><ellipse cx=\"54\" cy=\"34\" rx=\"8\" ry=\"7\"/><path d=\"M50 28q-9-3-7-15q3 7 10 10zM58 28q9-3 7-15q-3 7-10 10z\"/><rect x=\"17\" y=\"40\" width=\"5\" height=\"15\"/><rect x=\"25\" y=\"40\" width=\"5\" height=\"15\"/><rect x=\"37\" y=\"40\" width=\"5\" height=\"15\"/><rect x=\"44\" y=\"40\" width=\"5\" height=\"15\"/></g><g stroke=\"#2F3B45\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><rect x=\"17\" y=\"40\" width=\"5\" height=\"15\" rx=\"1.5\" fill=\"#4E5A61\"/><rect x=\"25\" y=\"40\" width=\"5\" height=\"15\" rx=\"1.5\" fill=\"#5C6B73\"/><rect x=\"37\" y=\"40\" width=\"5\" height=\"15\" rx=\"1.5\" fill=\"#4E5A61\"/><rect x=\"44\" y=\"40\" width=\"5\" height=\"15\" rx=\"1.5\" fill=\"#5C6B73\"/><path d=\"M13 31q-5 4-4 11\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"31\" cy=\"34\" rx=\"19\" ry=\"11\" fill=\"#6E7B84\"/><ellipse cx=\"54\" cy=\"34\" rx=\"8\" ry=\"7\" fill=\"#6E7B84\"/><ellipse cx=\"58\" cy=\"38\" rx=\"4.2\" ry=\"3\" fill=\"#B9C2C8\"/><path d=\"M50 28q-9-3-7-15q3 7 10 10zM58 28q9-3 7-15q-3 7-10 10z\" fill=\"#F4EEDD\"/></g><circle cx=\"54.5\" cy=\"32\" r=\"1.4\" fill=\"#1B2321\"/><circle cx=\"59\" cy=\"38\" r=\".8\" fill=\"#2F3B45\"/><path d=\"M20 30q6-4 13-4\" fill=\"none\" stroke=\"#9AA6AE\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M15 55h9M35 55h17\" stroke=\"#2F3B45\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M5 30h4M5 37h3\" stroke=\"#C9A36A\" stroke-width=\"2\" stroke-linecap=\"round\"/>"
-    },
-    "title": "80년 넘게 이어 온 림방의 물소 경주",
-    "titleEn": "Limbang's Buffalo Racing Keeps an 80-Year Heritage Alive in Sarawak",
-    "lead": "사라왁 림방의 강가 말레이 공동체가 80년 넘게 이어 온 물소 경주 축제가 캄풍 믕아타이에서 열렸다고 말레이메일이 베르나마를 인용해 전했어요. 트랙을 네 바퀴 도는 경주로, 초반 선두가 꼭 이기는 건 아니었대요.",
-    "pts": [
-     "A급 우승은 열 살이 넘은 물소 ‘시 푸티(Si Putih)’가 차지했고, 주인인 캄풍 빈자이의 농부 마흘리 히둡(45) 씨는 6년째 챔피언이라고 했어요",
-     "경주 책임자 사단 모히딘(56) 씨는 1940년대부터 이어진 강가 말레이 공동체의 관습 행사라고 설명했어요",
-     "등급은 뿔 밑동 모양을 보는 전통 지식으로 나누며, A급은 세 살 이상, B급은 더 어리고 작은 물소예요"
-    ],
-    "info": [
-     [
-      "어디",
-      "캄풍 믕아타이, 림방 (사라왁)"
-     ],
-     [
-      "경주",
-      "트랙 네 바퀴"
-     ]
-    ],
-    "src": "Malay Mail (Bernama) · 12.10",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/10/sarawaks-limbang-buffalo-racing-tradition-keeps-80-year-heritage-alive/246557"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "스포츠 · 이야기",
-    "icon": "people",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"15.5,40 24.5,40 27.5,54 12.5,54\"/><polygon points=\"31.5,40 40.5,40 43.5,54 28.5,54\"/><polygon points=\"47.5,40 56.5,40 59.5,54 44.5,54\"/><polygon points=\"23.5,26 32.5,26 35.5,40 20.5,40\"/><polygon points=\"39.5,26 48.5,26 51.5,40 36.5,40\"/><polygon points=\"31.5,12 40.5,12 43.5,26 28.5,26\"/></g><g stroke=\"#1B2321\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><polygon points=\"15.5,40 24.5,40 27.5,54 12.5,54\" fill=\"#C8553D\"/><polygon points=\"31.5,40 40.5,40 43.5,54 28.5,54\" fill=\"#3A6EA5\"/><polygon points=\"47.5,40 56.5,40 59.5,54 44.5,54\" fill=\"#C8553D\"/><polygon points=\"23.5,26 32.5,26 35.5,40 20.5,40\" fill=\"#3A6EA5\"/><polygon points=\"39.5,26 48.5,26 51.5,40 36.5,40\" fill=\"#C8553D\"/><polygon points=\"31.5,12 40.5,12 43.5,26 28.5,26\" fill=\"#3A6EA5\"/></g><path d=\"M13 52h14\" stroke=\"#FBF7EF\" stroke-width=\"1.4\"/><path d=\"M17.5 43l-1.5 7\" stroke=\"#fff\" stroke-width=\"1.3\" stroke-linecap=\"round\" opacity=\".6\"/><path d=\"M29 52h14\" stroke=\"#FBF7EF\" stroke-width=\"1.4\"/><path d=\"M33.5 43l-1.5 7\" stroke=\"#fff\" stroke-width=\"1.3\" stroke-linecap=\"round\" opacity=\".6\"/><path d=\"M45 52h14\" stroke=\"#FBF7EF\" stroke-width=\"1.4\"/><path d=\"M49.5 43l-1.5 7\" stroke=\"#fff\" stroke-width=\"1.3\" stroke-linecap=\"round\" opacity=\".6\"/><path d=\"M21 38h14\" stroke=\"#FBF7EF\" stroke-width=\"1.4\"/><path d=\"M25.5 29l-1.5 7\" stroke=\"#fff\" stroke-width=\"1.3\" stroke-linecap=\"round\" opacity=\".6\"/><path d=\"M37 38h14\" stroke=\"#FBF7EF\" stroke-width=\"1.4\"/><path d=\"M41.5 29l-1.5 7\" stroke=\"#fff\" stroke-width=\"1.3\" stroke-linecap=\"round\" opacity=\".6\"/><path d=\"M29 24h14\" stroke=\"#FBF7EF\" stroke-width=\"1.4\"/><path d=\"M33.5 15l-1.5 7\" stroke=\"#fff\" stroke-width=\"1.3\" stroke-linecap=\"round\" opacity=\".6\"/><path d=\"M8 55h56\" stroke=\"#4A2E1A\" stroke-width=\"1.6\" stroke-linecap=\"round\"/>"
-    },
-    "title": "71세 ‘베이비 고’, 컵 쌓기로 말레이시아 기록",
-    "titleEn": "Penang Grandma, 71, Sets a Malaysia Record in Sport Stacking",
-    "lead": "페낭의 71세 할머니 고레이디(Goh Lay Dee) 씨가 컵을 정해진 순서로 쌓고 허무는 ‘스포츠 스태킹’으로 말레이시아 기록(MBOR)에 올랐다고 말레이메일이 베르나마를 인용해 전했어요. ‘베이비 고’라는 별명으로 불린대요.",
-    "pts": [
-     "‘여성 시니어 최단 사이클 기록’으로 인정받았고, 9월 5~6일 페낭 오픈 대회의 컵 12개를 쓰는 사이클 종목에서 17.175초를 냈어요",
-     "지난해 손주들을 응원하려다 시작해 집에서 함께 연습했고, 지금은 딸과 손주까지 3대가 이 운동을 해요",
-     "지난해 태국 푸껫, 올해 파타야 대회에 말레이시아 대표로 나갔고, 다음 목표는 세계선수권이에요"
-    ],
-    "info": [
-     [
-      "기록",
-      "17.175초 (시니어 개인 사이클)"
-     ],
-     [
-      "대회",
-      "페낭 오픈 대회, 9월 5~6일"
-     ]
-    ],
-    "src": "Malay Mail (Bernama) · 12.10",
-    "url": "https://www.malaymail.com/news/life/2026/12/10/penang-grandma-turns-family-hobby-into-malaysia-record-and-international-sporting-career/246562"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "음식",
-    "icon": "bowl",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 31h52a26 20 0 0 1-52 0z\"/><path d=\"M38 30L60 7M44 31L64 11\"/></g><g stroke=\"#6B3818\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M38 30L60 7M44 31L64 11\"/></g><ellipse cx=\"36\" cy=\"31\" rx=\"25\" ry=\"5\" fill=\"#F2E3C2\" stroke=\"#4A2E1A\" stroke-width=\"1.3\"/><g fill=\"none\" stroke=\"#E0B44A\" stroke-width=\"1.6\" stroke-linecap=\"round\"><path d=\"M15 31q3-2 6 0t6 0 6 0 6 0\"/><path d=\"M41 32q3-2 6 0t6 0\"/></g><path d=\"M20 28q4-5 9-1q-3 0-4 3\" fill=\"#F08A5D\" stroke=\"#8A3A12\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"48\" cy=\"29\" r=\"1.6\" fill=\"#6BAF5B\"/><circle cx=\"52\" cy=\"30.5\" r=\"1.3\" fill=\"#6BAF5B\"/><path d=\"M10 31h52a26 20 0 0 1-52 0z\" fill=\"#C8553D\" stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M14 38q22 8 44 0\" fill=\"none\" stroke=\"#F2CF6B\" stroke-width=\"2\"/><path d=\"M18 43q3 3 7 4\" fill=\"none\" stroke=\"#E8A48C\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"49\" width=\"16\" height=\"5\" rx=\"2\" fill=\"#8E3424\" stroke=\"#4A2E1A\" stroke-width=\"1.3\"/>"
-    },
-    "title": "TTDI ‘잘리난’, 말레이시아식 누들 바",
-    "titleEn": "Jalinan in TTDI Weaves Malaysian Culinary Traditions Into Noodles",
-    "lead": "쿠알라룸푸르 TTDI의 ‘말레이시아 누들 바’ 잘리난(Jalinan)을 말레이메일 음식 칼럼이 소개했어요. 피프티 테일즈(Fifty Tales)를 연 아론 푸아, 비미 소, 아론 코 세 사람의 두 번째 식당이에요.",
-    "pts": [
-     "칼럼니스트가 가장 좋게 본 메뉴는 하바네로 삼발과 피단을 올린 ‘스하 센추리 미(RM32)’와, 사과에 허브와 칠리 페이스트, 바삭한 말린 크릴을 버무린 ‘애플 크라부(RM32)’예요",
-     "오징어 국수와 새우 커리(RM49)는 6월 첫 방문 때보다 지난달 다시 갔을 때 훨씬 나아졌다고 했어요",
-     "식사 시간은 90분으로 정해져 있고, 칼럼은 서비스가 훌륭하다고 칭찬하면서도 문화적인 야심에는 조금 못 미친다고 평했어요"
-    ],
-    "info": [
-     [
-      "어디",
-      "3, Lorong Datuk Sulaiman 7, Taman Tun Dr Ismail"
-     ],
-     [
-      "이용",
-      "식사 시간 90분"
-     ]
-    ],
-    "src": "Malay Mail · 12.10",
-    "url": "https://www.malaymail.com/news/eat-drink/2026/12/10/jalinan-in-ttdi-weaves-a-tangled-tale-of-malaysian-culinary-traditions/246623"
-   },
-   {
-    "region": "세계",
-    "tag": "영국 유학",
-    "icon": "passport",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"9\" y=\"8\" width=\"29\" height=\"44\" rx=\"3\"/><path d=\"M42 46v5c0 2.8 4.5 5 10 5s10-2.2 10-5v-5z\"/><ellipse cx=\"52\" cy=\"46\" rx=\"10\" ry=\"5\"/><path d=\"M42 39v5c0 2.8 4.5 5 10 5s10-2.2 10-5v-5z\"/><ellipse cx=\"52\" cy=\"39\" rx=\"10\" ry=\"5\"/><path d=\"M42 32v5c0 2.8 4.5 5 10 5s10-2.2 10-5v-5z\"/><ellipse cx=\"52\" cy=\"32\" rx=\"10\" ry=\"5\"/></g><rect x=\"9\" y=\"8\" width=\"29\" height=\"44\" rx=\"3\" fill=\"#2F5A4B\" stroke=\"#1B2321\" stroke-width=\"1.5\"/><path d=\"M12 11v38\" stroke=\"#24493F\" stroke-width=\"1.2\"/><circle cx=\"24\" cy=\"24\" r=\"7\" fill=\"none\" stroke=\"#DDA22F\" stroke-width=\"1.4\"/><path d=\"M17 24h14M24 17q-4 7 0 14M24 17q4 7 0 14\" fill=\"none\" stroke=\"#DDA22F\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M17 40h14M19 44h10\" stroke=\"#DDA22F\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><g stroke=\"#8A5A12\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M42 46v5c0 2.8 4.5 5 10 5s10-2.2 10-5v-5z\" fill=\"#DDA22F\"/><ellipse cx=\"52\" cy=\"46\" rx=\"10\" ry=\"5\" fill=\"#F7D36B\"/><path d=\"M42 39v5c0 2.8 4.5 5 10 5s10-2.2 10-5v-5z\" fill=\"#DDA22F\"/><ellipse cx=\"52\" cy=\"39\" rx=\"10\" ry=\"5\" fill=\"#F7D36B\"/><path d=\"M42 32v5c0 2.8 4.5 5 10 5s10-2.2 10-5v-5z\" fill=\"#DDA22F\"/><ellipse cx=\"52\" cy=\"32\" rx=\"10\" ry=\"5\" fill=\"#F7D36B\"/></g><ellipse cx=\"52\" cy=\"32\" rx=\"6\" ry=\"2.6\" fill=\"none\" stroke=\"#C98B1E\" stroke-width=\"1.2\"/><path d=\"M45 29.5q3-2 7-2.2\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.3\" stroke-linecap=\"round\" opacity=\".8\"/>"
-    },
-    "title": "영국 학생비자 생활비 증빙, 런던 월 £1,570로",
-    "titleEn": "UK Student Visa Living-Cost Requirement Rises to £1,570 a Month in London",
-    "lead": "2026년 11월 30일 이후 신청하는 영국 학생비자(Student visa)부터 보여 줘야 하는 생활비 기준이 올랐다고 영국국제학생협의회(UKCISA)가 안내했어요. 내년에 영국 대학으로 떠날 자녀를 둔 가정에 해당돼요.",
-    "pts": [
-     "런던은 한 달 £1,570, 런던 밖은 한 달 £1,203이고, 최대 9개월치(각각 £14,130, £10,827)를 증빙해야 해요",
-     "2026년 11월 30일 또는 그 이후에 낸 신청부터 적용되며, 이 변경은 9월 3일 발표된 영국 이민 규정 변경안에 담겼어요",
-     "학교 기숙사에 살며 기숙사비를 학교에 이미 냈다면 그만큼 뺄 수 있는데, 이 공제 상한도 £1,570으로 올랐어요"
-    ],
-    "info": [
-     [
-      "대상",
-      "영국 학생비자(Student visa) 신청자"
-     ],
-     [
-      "시행",
-      "2026년 11월 30일 신청분부터"
-     ],
-     [
-      "확인",
-      "UKCISA 안내"
-     ]
-    ],
-    "src": "UKCISA · 9.10",
-    "url": "https://www.ukcisa.org.uk/news/student-update-changes-to-the-immigration-rules-september-2026/"
-   },
-   {
-    "region": "세계",
-    "tag": "과학 · 기후",
-    "icon": "leaf",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"28\" cy=\"33\" r=\"19\"/><rect x=\"50\" y=\"7\" width=\"10\" height=\"38\" rx=\"5\"/><circle cx=\"55\" cy=\"47\" r=\"7.5\"/></g><circle cx=\"28\" cy=\"33\" r=\"19\" fill=\"#5BA7D6\" stroke=\"#2F4F6B\" stroke-width=\"1.5\"/><path d=\"M15 24q5-6 11-4q3 4-2 7q-4 1-3 6q-2 3-6 1q-3-5 0-10zM32 37q5-3 9 1q2 6-3 9q-5 1-6-4q-1-3 0-6zM31 18q4-2 8 1q-2 3-6 2z\" fill=\"#6BAF5B\" stroke=\"#2F5D49\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M15 38q2 5 6 8\" fill=\"none\" stroke=\"#DDF0FA\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"50\" y=\"7\" width=\"10\" height=\"38\" rx=\"5\" fill=\"#FBF7EF\" stroke=\"#4A2E1A\" stroke-width=\"1.5\"/><circle cx=\"55\" cy=\"47\" r=\"7.5\" fill=\"#E8553D\" stroke=\"#4A2E1A\" stroke-width=\"1.5\"/><rect x=\"53\" y=\"16\" width=\"4\" height=\"30\" rx=\"2\" fill=\"#E8553D\"/><path d=\"M60 15h3M60 21h3M60 27h3M60 33h3\" stroke=\"#4A2E1A\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"53\" cy=\"45\" r=\"1.6\" fill=\"#F7B9A8\"/>"
-    },
-    "title": "영국 기상청 “2027년, 역대 가장 더울 가능성 매우 높아”",
-    "titleEn": "UK Met Office Says 2027 Is Very Likely to Be Earth's Hottest Year on Record",
-    "lead": "영국 기상청(Met Office)이 최신 분석 결과 2027년이 관측 사상 가장 더운 해가 될 가능성이 매우 높고, 이전 기록과의 차이도 클 것이라고 내다봤다고 말레이메일이 AFP를 인용해 전했어요.",
-    "pts": [
-     "2027년 지구 평균기온은 산업화 이전(1850~1900년 평균)보다 1.7°C 높을 것으로 예측했어요",
-     "AFP가 코페르니쿠스 자료를 분석한 결과 올해 11월 기온은 산업화 이전보다 2.05°C 높았고, 62개국이 11월 최고 기온을 새로 썼어요",
-     "지금의 엘니뇨는 관측 사상 가장 강해졌고, 기상청의 애덤 스케이프는 엘니뇨가 없더라도 온실가스 때문에 2027년은 가장 더운 해들 가운데 하나가 될 것이라고 했어요"
-    ],
-    "info": [
-     [
-      "예측",
-      "2027년 +1.7°C (산업화 이전 대비)"
-     ],
-     [
-      "발표",
-      "영국 기상청"
-     ],
-     [
-      "전한 곳",
-      "AFP"
-     ]
-    ],
-    "src": "Malay Mail (AFP) · 12.10",
-    "url": "https://www.malaymail.com/news/world/2026/12/10/2027-very-likely-to-be-hottest-on-record-after-november-hits-205c-warns-uk-met-office/246652"
-   }
-  ],
-  "trend": {
-   "title": "K-디저트 ‘모찌 크레이프’, 말레이시아 빵집들로",
-   "titleEn": "The Viral Korean-Style Mochi Crêpe Arrives in Malaysian Bakeries",
-   "asOf": "2026년 11월 26일 보도 기준",
-   "body": "SNS에서 화제가 된 한국식 ‘모찌 크레이프’를 말레이시아 베이커리들이 하나둘 내놓고 있다고 말레이메일 음식 칼럼이 소개했습니다. 얇은 초콜릿 껍질이 깨진 뒤 속의 쫀득한 모찌가 길게 늘어나는 식감이 특징으로, 칼럼은 이를 ‘ASMR의 즐거움’이라고 불렀습니다.",
-   "points": [
-    "TBX(The Baking Xperiment)는 바삭하게 구운 카다이프 반죽을 넣은 ‘쿠나파 모찌 크레이프’를 선보였습니다.",
-    "집에서 빵을 굽는 Ten.Half10.5는 딸기, 피스타치오, 초콜릿 세 가지 맛을 내놓았습니다.",
-    "Cake Tella는 다크 초콜릿 크림과 헤이즐넛을 넣은 모찌 크레이프를 두 개 세트로 파는데, 하나는 제임슨 위스키를 넣고 다른 하나는 술 없이 헤이즐넛 푀이틴을 넣었습니다.",
-    "칼럼은 모찌 속과 얇은 초콜릿 껍질은 그대로 두고 카야, 가염 버터, 무상킹 두리안 같은 현지 맛으로도 넓힐 수 있다고 적었습니다."
-   ],
-   "src": [
-    [
-     "Malay Mail (2026.11.26)",
-     "https://www.malaymail.com/news/eat-drink/2026/11/26/snap-crackle-pull-apart-discover-the-asmr-pleasures-of-the-viral-korean-style-mochi-crepe-now-in-malaysia/244801"
-    ]
-   ]
-  },
-  "life": {
-   "title": "‘Can or not?’, 맹글리시 몇 마디",
-   "titleEn": "Can or Not? A Few Words of Manglish for Everyday Life",
-   "intro": "말레이시아식 영어 맹글리시(Manglish)에는 문장 끝에 붙는 짧은 말과 말레이어 단어가 자주 섞입니다. 몇 마디만 알아 두면 가게나 식당, 택시에서 듣는 말이 훨씬 편하게 들려요.",
-   "tips": [
-    [
-     "말끝에 붙는 ‘lah’",
-     "위키백과는 lah를 자기 입장을 분명히 하면서 상대의 공감을 끌어내는 말끝이라고 설명합니다. 짧고 퉁명스러운 부정 대답에 자주 붙고, 상대를 안심시킬 때도 씁니다."
-    ],
-    [
-     "물음 끝의 ‘meh’",
-     "meh는 질문 끝에 붙어, 내 말에는 자신이 있으면서 상대에게는 살짝 의심을 담을 때 씁니다. ‘I like her, cannot meh?’(내가 걔 좋아하면 안 돼?)가 그 예입니다."
-    ],
-    [
-     "‘can’과 ‘or not?’",
-     "can은 묻는 말로도 대답으로도 두루 쓰이고, ‘This bus got air-con or not?’(이 버스 에어컨 있어?)처럼 문장 끝에 or not을 붙여 묻기도 합니다."
-    ],
-    [
-     "‘outstation’은 시외로",
-     "outstation은 ‘도시 밖으로 나감’을 뜻하고(going outstation), 위키백과는 영국 관리들이 더위를 피해 고원 휴양지(hill station)로 가던 식민지 시절에서 온 말이라고 설명합니다."
-    ],
-    [
-     "‘alamak’과 ‘makan’",
-     "alamak은 놀라거나 당황했을 때 내는 감탄사이고, makan은 말레이어로 ‘먹다’입니다."
-    ]
-   ],
-   "src": [
-    [
-     "Wikipedia: Manglish",
-     "https://en.wikipedia.org/wiki/Manglish"
-    ]
-   ]
-  },
-  "music": {
-   "title": "첫눈처럼 너에게 가겠다 (I Will Go to You Like the First Snow)",
-   "artist": "에일리 (Ailee)",
-   "year": "2017",
-   "mood": "한 주를 마친 12월의 금요일 밤",
-   "why": "드라마 『도깨비(Guardian: The Lonely and Great God)』의 OST로 2017년 1월에 나와 가온 주간 차트 1위에 올랐고, 멜론 뮤직 어워드와 Mnet 아시안 뮤직 어워드에서 OST상을 받았습니다. 조용한 피아노로 시작해 후렴에서 목소리가 크게 피어오르는 겨울 발라드라, 한 주를 마친 금요일 밤 따뜻한 차 한 잔과 함께 들어 보세요.",
-   "query": "에일리 첫눈처럼 너에게 가겠다 Ailee I Will Go to You Like the First Snow"
-  },
-  "shows": {
-   "intro": "쿠알라룸푸르와 클랑밸리에서 지금 볼 수 있거나 곧 열리는 전시와 공연입니다.",
-   "items": [
-    {
-     "kind": "전시",
-     "title": "쉬자웨이: 시간이 흐를수록 늘 모호한 (Chia-Wei Hsu: Always Ambiguous With the Passage of Time)",
-     "when": "11월 22일 개막",
-     "where": "일함 갤러리 (ILHAM Gallery) 3층, 쿠알라룸푸르",
-     "memo": "대만 작가 쉬자웨이가 영상, 가상현실, 3D 프린팅, 인터랙티브 AI, 드론 영상 등으로 동남아시아와 대만의 역사와 일상, 생태, 시간을 다룬 작품을 선보입니다.",
-     "url": "https://ilhamgallery.com/exhibitions/chiaweihsu/"
-    },
-    {
-     "kind": "전시",
-     "title": "툼부 (Tumbuh)",
-     "when": "12월 20일까지",
-     "where": "국립미술관 (National Art Gallery), 쿠알라룸푸르",
-     "memo": "시각예술가 아잠 아리스와 유키 문이 코코넛 껍질 300kg과 짚, 코이어 밧줄로 만든 높이 14피트(427cm)의 조각입니다.",
-     "url": "https://www.malaymail.com/news/life/2026/12/08/from-farm-waste-to-art-300kg-of-coconut-husk-becomes-14ft-sculpture-at-national-art-gallery/246294"
-    },
-    {
-     "kind": "무용",
-     "title": "댄스박스 12월 (Dancebox December 2026)",
-     "when": "12월 12일(토) 오후 3시",
-     "where": "KLPac 펜타스 2 (Pentas 2)",
-     "memo": "마이댄스 얼라이언스와 액터스 스튜디오가 선보이는 70분 공연으로, 중견 무용가의 실험작과 신진 무용가의 새 작품을 한 무대에 모았습니다.",
-     "url": "https://www.klpac.org/shows/dancebox-december-2026/"
-    },
-    {
-     "kind": "영화 콘서트",
-     "title": "나 홀로 집에 인 콘서트 (Home Alone in Concert)",
-     "when": "12월 12일(토) 오후 8시",
-     "where": "데완 필하모닉 페트로나스 (Dewan Filharmonik PETRONAS)",
-     "memo": "1990년 영화 『나 홀로 집에』를 상영하며 말레이시아 필하모닉 오케스트라가 제라드 살롱가의 지휘로 존 윌리엄스의 음악을 화면에 맞춰 라이브로 연주하고, 영 코랄 아카데미 합창단이 함께합니다.",
-     "url": "https://www.mpo.com.my/season-2026/home-alone-in-concert"
-    },
-    {
-     "kind": "K팝",
-     "title": "BTS 월드 투어 ‘아리랑’ 쿠알라룸푸르 (BTS WORLD TOUR 'ARIRANG' IN KUALA LUMPUR)",
-     "when": "12월 12일(토)·13일(일) 오후 7시 30분",
-     "where": "TM 국립경기장 (TM Stadium Nasional), 부킷잘릴",
-     "memo": "BTS가 2015년 이후 11년 만에 말레이시아에서 여는 두 차례의 스타디움 공연으로, 공식 티켓 판매처는 골라이브 아시아(Golive Asia)뿐이라고 공식 페이지는 안내합니다.",
-     "url": "https://www.livenation.my/bts-world-tour-arirang-in-kuala-lumpur-kuala-lumpur-edp1675786"
-    },
-    {
-     "kind": "무용",
-     "title": "타크타 마하사리 (TAKHTA MAHASARI)",
-     "when": "12월 18~20일 오후 8시 30분",
-     "where": "KLPac 펜타스 1 (Pentas 1)",
-     "memo": "냘라 댄스 시어터(Nyala Dance Theatre)가 안무가 케롤 모타르와 함께 말레이-누산타라의 예술과 전통을 새롭게 풀어낸 90분(휴식 없음) 신작 무용으로, 말레이어로 공연합니다.",
-     "url": "https://www.klpac.org/shows/takhta-mahasari/"
-    },
-    {
-     "kind": "콘서트",
-     "title": "랜시 페스트: 더 파이널 (LANXY FEST: THE FINAL)",
-     "when": "12월 19일(토) 오후 5시",
-     "where": "KLPac 펜타스 2 (Pentas 2)",
-     "memo": "랜시 레코드(Lanxy Records)가 말레이시아 중국어권 음악 신의 얼터너티브, 인디, 팝, 록 음악인을 모은 360분(휴식 없음) 공연으로, HOW1E, J308, sunOceanus 등이 무대에 섭니다.",
-     "url": "https://www.klpac.org/shows/lanxy-fest-the-final/"
-    }
-   ]
-  },
-  "fact": {
-   "title": "1946년 12월 11일, 유니세프가 세워지다",
-   "titleEn": "December 11, 1946: The Day UNICEF Was Founded",
-   "body": "유니세프(UNICEF)는 1946년 12월 11일 미국 뉴욕에서 국제연합(UN) 총회 결의 57(I)에 따라 세워졌습니다. 처음 이름은 ‘국제연합 국제아동긴급기금(United Nations International Children's Emergency Fund)’으로, 임시 긴급 구호 기관으로 출발했습니다.",
-   "more": [
-    "1953년 UN의 상설 기구가 되면서 이름을 ‘국제연합아동기금(United Nations Children's Fund)’으로 바꿨지만, 약칭 UNICEF는 그대로 두었습니다.",
-    "상설 기구가 된 뒤로는 긴급 구호를 넘어 어린이 복지 전반으로 활동을 넓혔습니다.",
-    "1965년 노벨 평화상을 받았고, 본부는 미국 뉴욕에 있습니다."
-   ],
-   "src": [
-    [
-     "Wikipedia: UNICEF",
-     "https://en.wikipedia.org/wiki/UNICEF"
     ]
    ]
   }
