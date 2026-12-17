@@ -684,6 +684,441 @@ const PHOTO = null; // 예: {src:"photo.jpg", caption:"한 줄 설명", date:"20
 /* ===== DAYS: 날짜별 콘텐츠. 최신 날짜가 맨 앞. 매일 새 객체를 맨 앞에 추가하고 14일치만 유지. ===== */
 const DAYS = [
  {
+  "date": "2026-12-18",
+  "quote": {
+   "ko": "우리의 삶은 자질구레한 일들에 조금씩 허비되고 있다. 정직한 사람이라면 열 손가락 넘게 셀 일이 거의 없고, 아주 심한 경우라야 열 발가락을 보태고 나머지는 뭉뚱그리면 된다. 단순함, 단순함, 단순함!",
+   "en": "Our life is frittered away by detail. An honest man has hardly need to count more than his ten fingers, or in extreme cases he may add his ten toes, and lump the rest. Simplicity, simplicity, simplicity!",
+   "by": "헨리 데이비드 소로, 『월든』 (1854)",
+   "pick": {
+    "kind": "책",
+    "title": "츠바키 문구점 (Tsubaki Stationery Store, 2016) · 오가와 이토",
+    "gist": "오랜 해외 생활을 마친 하토코는 내키지 않는 마음으로 일본 가마쿠라에 돌아와, 세상을 떠난 할머니가 남긴 작은 문구점을 맡습니다. 가게와 함께 물려받은 것은 남의 편지를 대신 써 주는 대필 일로, 어린 시절 엄한 할머니 곁에서 익힌 일이지요. 동네 사람들이 안부와 조문, 작별과 사랑의 편지를 부탁하러 드나드는 사이 가게 둘레에 작은 공동체가 생기고, 소설은 사계절의 흐름을 따라 손으로 꾹꾹 눌러 쓴 몇 줄이 사람과 사람 사이를 어떻게 다시 잇는지 조용히 보여 줍니다.",
+    "after": "해야 할 일 백 가지를 잠시 내려놓고, 오늘은 꼭 마음을 전하고 싶은 한 사람에게 짧은 몇 줄을 써 보면 어떨까요."
+   }
+  },
+  "english": {
+   "title": "친구들과 시크릿 산타, 예산 정하기",
+   "titleEn": "Setting a Budget for a Secret Santa Gift Exchange",
+   "situation": "연말 모임을 앞두고 A와 B가 친구들끼리 할 시크릿 산타 선물 교환의 규칙을 정해요.",
+   "lines": [
+    [
+     "A",
+     "So are we still doing Secret Santa this year, or is everyone too swamped?",
+     "올해도 시크릿 산타 하는 거지? 아니면 다들 너무 바쁘려나?"
+    ],
+    [
+     "B",
+     "Oh, we're definitely doing it. I already made a group chat so we can draw names online.",
+     "당연히 하지. 온라인으로 이름 뽑으려고 벌써 단톡방도 만들었어."
+    ],
+    [
+     "A",
+     "Nice. Should we set a spending limit? Last year Jake went totally overboard.",
+     "좋다. 금액 상한 정할까? 작년에 제이크가 완전 오버했잖아."
+    ],
+    [
+     "B",
+     "Ha, the espresso machine? Yeah, that made the rest of us look bad.",
+     "하하, 그 에스프레소 머신? 맞아, 덕분에 나머지가 다 민망해졌지."
+    ],
+    [
+     "A",
+     "Exactly. What if we cap it at thirty bucks?",
+     "그러니까. 30달러로 상한 정하면 어때?"
+    ],
+    [
+     "B",
+     "Works for me. And no gag gifts this time. I'm still stuck with that singing fish.",
+     "난 좋아. 그리고 이번엔 장난 선물 금지. 나 아직도 그 노래하는 물고기 처치 곤란이야."
+    ],
+    [
+     "A",
+     "Fair enough. I'm on the fence about what to get, though.",
+     "그건 인정. 근데 나 뭘 살지 아직 못 정했어."
+    ],
+    [
+     "B",
+     "You could always play it safe with a nice candle or a gift card.",
+     "무난하게 괜찮은 향초나 기프트 카드로 가도 되잖아."
+    ],
+    [
+     "A",
+     "True, but I'd rather give something a little more personal.",
+     "그렇긴 한데, 좀 더 그 사람한테 맞는 걸 주고 싶어."
+    ],
+    [
+     "B",
+     "Then keep your ears open at dinner. People drop hints all the time.",
+     "그럼 저녁 먹을 때 귀를 잘 열어 둬. 다들 은근히 힌트를 흘리거든."
+    ]
+   ],
+   "expressions": [
+    {
+     "en": "go overboard",
+     "ko": "‘지나치게 하다, 오버하다’. 돈을 너무 많이 쓰거나 장식, 준비 등을 필요 이상으로 할 때 가볍게 써요.",
+     "eg": "Don't go overboard with the decorations. It's just a small party."
+    },
+    {
+     "en": "cap (something) at ~",
+     "ko": "‘~을 …로 상한을 두다’. 금액이나 인원, 시간에 최대치를 정할 때 써요. cap이 ‘상한, 뚜껑’이라는 뜻에서 왔어요.",
+     "eg": "Let's cap the guest list at twelve people."
+    },
+    {
+     "en": "gag gift",
+     "ko": "‘장난 선물, 웃기려고 주는 선물’. 실용성보다 웃음을 노린 선물을 말해요. gag는 여기서 ‘농담, 개그’라는 뜻이에요.",
+     "eg": "He got a rubber chicken as a gag gift."
+    },
+    {
+     "en": "be on the fence (about ~)",
+     "ko": "‘(~을) 아직 못 정하다, 망설이다’. 울타리 위에 앉아 어느 쪽으로도 내려가지 못한 모습에서 나온 표현이에요.",
+     "eg": "I'm still on the fence about going to the reunion."
+    },
+    {
+     "en": "play it safe",
+     "ko": "‘무난하게 가다, 모험하지 않다’. 실패할 위험이 적은 쪽을 고를 때 써요.",
+     "eg": "I played it safe and ordered the chicken."
+    }
+   ],
+   "pattern": {
+    "en": "What if we ~?",
+    "ko": "‘우리 ~하면 어때?’ 함께할 일을 부드럽게 제안할 때 써요. 대화의 ‘What if we cap it at thirty bucks?’처럼 What if we 뒤에 동사원형을 붙이면, 강요하지 않고 의견을 묻는 느낌이 돼요.",
+    "examples": [
+     [
+      "What if we <b>leave</b> a little <b>earlier</b>?",
+      "우리 조금 더 일찍 나가면 어때?"
+     ],
+     [
+      "What if we <b>order</b> <b>pizza</b> instead?",
+      "대신 피자 시키면 어때?"
+     ],
+     [
+      "What if we <b>meet</b> <b>halfway</b>?",
+      "우리 중간에서 만나면 어때?"
+     ]
+    ]
+   }
+  },
+  "news": [
+   {
+    "region": "말레이시아",
+    "tag": "스포츠",
+    "icon": "people",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"27\" cy=\"27\" rx=\"14\" ry=\"18\" transform=\"rotate(-40 27 27)\"/><path d=\"M37 39l16 16\"/><circle cx=\"58\" cy=\"14\" r=\"5\"/></g><path d=\"M37 39l16 16\" stroke=\"#4A2E1A\" stroke-width=\"6.2\" stroke-linecap=\"round\"/><path d=\"M37 39l16 16\" stroke=\"#C8553D\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M46 46l-2.4 2.4M49 49l-2.4 2.4M52 52l-2.4 2.4\" stroke=\"#F5E4BA\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><ellipse cx=\"27\" cy=\"27\" rx=\"14\" ry=\"18\" transform=\"rotate(-40 27 27)\" fill=\"#FBF7EF\"/><g transform=\"rotate(-40 27 27)\" stroke=\"#9FAAB0\" stroke-width=\".9\"><path d=\"M21 12v30M27 10v34M33 12v30M18 15h18M15 21h24M14 27h26M15 33h24M18 39h18\"/></g><ellipse cx=\"27\" cy=\"27\" rx=\"14\" ry=\"18\" transform=\"rotate(-40 27 27)\" fill=\"none\" stroke=\"#2F3B45\" stroke-width=\"3\"/><ellipse cx=\"27\" cy=\"27\" rx=\"14\" ry=\"18\" transform=\"rotate(-40 27 27)\" fill=\"none\" stroke=\"#5B7FA6\" stroke-width=\"1.4\"/><circle cx=\"58\" cy=\"14\" r=\"5\" fill=\"#1B2321\"/><circle cx=\"56.2\" cy=\"12.6\" r=\"1.1\" fill=\"#F2CF6B\"/><circle cx=\"59.8\" cy=\"15.4\" r=\"1.1\" fill=\"#F2CF6B\"/><path d=\"M47 22q3-1 5-4M44 18q3-1 5-4\" fill=\"none\" stroke=\"#9FAAB0\" stroke-width=\"1.3\" stroke-linecap=\"round\"/>"
+    },
+    "title": "여자 스쿼시, 청주에서 일본 꺾고 4강",
+    "titleEn": "Malaysia's Women Beat Japan in Cheongju to Reach the World Squash Team Semi-finals",
+    "lead": "한국 청주에서 열리고 있는 2026 세계 스쿼시 단체선수권 여자부 8강에서 말레이시아가 일본을 2‑0으로 이겼다고 베르나마가 전했어요. 4강 상대는 미국이에요.",
+    "pts": [
+     "아이라 아즈만이 스기모토 리사를 11‑3, 11‑2, 11‑4로 꺾었어요",
+     "S. 시바상가리가 와타나베 사토미를 11‑8, 11‑4, 11‑1로 이기며 승부를 결정지어, 세 번째 경기 레이철 아널드와 미도리카와 아카리의 대결은 열리지 않았어요",
+     "미국은 2024년 홍콩 대회 4강에서 말레이시아를 2‑0으로 이긴 팀이라, 베르나마는 이번 4강을 설욕전이라고 불렀어요"
+    ],
+    "info": [
+     [
+      "대회",
+      "2026 세계 스쿼시 단체선수권 (여자부)"
+     ],
+     [
+      "어디",
+      "한국 청주"
+     ],
+     [
+      "다음",
+      "4강 미국전"
+     ]
+    ],
+    "src": "Bernama · 12.17",
+    "url": "https://www.bernama.com/en/sports/news.php?id=2649240"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "이야기 · 가족",
+    "icon": "people",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M6 31q4 3 8 3h44q4 0 8-3l-7 14H13z\"/><path d=\"M23 34V24q13-9 26 0v10z\"/><path d=\"M10 51q4-2 8 0t8 0 8 0 8 0 8 0 8 0\"/></g><path d=\"M10 51q4-2 8 0t8 0 8 0 8 0 8 0 8 0\" fill=\"none\" stroke=\"#5BA7D6\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M23 34V24q13-9 26 0v10z\" fill=\"#E0B44A\" stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M27 21.5v12.5M32 19v15M40 19v15M45 21.5v12.5\" stroke=\"#B57F1C\" stroke-width=\"1\"/><path d=\"M6 31q4 3 8 3h44q4 0 8-3l-7 14H13z\" fill=\"#9A6A3F\" stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M11 39h50\" stroke=\"#C8553D\" stroke-width=\"2\"/><path d=\"M16 43h40\" stroke=\"#7A4A2A\" stroke-width=\"1\"/><path d=\"M15 47q4-2 8 0M45 47q4-2 8 0\" fill=\"none\" stroke=\"#A9D9EC\" stroke-width=\"1.3\" stroke-linecap=\"round\"/>"
+    },
+    "title": "강 건너 태국에 친척이 사는 클란탄 가족들",
+    "titleEn": "These Kelantan Families Still Have Relatives Across the Border in Thailand",
+    "lead": "클란탄과 태국 남부를 가르는 골록강 너머에 친척을 둔 파시르 마스의 가족들 이야기를 FMT가 베르나마를 인용해 전했어요. 할아버지 세대에 형제들이 국경 양쪽으로 나뉘어 살게 된 집안들이에요.",
+    "pts": [
+     "무함마드 라맛 무함마드(38) 씨는 할아버지의 형제들이 태국에 자리 잡았고, 가족 모임과 과일 철에 태국 남부의 친척을 찾아간다고 했어요",
+     "한두 시간이면 닿는 거리지만, 코로나19로 국경이 닫혔을 때는 장례식에도 못 가고 전화로만 안부를 물어야 했대요",
+     "무함마드 파리스 라짐(34) 씨는 길게는 일주일까지 머문 적이 있다고 했고, 방문을 챙기던 어른들이 세상을 떠난 지금은 예전보다 덜 만난다고 했어요"
+    ],
+    "info": [
+     [
+      "어디",
+      "파시르 마스 · 란타우 판장 (클란탄)"
+     ],
+     [
+      "국경",
+      "골록강 (말레이시아–태국)"
+     ]
+    ],
+    "src": "FMT (Bernama) · 12.16",
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/16/these-kelantan-families-still-have-relatives-in-thailand"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "음식",
+    "icon": "bowl",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"36\" cy=\"50\" rx=\"24\" ry=\"5\"/><path d=\"M18 26h34l-3 18q-1 4-5 4H26q-4 0-5-4z\"/><path d=\"M52 30q8 0 7 7q-1 6-9 5\" fill=\"none\"/><path d=\"M29 18q-3-4 0-8M40 18q-3-4 0-8\" fill=\"none\"/></g><path d=\"M29 18q-3-4 0-8M40 18q-3-4 0-8\" fill=\"none\" stroke=\"#B8C0C4\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"36\" cy=\"50\" rx=\"24\" ry=\"5\" fill=\"#FBF7EF\" stroke=\"#4A2E1A\" stroke-width=\"1.5\"/><ellipse cx=\"36\" cy=\"49.5\" rx=\"13\" ry=\"2.4\" fill=\"#E9DFD1\"/><path d=\"M52 30q8 0 7 7q-1 6-9 5\" fill=\"none\" stroke=\"#4A2E1A\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><path d=\"M52 30q8 0 7 7q-1 6-9 5\" fill=\"none\" stroke=\"#FBF7EF\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M18 26h34l-3 18q-1 4-5 4H26q-4 0-5-4z\" fill=\"#FBF7EF\" stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M19.4 33h31.2\" stroke=\"#2F6B5A\" stroke-width=\"2.2\"/><g fill=\"#6BAF5B\" stroke=\"#2F5D49\" stroke-width=\".8\"><circle cx=\"28\" cy=\"40\" r=\"1.8\"/><circle cx=\"35\" cy=\"41\" r=\"1.8\"/><circle cx=\"42\" cy=\"40\" r=\"1.8\"/></g><ellipse cx=\"35\" cy=\"26\" rx=\"17\" ry=\"3.6\" fill=\"#FBF7EF\" stroke=\"#4A2E1A\" stroke-width=\"1.5\"/><ellipse cx=\"35\" cy=\"26.4\" rx=\"14\" ry=\"2.4\" fill=\"#7A4A22\"/><path d=\"M30 26q4 1.2 8 0\" fill=\"none\" stroke=\"#C99A62\" stroke-width=\"1\" stroke-linecap=\"round\"/>"
+    },
+    "title": "빵집 간판 단 코피티암, 체라스 미스 베이크",
+    "titleEn": "Miss Bake Café in Cheras Has All Your Kopitiam Favourites",
+    "lead": "슬랑오르 반다르 마코타 체라스의 ‘미스 베이크 카페(Miss Bake Café)’를 말레이메일 음식 칼럼이 소개했어요. 이름은 베이커리지만 메뉴가 넓은 코피티암처럼 운영되는 곳이에요.",
+    "pts": [
+     "칼럼니스트는 코피와 로티 바카르(토스트), 손으로 뽑은 면에 버터밀크 치킨을 올린 우동, 하카식 돼지고기와 차슈를 곁들인 완탄미를 칭찬했어요",
+     "페낭식 돼지고기 국수, 루러우판, 나시 르막 국수 같은 메뉴도 있어요",
+     "쿠키, 쿠이 카핏, 코코넛 인형 월병 같은 구움과자는 대부분 미리 주문해야 하고, 리뷰는 칼럼니스트가 직접 값을 낸 독립 리뷰예요"
+    ],
+    "info": [
+     [
+      "어디",
+      "16-G, Jalan Temenggung 13/9, Bandar Mahkota Cheras"
+     ],
+     [
+      "운영",
+      "월요일 휴무, 오전 8시 30분~오후 3시"
+     ]
+    ],
+    "src": "Malay Mail · 12.17",
+    "url": "https://www.malaymail.com/news/eat-drink/2026/12/17/miss-bake-cafe-in-cheras-has-all-your-kopitiam-faves-from-wantan-mee-with-hakka-pork-to-handmade-udon-with-buttermilk-chicken/247496"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "자연 · 동물",
+    "icon": "turtle",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"19\" cy=\"17\" r=\"7\"/><circle cx=\"53\" cy=\"17\" r=\"7\"/><ellipse cx=\"36\" cy=\"33\" rx=\"22\" ry=\"19\"/></g><g stroke=\"#4A2E1A\" stroke-width=\"1.5\"><circle cx=\"19\" cy=\"17\" r=\"7\" fill=\"#E8892F\"/><circle cx=\"53\" cy=\"17\" r=\"7\" fill=\"#E8892F\"/></g><circle cx=\"19\" cy=\"17\" r=\"3.4\" fill=\"#2B2B28\"/><circle cx=\"53\" cy=\"17\" r=\"3.4\" fill=\"#2B2B28\"/><ellipse cx=\"36\" cy=\"33\" rx=\"22\" ry=\"19\" fill=\"#E8892F\" stroke=\"#4A2E1A\" stroke-width=\"1.5\"/><ellipse cx=\"25\" cy=\"27\" rx=\"4.5\" ry=\"3\" fill=\"#FBF7EF\"/><ellipse cx=\"47\" cy=\"27\" rx=\"4.5\" ry=\"3\" fill=\"#FBF7EF\"/><path d=\"M14 36q8 2 12 8q-7 2-12-3zM58 36q-8 2-12 8q7 2 12-3z\" fill=\"#FBF7EF\"/><ellipse cx=\"36\" cy=\"42\" rx=\"10\" ry=\"7\" fill=\"#FBF7EF\" stroke=\"#4A2E1A\" stroke-width=\"1.1\"/><path d=\"M36 15v7M31 16l1.4 5M41 16l-1.4 5M15 28h6M15 34l6-1M57 28h-6M57 34l-6-1\" stroke=\"#2B2B28\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"31\" r=\"2.6\" fill=\"#8FBF5A\" stroke=\"#2B2B28\" stroke-width=\"1\"/><circle cx=\"44\" cy=\"31\" r=\"2.6\" fill=\"#8FBF5A\" stroke=\"#2B2B28\" stroke-width=\"1\"/><circle cx=\"28\" cy=\"31\" r=\"1.1\" fill=\"#1B2321\"/><circle cx=\"44\" cy=\"31\" r=\"1.1\" fill=\"#1B2321\"/><path d=\"M32.5 37h7l-3.5 3.5z\" fill=\"#C8553D\" stroke=\"#4A2E1A\" stroke-width=\"1\" stroke-linejoin=\"round\"/><path d=\"M36 40.5v2.5M36 43q-3 2.5-5 0M36 43q3 2.5 5 0\" fill=\"none\" stroke=\"#4A2E1A\" stroke-width=\"1.1\" stroke-linecap=\"round\"/>"
+    },
+    "title": "말레이호랑이에게 필요한 건 숲 전체",
+    "titleEn": "What the Malayan Tiger Really Needs Is the Whole Forest",
+    "lead": "국립동물원(Zoo Negara)의 노리다 하님 아윙 박사와 린다 살림 박사가 말레이메일 기고에서 말레이호랑이의 밤 생활을 소개했어요. 호랑이가 특별히 좋아하는 나무가 따로 있는 게 아니라, 숲 전체가 있어야 살아갈 수 있다는 이야기예요.",
+    "pts": [
+     "말레이호랑이(Panthera tigris jacksoni)는 위급(Critically Endangered) 종으로, 2022년까지 진행된 첫 전국 호랑이 조사에서 반도부 야생 개체는 150마리가 안 됐어요",
+     "엄격한 야행성이라기보다 해 질 녘과 밤에 주로 움직이고, 간상세포가 많은 망막과 눈 뒤의 반사층(타페툼) 덕분에 어둠 속에서도 잘 봐요",
+     "11월 21일에는 먹잇감을 늘리려고 페락의 로열 벨룸 주립공원에 삼바사슴 네 마리를 풀어 줬어요"
+    ],
+    "info": [
+     [
+      "글쓴이",
+      "국립동물원 연구자 2명"
+     ],
+     [
+      "필요한 것",
+      "식생, 물, 지형, 먹잇감, 영역, 적은 방해"
+     ]
+    ],
+    "src": "Malay Mail · 12.16",
+    "url": "https://www.malaymail.com/news/life/2026/12/16/when-the-jungle-sleeps-the-tiger-awakens-the-secret-nightlife-of-malaysias-malayan-tiger-norida-hanim-awing-and-linda-salim/247430"
+   },
+   {
+    "region": "세계",
+    "tag": "영국 유학",
+    "icon": "passport",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"7\" width=\"32\" height=\"46\" rx=\"3\"/><circle cx=\"51\" cy=\"42\" r=\"11\"/></g><rect x=\"14\" y=\"7\" width=\"32\" height=\"46\" rx=\"3\" fill=\"#2F4A6B\" stroke=\"#1B2321\" stroke-width=\"1.5\"/><path d=\"M17 9v42\" stroke=\"#24394F\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"24\" r=\"7\" fill=\"none\" stroke=\"#E0B44A\" stroke-width=\"1.4\"/><path d=\"M23 24h14M30 17q-3.6 7 0 14M30 17q3.6 7 0 14\" fill=\"none\" stroke=\"#E0B44A\" stroke-width=\"1\"/><path d=\"M23 38h14M25 42h10\" stroke=\"#E0B44A\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"51\" cy=\"42\" r=\"11\" fill=\"#FBF7EF\" stroke=\"#B5462F\" stroke-width=\"1.8\"/><circle cx=\"51\" cy=\"42\" r=\"7.6\" fill=\"none\" stroke=\"#B5462F\" stroke-width=\"1.1\" stroke-dasharray=\"2 1.6\"/><path d=\"M47 42.5l3 3 5.5-6.5\" fill=\"none\" stroke=\"#B5462F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+    },
+    "title": "영국 졸업생 비자, 1월 1일부터 18개월로",
+    "titleEn": "UK Graduate Visa Drops to 18 Months for Applications From January 1",
+    "lead": "영국 정부(GOV.UK)가 학사·석사 졸업생이 졸업 후 영국에 머물며 일할 수 있는 졸업생 비자(Graduate visa)의 기간을 신청 날짜에 따라 다르게 안내하고 있어요. 2026년 12월 31일까지 신청하면 2년, 2027년 1월 1일부터 신청하면 18개월이에요.",
+    "pts": [
+     "박사 등 박사급 학위를 마친 경우에는 지금처럼 3년이에요",
+     "영국 안에서 신청해야 하고, 학생 비자(Student visa)를 갖고 있으며 학교가 과정 이수를 내무부에 확인해 줘야 해요",
+     "비자는 승인된 날부터 시작되고 연장은 안 되지만, 숙련 노동자 비자(Skilled Worker visa) 같은 다른 비자로 바꿀 수는 있어요"
+    ],
+    "info": [
+     [
+      "대상",
+      "영국 학사·석사 과정을 마친 학생 비자 소지자"
+     ],
+     [
+      "기간",
+      "12월 31일까지 신청 2년 · 1월 1일부터 18개월"
+     ],
+     [
+      "비용",
+      "신청비 £937 + 의료부담금 (보통 1년에 £1,035)"
+     ]
+    ],
+    "src": "GOV.UK 공식 안내",
+    "url": "https://www.gov.uk/graduate-visa/how-long"
+   },
+   {
+    "region": "세계",
+    "tag": "환경 · 과학",
+    "icon": "leaf",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"9\" y=\"25\" width=\"15\" height=\"13\"/><rect x=\"48\" y=\"25\" width=\"15\" height=\"13\"/><rect x=\"28\" y=\"22\" width=\"16\" height=\"19\" rx=\"2\"/><path d=\"M36 22v-8\"/><circle cx=\"36\" cy=\"12\" r=\"2.5\"/><path d=\"M29 41q7 9 14 0z\"/></g><path d=\"M24 31.5h4M44 31.5h4M36 22v-8\" stroke=\"#4A2E1A\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"12\" r=\"2.5\" fill=\"#C8553D\" stroke=\"#4A2E1A\" stroke-width=\"1.1\"/><g fill=\"#3A6EA5\" stroke=\"#1F2A36\" stroke-width=\"1.4\"><rect x=\"9\" y=\"25\" width=\"15\" height=\"13\"/><rect x=\"48\" y=\"25\" width=\"15\" height=\"13\"/></g><path d=\"M14 25v13M19 25v13M9 31.5h15M53 25v13M58 25v13M48 31.5h15\" stroke=\"#A9D9EC\" stroke-width=\".9\"/><path d=\"M29 41q7 9 14 0z\" fill=\"#FBF7EF\" stroke=\"#4A2E1A\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><rect x=\"28\" y=\"22\" width=\"16\" height=\"19\" rx=\"2\" fill=\"#E0B44A\" stroke=\"#8A5A12\" stroke-width=\"1.5\"/><path d=\"M31 26h10M31 30h10M31 34h10\" stroke=\"#C98B1E\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"38\" r=\"1.4\" fill=\"#2F6B5A\"/>"
+    },
+    "title": "올해 세계 산불 탄소 배출, 기록상 최저",
+    "titleEn": "Global Wildfire Emissions Hit Their Lowest Level Since Records Began in 2003",
+    "lead": "유럽연합의 대기 감시 기관 코페르니쿠스 대기감시서비스(CAMS)가 연례 산불 보고서에서 올해 전 세계 산불 배출량이 2003년 기록을 시작한 뒤 가장 적었다고 밝혔다고 말레이메일이 AFP를 인용해 전했어요. 다만 인도네시아는 예외였어요.",
+    "pts": [
+     "12월 12일까지 세계 산불이 내뿜은 탄소는 약 1,320메가톤으로, 아프리카의 산불이 줄고 남미 배출이 평균보다 적었던 덕분이에요",
+     "인도네시아의 산불 배출은 2015년과 2006년에 이어 기록상 세 번째로 많았고, 그 연기가 말레이시아와 싱가포르를 덮었어요",
+     "CAMS 과학자 마크 패링턴은 7월 말부터 엘니뇨가 인도네시아의 산불과 연무를 키웠고, 2027년에는 다른 지역에도 영향을 줄 것으로 본다고 했어요"
+    ],
+    "info": [
+     [
+      "발표",
+      "CAMS 연례 산불 보고서"
+     ],
+     [
+      "집계",
+      "12월 12일까지"
+     ]
+    ],
+    "src": "Malay Mail (AFP) · 12.16",
+    "url": "https://www.malaymail.com/news/world/2026/12/16/monitor-wildfire-emissions-hit-24-year-low-globally-but-indonesias-fires-choked-malaysia-singapore/247388"
+   }
+  ],
+  "trend": {
+   "title": "버버리 뷰티, 파빌리온 KL에 첫 단독 매장",
+   "titleEn": "Burberry Beauty Opens Its First Malaysian Flagship at Pavilion Kuala Lumpur",
+   "asOf": "2026년 12월 9일 보도 기준",
+   "body": "영국 럭셔리 브랜드 버버리(Burberry)가 12월 1일 파빌리온 쿠알라룸푸르 3층에 말레이시아 첫 버버리 뷰티 플래그십 매장을 열었다고 말레이메일이 보도했습니다. 그동안 버버리의 메이크업과 향수는 말레이시아 백화점 카운터에서만 팔렸고, 이번이 브랜드의 첫 단독 뷰티 공간입니다.",
+   "points": [
+    "매장에는 메이크업과 함께 버버리 고디스(Goddess), 허(Her), 히어로(Hero) 등 주요 향수 라인이 들어섰습니다.",
+    "2027년에는 니치 향수 라인 ‘버버리 프로섬(Prorsum)’을 이 매장에 들여올 계획이며, 말레이시아에서는 처음 선보이는 라인입니다.",
+    "매장 안 우체통에 말레이시아 안의 누군가에게 쓴 엽서를 넣으면 브랜드가 무료로 보내 주는 서비스도 운영합니다.",
+    "기사는 쿠알라룸푸르에서 럭셔리 패션 하우스들이 별도의 뷰티 부티크를 내는 경우가 늘고 있다고 전했습니다."
+   ],
+   "src": [
+    [
+     "Malay Mail (2026.12.09)",
+     "https://www.malaymail.com/news/life/2026/12/09/burberry-beauty-opens-first-malaysian-flagship-at-pavilion-kl-prorsum-fragrances-coming-in-2027/246604"
+    ]
+   ]
+  },
+  "life": {
+   "title": "잊고 지낸 돈, ‘왕 탁 디툰툿’ 조회하기",
+   "titleEn": "Checking for Unclaimed Money (Wang Tak Dituntut) in Malaysia",
+   "intro": "오래 안 쓴 은행 계좌, 받지 못한 마지막 월급이나 보험금은 일정 기간이 지나면 정부의 ‘주인 없는 돈(Wang Tak Dituntut)’ 관리 계정으로 넘어가요. 말레이메일이 12월 17일 정리한 조회와 청구 방법을 알아 두세요.",
+   "tips": [
+    [
+     "언제 넘어가나",
+     "2024년 8월 1일 시행된 개정 미청구금법에 따라 대부분의 미지급금은 2년, 휴면 계좌는 7년이 지나면 미청구금이 되어 회계청(JANM) 산하 미청구금 등록관에게 넘어갑니다."
+    ],
+    [
+     "어떤 돈이 해당되나",
+     "휴면 예금·당좌 계좌, 현금으로 바꾸지 않은 수표와 은행 어음, 받지 못한 임금과 보너스, 보험금, 배당금, 만기 후 지시가 없던 정기예금 등이 포함됩니다."
+    ],
+    [
+     "조회는 eGUMIS에서 무료",
+     "egumis.anm.gov.my에서 개인은 IC 번호로 계정 없이 조회할 수 있고, 청구하려면 가입이 필요합니다. 포털에는 이미 넘어간 돈만 보이니 은행이나 회사에도 함께 확인하라고 기사는 안내합니다."
+    ],
+    [
+     "수수료도 기한도 없어요",
+     "정당한 주인에게는 처리 수수료와 청구 기한이 없고, 이자 없이 원금을 돌려받으며, JANM이 서류를 확인한 뒤 30영업일 안에 지급합니다. 기사는 외국인에 대한 내용은 다루지 않았으니 해당되는지는 JANM에 문의하세요."
+    ],
+    [
+     "지금은 온라인 청구가 잠시 멈춤",
+     "온라인 청구 접수는 12월 7일부터 2027년 1월 4일 오후 2시까지 중단되고 조회는 계속 할 수 있습니다. 이 기간에는 JANM 창구나 등기우편으로 청구할 수 있고, JANM은 대행업체를 지정한 적이 없다며 유료 중개인을 조심하라고 당부했습니다."
+    ]
+   ],
+   "src": [
+    [
+     "Malay Mail (2026.12.17)",
+     "https://www.malaymail.com/news/malaysia/2026/12/17/unclaimed-money-in-malaysia-how-to-check-who-can-claim-and-how-to-get-your-money-back/247394"
+    ]
+   ]
+  },
+  "music": {
+   "title": "Crush",
+   "artist": "유나 (Yuna) feat. 어셔 (Usher)",
+   "year": "2016",
+   "mood": "크리스마스 주간을 여는 금요일 밤",
+   "why": "말레이시아 싱어송라이터 유나가 세 번째 국제 앨범 『Chapters』에 담아 2016년 2월 싱글로 낸 R&B 듀엣으로, 미국 빌보드 어덜트 R&B 차트 3위까지 올랐습니다. 느긋한 비트 위로 두 목소리가 차분하게 주고받는 곡이라, 한 주를 마치고 불빛을 낮춘 금요일 밤에 잘 어울려요.",
+   "query": "Yuna Crush Usher"
+  },
+  "shows": {
+   "intro": "쿠알라룸푸르와 클랑밸리에서 지금 볼 수 있거나 곧 열리는 전시와 공연입니다.",
+   "items": [
+    {
+     "kind": "전시",
+     "title": "오늘까지 이 땅을 누리며 (until today to enjoy this land)",
+     "when": "12월 13일 ~ 2027년 5월 9일",
+     "where": "일함 갤러리 (ILHAM Gallery) 5층, 쿠알라룸푸르",
+     "memo": "네팔의 칼라 쿨로(Kalā Kulo)와 함께 꾸민 전시로, 여러 작가와 그룹이 가족의 기억과 삶의 경험을 바탕으로 거의 두 세기에 걸친 이주와 이산을 풀어냅니다.",
+     "url": "https://ilhamgallery.com/exhibitions/until-today/"
+    },
+    {
+     "kind": "전시",
+     "title": "쉬자웨이: 시간이 흐를수록 늘 모호한 (Chia-Wei Hsu: Always Ambiguous With the Passage of Time)",
+     "when": "2027년 2월 28일까지",
+     "where": "일함 갤러리 (ILHAM Gallery) 3층, 쿠알라룸푸르",
+     "memo": "대만 작가 쉬자웨이가 영상, 가상현실, 3D 프린팅, 인터랙티브 AI, 드론 영상 등으로 동남아시아와 대만의 역사와 일상, 생태, 시간을 다룬 작품을 선보입니다.",
+     "url": "https://ilhamgallery.com/exhibitions/chiaweihsu/"
+    },
+    {
+     "kind": "전시",
+     "title": "1MDB: 소유를 넘어 (1MDB: Beyond Ownership)",
+     "when": "2027년 5월 1일까지, 매일 오전 9시~오후 5시",
+     "where": "국립미술관 (National Art Gallery) 갤러리 2B, 쿠알라룸푸르",
+     "memo": "1MDB 사건과 관련된 미술품 가운데 파블로 피카소, 모리스 위트릴로, 발튀스, 호안 미로의 작품 네 점을 선보이며, 국립미술관 숍에서 RM5짜리 엽서를 사면 관람할 수 있습니다.",
+     "url": "https://bernama.com/en/news.php?id=2645073"
+    },
+    {
+     "kind": "전시",
+     "title": "툼부 (Tumbuh)",
+     "when": "12월 20일까지",
+     "where": "국립미술관 (National Art Gallery), 쿠알라룸푸르",
+     "memo": "시각예술가 아잠 아리스와 유키 문이 코코넛 껍질 300kg과 짚, 코이어 밧줄로 만든 높이 14피트(427cm)의 조각입니다.",
+     "url": "https://www.malaymail.com/news/life/2026/12/08/from-farm-waste-to-art-300kg-of-coconut-husk-becomes-14ft-sculpture-at-national-art-gallery/246294"
+    },
+    {
+     "kind": "무용",
+     "title": "타크타 마하사리 (TAKHTA MAHASARI)",
+     "when": "12월 18~20일 오후 8시 30분",
+     "where": "KLPac 펜타스 1 (Pentas 1)",
+     "memo": "냘라 댄스 시어터(Nyala Dance Theatre)가 안무가 케롤 모타르와 함께 말레이-누산타라의 예술과 전통을 새롭게 풀어낸 90분(휴식 없음) 신작 무용으로, 말레이어로 공연합니다.",
+     "url": "https://www.klpac.org/shows/takhta-mahasari/"
+    },
+    {
+     "kind": "콘서트",
+     "title": "랜시 페스트: 더 파이널 (LANXY FEST: THE FINAL)",
+     "when": "12월 19일(토) 오후 5시",
+     "where": "KLPac 펜타스 2 (Pentas 2)",
+     "memo": "랜시 레코드(Lanxy Records)가 말레이시아 중국어권 음악 신의 얼터너티브, 인디, 팝, 록 음악인을 모은 360분(휴식 없음) 공연으로, HOW1E, J308, sunOceanus 등이 무대에 섭니다.",
+     "url": "https://www.klpac.org/shows/lanxy-fest-the-final/"
+    },
+    {
+     "kind": "K팝",
+     "title": "보이넥스트도어 투어 ‘노크 온 Vol.2’ 쿠알라룸푸르 (BOYNEXTDOOR TOUR 'KNOCK ON Vol.2')",
+     "when": "12월 26일(토) 오후 5시",
+     "where": "유니파이 아레나 (Unifi Arena), 부킷잘릴",
+     "memo": "6인조 보이그룹 보이넥스트도어의 첫 말레이시아 공연으로, 더 선은 이번 쿠알라룸푸르 공연이 그룹의 2026년 투어 일정의 마지막 무대라고 전했습니다.",
+     "url": "https://thesun.my/lifestyle/entertainment/boynextdoor-kualalumpur-december/"
+    }
+   ]
+  },
+  "fact": {
+   "title": "12월 18일, 유엔 ‘아랍어의 날’",
+   "titleEn": "December 18: UN Arabic Language Day",
+   "body": "12월 18일은 유엔이 기념하는 아랍어의 날입니다. 1973년 12월 18일, 유엔 총회가 결의 3190(XXVIII)을 채택해 아랍어를 유엔의 공식어이자 실무 언어에 포함시켰고, 아랍어는 유엔의 여섯 번째 공식어가 됐습니다.",
+   "more": [
+    "아랍어는 세계에서 가장 널리 쓰이는 언어 가운데 하나로, 매일 4억 명이 넘는 사람이 사용합니다.",
+    "유엔은 국제 모국어의 날을 앞두고 여섯 공식어마다 기념일을 두기로 했고, 아랍어의 날은 총회 결의가 나온 날에 맞춰 12월 18일로 정했습니다."
+   ],
+   "src": [
+    [
+     "United Nations: Arabic Language Day",
+     "https://www.un.org/en/node/225404"
+    ]
+   ]
+  }
+ },
+ {
   "date": "2026-12-17",
   "quote": {
    "ko": "내 말 믿어, 젊은 친구. 그저 배를 띄워 놓고 느긋하게 노니는 일만큼 해 볼 만한 건 없어. 정말이지 하나도 없다니까.",
@@ -2245,462 +2680,6 @@ const DAYS = [
     ]
    ]
   }
- },
- {
-  "date": "2026-12-12",
-  "quote": {
-   "ko": "알아낼 것이 이렇게나 많다고 생각하면 정말 근사하지 않아요? 그냥 살아 있다는 게 기뻐져요. 세상은 정말 재미있는 곳이니까요.",
-   "en": "Isn’t it splendid to think of all the things there are to find out about? It just makes me feel glad to be alive—it’s such an interesting world.",
-   "by": "루시 모드 몽고메리, 『빨강 머리 앤』 (1908)",
-   "pick": {
-    "kind": "책",
-    "title": "창가의 토토 (窓ぎわのトットちゃん, 1981) · 구로야나기 테츠코",
-    "gist": "다니던 공립학교에서 쫓겨난 어린 토토는 엄마의 손에 이끌려, 고바야시 교장 선생님이 있는 도쿄의 작은 초등학교 도모에 학원을 찾아갑니다. 제2차 세계대전이 이어지던 시절, 토토는 그곳에서 친구들을 사귀고 날마다 새로운 수업과 놀이를 만나며 교장 선생님과 조금씩 정다운 사이가 되어 가지요. 텔레비전 진행자 구로야나기 테츠코가 자신의 어린 시절을 적고 이와사키 치히로의 그림을 곁들인 이 회고록은, 아이의 엉뚱한 호기심을 고치려 하지 않고 반겨 줄 때 세상이 얼마나 넓고 반짝이는 곳이 되는지를 다정하게 들려줍니다.",
-    "after": "세상이 재미있다고 느끼는 마음은, 어쩌면 누군가 그 물음들을 끝까지 들어 주었던 기억 위에서 오래 자라는지도 몰라요."
-   }
-  },
-  "english": {
-   "title": "친구와 기차 당일치기 여행 계획 세우기",
-   "titleEn": "Planning a Day Trip by Train With a Friend",
-   "situation": "새로 생긴 기차 노선을 타 보고 싶은 A가 친구 B에게 다음 주 토요일 바닷가 당일치기 여행을 제안하고, 둘이 표와 일정을 정해요.",
-   "lines": [
-    [
-     "A",
-     "So I was thinking we could take the train up to the coast next Saturday. You in?",
-     "다음 주 토요일에 기차 타고 바닷가 가 볼까 생각 중인데, 너도 갈래?"
-    ],
-    [
-     "B",
-     "Count me in! Should we just make a day of it?",
-     "나도 끼워 줘! 아예 하루 종일 놀다 올까?"
-    ],
-    [
-     "A",
-     "Totally. If we catch the early train, we'll be there by ten.",
-     "당연하지. 첫차 타면 10시까지는 도착할 거야."
-    ],
-    [
-     "B",
-     "Ugh, that's early. But I guess it's worth it. Should we book tickets now?",
-     "으, 이르다. 그래도 그럴 만하겠지. 표는 지금 예매할까?"
-    ],
-    [
-     "A",
-     "It might be worth booking ahead. Prices go up as the train fills up.",
-     "미리 예매하는 게 나을 것 같아. 자리가 찰수록 값이 오르거든."
-    ],
-    [
-     "B",
-     "Good call. I'll grab the tickets if you cover lunch.",
-     "좋은 생각이야. 내가 표 끊을 테니까 점심은 네가 사."
-    ],
-    [
-     "A",
-     "Deal. Do you have anything in mind for when we get there?",
-     "콜. 도착하면 뭐 할지 생각해 둔 거 있어?"
-    ],
-    [
-     "B",
-     "Not really. Let's just play it by ear. Maybe walk along the beach and find some seafood.",
-     "딱히 없어. 그냥 그때그때 정하자. 해변 좀 걷고 해산물 먹을 데 찾아보고."
-    ],
-    [
-     "A",
-     "Sounds perfect. Just pack light. We'll be on our feet all day.",
-     "완벽해. 짐은 가볍게 싸. 하루 종일 걸어 다닐 거니까."
-    ],
-    [
-     "B",
-     "Got it. Comfy shoes and a small backpack. I can't wait!",
-     "알았어. 편한 신발이랑 작은 배낭. 벌써 기대된다!"
-    ]
-   ],
-   "expressions": [
-    {
-     "en": "Count me in.",
-     "ko": "‘나도 끼워 줘, 나도 할래’. 누가 계획을 말할 때 기꺼이 함께하겠다고 할 때 써요. 빠지겠다는 말은 Count me out이에요.",
-     "eg": "A barbecue on Sunday? Count me in."
-    },
-    {
-     "en": "make a day of it",
-     "ko": "‘(그 김에) 하루를 통째로 즐기다’. 원래 짧게 하려던 일을 늘려 하루 일정으로 만들자고 할 때 써요.",
-     "eg": "Since we're driving all the way there, let's make a day of it."
-    },
-    {
-     "en": "Good call.",
-     "ko": "‘좋은 판단이야, 잘 생각했어’. 상대의 제안이나 결정이 옳다고 맞장구칠 때 쓰는 짧은 말이에요.",
-     "eg": "You brought an umbrella? Good call."
-    },
-    {
-     "en": "play it by ear",
-     "ko": "‘(미리 정하지 않고) 상황 봐 가며 하다’. 악보 없이 귀로 듣고 연주한다는 데서 나온 말이에요.",
-     "eg": "I don't know how long we'll stay. Let's play it by ear."
-    },
-    {
-     "en": "pack light",
-     "ko": "‘짐을 가볍게 싸다’. 여행이나 나들이에 꼭 필요한 것만 챙기라고 할 때 써요.",
-     "eg": "It's only a weekend trip, so I'm packing light."
-    }
-   ],
-   "pattern": {
-    "en": "It might be worth ~ing.",
-    "ko": "‘~해 보는 게 나을 수도 있어’. 강하게 권하기보다 해 볼 만한 가치가 있다고 부드럽게 제안할 때 써요. 대화의 ‘It might be worth booking ahead.’처럼 worth 뒤에 동사의 -ing 형을 붙여요.",
-    "examples": [
-     [
-      "It might be worth <b>calling</b> them <b>first</b>.",
-      "먼저 전화해 보는 게 나을 수도 있어."
-     ],
-     [
-      "It might be worth <b>leaving</b> a little <b>early</b>.",
-      "조금 일찍 나서는 게 좋을지도 몰라."
-     ],
-     [
-      "It might be worth <b>checking</b> the <b>reviews</b>.",
-      "후기를 한번 확인해 볼 만해."
-     ]
-    ]
-   }
-  },
-  "news": [
-   {
-    "region": "말레이시아",
-    "tag": "여행 · 교통",
-    "icon": "bus",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M7 16h39q16 0 19 17v11q0 4-4 4H7z\"/><circle cx=\"17\" cy=\"50\" r=\"4\"/><circle cx=\"31\" cy=\"50\" r=\"4\"/><circle cx=\"51\" cy=\"50\" r=\"4\"/><path d=\"M6 55h60\"/></g><path d=\"M6 55h60\" stroke=\"#4A2E1A\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><g fill=\"#3B3B38\" stroke=\"#1B2321\" stroke-width=\"1.2\"><circle cx=\"17\" cy=\"50\" r=\"4\"/><circle cx=\"31\" cy=\"50\" r=\"4\"/><circle cx=\"51\" cy=\"50\" r=\"4\"/></g><g fill=\"#B9C2C8\"><circle cx=\"17\" cy=\"50\" r=\"1.4\"/><circle cx=\"31\" cy=\"50\" r=\"1.4\"/><circle cx=\"51\" cy=\"50\" r=\"1.4\"/></g><path d=\"M7 16h39q16 0 19 17v11q0 4-4 4H7z\" fill=\"#FBF7EF\" stroke=\"#2F3B45\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7.8 37h57.4v5H7.8z\" fill=\"#C8553D\"/><path d=\"M7.8 43.5h57\" stroke=\"#2F6B5A\" stroke-width=\"1.6\"/><g fill=\"#A9D9EC\" stroke=\"#2F3B45\" stroke-width=\"1.1\" stroke-linejoin=\"round\"><rect x=\"11\" y=\"22\" width=\"8\" height=\"9\" rx=\"1.5\"/><rect x=\"23\" y=\"22\" width=\"8\" height=\"9\" rx=\"1.5\"/><rect x=\"35\" y=\"22\" width=\"8\" height=\"9\" rx=\"1.5\"/><path d=\"M48 22h4q8 1 10.5 10h-14.5z\"/></g><circle cx=\"61.5\" cy=\"39.5\" r=\"1.6\" fill=\"#F2CF6B\" stroke=\"#8A5A12\" stroke-width=\".8\"/><path d=\"M11 19h30\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linecap=\"round\" opacity=\".9\"/>"
-    },
-    "title": "동해안 철도 ECRL, 오늘 첫 여객 운행",
-    "titleEn": "ECRL Passenger Trains Start Running Today, Opening a New Way to Kelantan",
-    "lead": "곰박과 코타바루를 잇는 동해안 철도(ECRL)가 12월 12일 여객 운행을 시작한다고 말레이메일이 베르나마를 인용해 전했어요. 기사는 이번 개통으로 클란탄을 찾는 여행객이 늘고 지역 상인과 공예인에게 새 기회가 열릴 것이라고 소개했어요.",
-    "pts": [
-     "모두 523km 구간에 슬랑오르, 파항, 트렝가누, 클란탄의 16개 역이 있고, 매일 오전 6시부터 자정까지 운행해요",
-     "기사는 클란탄의 볼거리로 시티 카디자 시장, 공예 마을(캄풍 크라프탕안), 판타이 차하야 불란, 캄풍 라웃과 바틱, 연(와우), 송켓 공예를 꼽았어요",
-     "음식 노점상 완 합사 완 이스마일(48) 씨는 지역 상인들이 전통 음식을 선보일 기회가 늘 거라고 기대했어요"
-    ],
-    "info": [
-     [
-      "개통",
-      "2026년 12월 12일"
-     ],
-     [
-      "구간",
-      "곰박 ~ 코타바루 (523km, 16개 역)"
-     ],
-     [
-      "운행",
-      "매일 오전 6시~자정"
-     ]
-    ],
-    "src": "Malay Mail (Bernama) · 12.11",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/all-aboard-for-nasi-kerabu-ecrl-launch-tomorrow-set-to-supercharge-kelantan-tourism-and-local-businesses/246819"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "음식 · 축제",
-    "icon": "bowl",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"36\" cy=\"43\" rx=\"30\" ry=\"12\"/><path d=\"M11 37L61 17M11 45L62 28\"/><circle cx=\"34\" cy=\"28\" r=\"5\"/><circle cx=\"42\" cy=\"25\" r=\"5\"/><circle cx=\"50\" cy=\"22\" r=\"5\"/><circle cx=\"35\" cy=\"37\" r=\"5\"/><circle cx=\"43\" cy=\"34\" r=\"5\"/><circle cx=\"51\" cy=\"31\" r=\"5\"/></g><ellipse cx=\"36\" cy=\"43\" rx=\"30\" ry=\"12\" fill=\"#5FAE78\" stroke=\"#2F5D49\" stroke-width=\"1.5\"/><path d=\"M9 43h54\" stroke=\"#3F8B66\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><path d=\"M20 39l5 4M30 37l5 6M46 37l4 6M54 39l3 4\" stroke=\"#8ED1AE\" stroke-width=\"1\" stroke-linecap=\"round\"/><ellipse cx=\"19\" cy=\"46\" rx=\"7\" ry=\"4\" fill=\"#E0A21F\" stroke=\"#8A5A12\" stroke-width=\"1.2\"/><path d=\"M15 45q4-2 8 0\" fill=\"none\" stroke=\"#F7D36B\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><g stroke=\"#C9A36A\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M11 37L61 17M11 45L62 28\"/></g><g fill=\"#A4572B\" stroke=\"#4A2E1A\" stroke-width=\"1.2\"><circle cx=\"34\" cy=\"28\" r=\"4.6\"/><circle cx=\"42\" cy=\"25\" r=\"4.6\"/><circle cx=\"50\" cy=\"22\" r=\"4.6\"/><circle cx=\"35\" cy=\"37\" r=\"4.6\"/><circle cx=\"43\" cy=\"34\" r=\"4.6\"/><circle cx=\"51\" cy=\"31\" r=\"4.6\"/></g><g fill=\"#D9884A\"><circle cx=\"32.6\" cy=\"26.6\" r=\"1.3\"/><circle cx=\"40.6\" cy=\"23.6\" r=\"1.3\"/><circle cx=\"48.6\" cy=\"20.6\" r=\"1.3\"/><circle cx=\"33.6\" cy=\"35.6\" r=\"1.3\"/><circle cx=\"41.6\" cy=\"32.6\" r=\"1.3\"/><circle cx=\"49.6\" cy=\"29.6\" r=\"1.3\"/></g>"
-    },
-    "title": "다타란 므르데카 ‘KL 가스트로페스트’, 13일까지",
-    "titleEn": "KL Gastrofest Brings 300-Plus Food Traders to Dataran Merdeka Until December 13",
-    "lead": "쿠알라룸푸르 시청(DBKL)이 여는 먹거리 축제 ‘KL 가스트로페스트 2026’이 다타란 므르데카에서 열리고 있다고 말레이메일이 전했어요. 12월 10일 문을 열었고 13일 일요일까지 이어져요.",
-    "pts": [
-     "국내 상인과 창업가 300명 넘게 참여했어요",
-     "사바와 사라왁, 말레이반도의 음식에 세계 여러 나라 음식까지 맛볼 수 있어요",
-     "라이브 음악과 아세안 여러 나라의 전통춤 공연, 학교 방학을 맞은 가족 프로그램도 열려요"
-    ],
-    "info": [
-     [
-      "어디",
-      "다타란 므르데카, 쿠알라룸푸르"
-     ],
-     [
-      "언제",
-      "12월 13일까지, 매일 오전 10시~자정"
-     ],
-     [
-      "주최",
-      "쿠알라룸푸르 시청(DBKL)"
-     ]
-    ],
-    "src": "Malay Mail · 12.11",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/11/eat-what-ah-hannah-yeoh-recommends-dataran-merdekas-kl-gastrofest-for-dinner-tonight/246760"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "스포츠",
-    "icon": "people",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"7\" y=\"22\" width=\"10\" height=\"5\" rx=\"1\"/><path d=\"M12 27v10\"/><path d=\"M10 38l12-3 12-1 3-7h8l3 7 12 3 6 3v3H10z\"/><rect x=\"56\" y=\"43\" width=\"11\" height=\"4\"/><circle cx=\"19\" cy=\"43\" r=\"7.5\"/><circle cx=\"52\" cy=\"43\" r=\"6.5\"/></g><path d=\"M12 27v10\" stroke=\"#2F3B45\" stroke-width=\"2.4\"/><rect x=\"7\" y=\"22\" width=\"10\" height=\"5\" rx=\"1\" fill=\"#2F3B45\" stroke=\"#1B2321\" stroke-width=\"1.2\"/><path d=\"M10 38l12-3 12-1 3-7h8l3 7 12 3 6 3v3H10z\" fill=\"#C8553D\" stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M24 40h38\" stroke=\"#F2CF6B\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"41\" cy=\"27.5\" r=\"3.6\" fill=\"#F2CF6B\" stroke=\"#8A5A12\" stroke-width=\"1.1\"/><path d=\"M39 27h4.5\" stroke=\"#2F3B45\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"56\" y=\"43\" width=\"11\" height=\"4\" rx=\"1\" fill=\"#2F3B45\" stroke=\"#1B2321\" stroke-width=\"1.1\"/><g fill=\"#2B2B28\" stroke=\"#1B2321\" stroke-width=\"1.3\"><circle cx=\"19\" cy=\"43\" r=\"7.5\"/><circle cx=\"52\" cy=\"43\" r=\"6.5\"/></g><g fill=\"#B9C2C8\"><circle cx=\"19\" cy=\"43\" r=\"2.6\"/><circle cx=\"52\" cy=\"43\" r=\"2.3\"/></g>"
-    },
-    "title": "F1 챔피언 머신, 트윈타워 앞에서 도넛 주행",
-    "titleEn": "F1 Champions Antonelli and Russell Spin Donuts in Front of the Petronas Twin Towers",
-    "lead": "메르세데스-AMG 페트로나스 F1 팀의 키미 안토넬리와 조지 러셀이 12월 11일 페트로나스 트윈타워 앞 잘란 암팡에서 F1 머신으로 제자리를 빙글빙글 도는 ‘도넛’ 주행을 선보였다고 말레이메일이 베르나마를 인용해 전했어요. 팬 수천 명이 모였대요.",
-    "pts": [
-     "KLCC 플라자 페트로나스에서 12월 11~13일 열리는 ‘From Track To You: The Champions Edition’ 행사의 하나예요",
-     "팀은 736점으로 2021년 이후 처음이자 아홉 번째 컨스트럭터 챔피언에 올랐고, 안토넬리는 442점에 10승으로 최연소 F1 챔피언이 됐어요",
-     "새벽 6시부터 온 팬도 있었고, 푸트라자야의 모하맛 파테 아나스(14) 군은 안토넬리 덕분에 F1을 보기 시작했다고 했어요"
-    ],
-    "info": [
-     [
-      "행사",
-      "From Track To You: The Champions Edition"
-     ],
-     [
-      "어디",
-      "플라자 페트로나스, KLCC"
-     ],
-     [
-      "기간",
-      "12월 11~13일"
-     ]
-    ],
-    "src": "Malay Mail (Bernama) · 12.11",
-    "url": "https://www.malaymail.com/news/sports/2026/12/11/f1-champions-antonelli-russell-thrill-fans-with-donut-display-at-klcc/246847"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "유산 · 전시",
-    "icon": "shophouse",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"12\" y=\"10\" width=\"44\" height=\"14\" rx=\"2\"/><ellipse cx=\"56\" cy=\"17\" rx=\"4.5\" ry=\"7\"/><rect x=\"8\" y=\"27\" width=\"44\" height=\"14\" rx=\"2\"/><ellipse cx=\"52\" cy=\"34\" rx=\"4.5\" ry=\"7\"/><rect x=\"14\" y=\"44\" width=\"42\" height=\"11\" rx=\"2\"/><ellipse cx=\"56\" cy=\"49.5\" rx=\"3.8\" ry=\"5.5\"/></g><rect x=\"12\" y=\"10\" width=\"44\" height=\"14\" rx=\"2\" fill=\"#C8553D\" stroke=\"#4A2E1A\" stroke-width=\"1.5\"/><g fill=\"#F2CF6B\"><circle cx=\"18\" cy=\"14\" r=\"1.3\"/><circle cx=\"26\" cy=\"14\" r=\"1.3\"/><circle cx=\"34\" cy=\"14\" r=\"1.3\"/><circle cx=\"42\" cy=\"14\" r=\"1.3\"/><circle cx=\"22\" cy=\"20\" r=\"1.3\"/><circle cx=\"30\" cy=\"20\" r=\"1.3\"/><circle cx=\"38\" cy=\"20\" r=\"1.3\"/><circle cx=\"46\" cy=\"20\" r=\"1.3\"/></g><ellipse cx=\"56\" cy=\"17\" rx=\"4.5\" ry=\"7\" fill=\"#E8806A\" stroke=\"#4A2E1A\" stroke-width=\"1.4\"/><ellipse cx=\"56\" cy=\"17\" rx=\"1.6\" ry=\"2.6\" fill=\"#FBF7EF\" stroke=\"#4A2E1A\" stroke-width=\"1\"/><rect x=\"8\" y=\"27\" width=\"44\" height=\"14\" rx=\"2\" fill=\"#3A6EA5\" stroke=\"#1F2A36\" stroke-width=\"1.5\"/><path d=\"M14 27v14M22 27v14M30 27v14M38 27v14M46 27v14\" stroke=\"#A9D9EC\" stroke-width=\"1.6\"/><ellipse cx=\"52\" cy=\"34\" rx=\"4.5\" ry=\"7\" fill=\"#6E9CCB\" stroke=\"#1F2A36\" stroke-width=\"1.4\"/><ellipse cx=\"52\" cy=\"34\" rx=\"1.6\" ry=\"2.6\" fill=\"#FBF7EF\" stroke=\"#1F2A36\" stroke-width=\"1\"/><rect x=\"14\" y=\"44\" width=\"42\" height=\"11\" rx=\"2\" fill=\"#5FAE78\" stroke=\"#2F5D49\" stroke-width=\"1.5\"/><path d=\"M18 49.5q3-3 6 0t6 0 6 0 6 0 6 0\" fill=\"none\" stroke=\"#F4EEDD\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><ellipse cx=\"56\" cy=\"49.5\" rx=\"3.8\" ry=\"5.5\" fill=\"#8ED1AE\" stroke=\"#2F5D49\" stroke-width=\"1.4\"/><ellipse cx=\"56\" cy=\"49.5\" rx=\"1.3\" ry=\"2\" fill=\"#FBF7EF\" stroke=\"#2F5D49\" stroke-width=\"1\"/>"
-    },
-    "title": "반세기 넘은 페탈링 거리 천집, 연말에 문 닫아",
-    "titleEn": "Petaling Street's People Textile Says Goodbye With a Small Archival Show",
-    "lead": "쿠알라룸푸르 페탈링 거리에서 반세기 넘게 천을 팔아 온 ‘피플 텍스타일(People Textile)’이 2026년 말 영업을 마친다고 더스타가 전했어요. 가게 한쪽에서는 그 시간을 돌아보는 작은 기록 전시가 열리고 있어요.",
-    "pts": [
-     "페탈링 거리에서 가장 오래 이어 온 천 가게 가운데 하나로, 13~15번지 두 칸에 자리하고 있어요",
-     "공예 단체이자 패션 브랜드인 인카(Inkaa)와 일본국제교류기금 쿠알라룸푸르(JFKL)가 전시를 꾸몄어요",
-     "수십 년 동안 쓴 로고와 도장, 편지지, 영수증, 쇼핑백, 그리고 다이얼 전화기와 주판, 계산기 같은 장사 도구를 볼 수 있어요"
-    ],
-    "info": [
-     [
-      "어디",
-      "13-15 Petaling Street, 쿠알라룸푸르"
-     ],
-     [
-      "언제",
-      "12월 31일까지"
-     ],
-     [
-      "입장",
-      "무료"
-     ]
-    ],
-    "src": "The Star · 12.10",
-    "url": "https://www.thestar.com.my/lifestyle/culture/2026/12/10/weekend-for-the-arts-ilham-gallery039s-new-show-agus-suwage-in-kl-039people-textile039"
-   },
-   {
-    "region": "세계",
-    "tag": "시험 일정",
-    "icon": "school",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"7\" width=\"30\" height=\"30\" rx=\"2\"/><rect x=\"8\" y=\"27\" width=\"46\" height=\"28\" rx=\"3\"/><circle cx=\"56\" cy=\"20\" r=\"9\"/></g><rect x=\"14\" y=\"7\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#FBF7EF\" stroke=\"#2F3B45\" stroke-width=\"1.5\"/><g stroke=\"#9AA6AE\" stroke-width=\"1.5\" stroke-linecap=\"round\"><path d=\"M19 14h20M19 19h16M19 24h18\"/></g><rect x=\"8\" y=\"27\" width=\"46\" height=\"28\" rx=\"3\" fill=\"#E9DFC9\" stroke=\"#4A2E1A\" stroke-width=\"1.5\"/><path d=\"M9 29l22 14 22-14\" fill=\"none\" stroke=\"#4A2E1A\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M9.5 53l16-12M52.5 53l-16-12\" stroke=\"#C9B79E\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"20\" r=\"9\" fill=\"#6BAF5B\" stroke=\"#2F5D49\" stroke-width=\"1.5\"/><path d=\"M51.5 20.5l3 3 6-6.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
-    },
-    "title": "케임브리지 11월 시험 결과, 1월 7일·14일 발표",
-    "titleEn": "Cambridge November 2026 Results Out January 7 for A Level and January 14 for IGCSE",
-    "lead": "케임브리지 인터내셔널이 2026년 11월 시리즈 시험의 결과 발표일을 공식 도움말 페이지에서 안내했어요. 지난 11월 A 레벨이나 IGCSE 시험을 본 자녀를 둔 가정에 해당돼요.",
-    "pts": [
-     "AS·A 레벨, AICE, CIPQ 결과는 2027년 1월 7일 06:00(GMT/UTC), 말레이시아 시간으로 같은 날 오후 2시에 나와요",
-     "IGCSE, O 레벨, ICE 결과는 2027년 1월 14일 06:00(GMT/UTC), 말레이시아 시간으로 오후 2시에 나와요",
-     "학교는 결과를 받는 즉시 학생에게 알려 줄 수 있고, 일부 기관은 발표일이 달라 그 기관이 따로 알린다고 해요"
-    ],
-    "info": [
-     [
-      "대상",
-      "케임브리지 2026년 11월 시리즈 응시생"
-     ],
-     [
-      "발표",
-      "1월 7일(AS·A 레벨) · 1월 14일(IGCSE·O 레벨)"
-     ],
-     [
-      "확인",
-      "Cambridge International 공식 안내"
-     ]
-    ],
-    "src": "Cambridge International 공식 안내",
-    "url": "https://help.cambridgeinternational.org/hc/en-gb/articles/29567611785234-When-will-November-2026-results-be-released"
-   },
-   {
-    "region": "세계",
-    "tag": "예술 · 건축",
-    "icon": "art",
-    "title": "프랭크 게리의 구겐하임 아부다비, 문을 열다",
-    "titleEn": "Frank Gehry's Guggenheim Abu Dhabi Opens Its Doors",
-    "lead": "아랍에미리트 아부다비 사디야트섬에 구겐하임 미술관이 12월 11일 문을 열었다고 말레이메일이 AFP를 인용해 전했어요. 중동 현대미술을 중심에 둔, 구겐하임 네트워크에서 가장 큰 미술관이에요.",
-    "pts": [
-     "프랭크 게리가 설계했고 전체 8만㎡에 실내 전시장만 4개 층 1만 1,600㎡이며, 원뿔 모양 구조는 걸프 지역의 바람탑에서 영감을 받았어요",
-     "80개국 작가 500명의 작품을 모아, 바스키아와 루이즈 부르주아, 아니시 카푸어의 작품 곁에 아랍과 남아시아 작가들의 작품을 함께 걸었어요",
-     "에미리트 작가 아프라 알 다헤리는 어머니의 ‘보이지 않는 노동’을 기리며 밧줄 약 700kg으로 만든 설치 작품을 선보여요"
-    ],
-    "info": [
-     [
-      "어디",
-      "사디야트섬, 아부다비"
-     ],
-     [
-      "설계",
-      "프랭크 게리"
-     ],
-     [
-      "전한 곳",
-      "AFP"
-     ]
-    ],
-    "src": "Malay Mail (AFP) · 12.11",
-    "url": "https://www.malaymail.com/news/life/2026/12/11/abu-dhabi-unveils-monumental-guggenheim-betting-big-on-middle-eastern-art/246848"
-   }
-  ],
-  "trend": {
-   "title": "BTS 공연 앞둔 KL, 굿즈에 RM1만·가방 보관 200건",
-   "titleEn": "BTS Fever Fuels KL's Fan Economy, From RM10,000 Merch Hauls to Bag Storage",
-   "asOf": "2026년 12월 11일 보도 기준",
-   "body": "BTS가 12월 12·13일 부킷잘릴 TM 국립경기장에서 『아리랑』 월드 투어 공연을 여는 가운데, 공식 굿즈 사전 판매와 공연장 주변의 작은 사업들로 쿠알라룸푸르의 팬 경제가 들썩이고 있다고 말레이메일이 보도했습니다. 공식 굿즈 사전 판매는 12월 11일 열렸습니다.",
-   "points": [
-    "페탈링자야에서 온 아니사(22) 씨 일행은 일부 고객 주문분을 포함해 공식 굿즈에 거의 RM1만을 썼고, 오전 7시 15분쯤 도착해 구매하는 데 약 20분이 걸렸습니다.",
-    "아니사 씨와 이마(35) 씨가 함께 세운 가방 보관 서비스 SisKeep은 가방 크기에 따라 RM5~RM13을 받으며, 토요일 공연에 약 200건의 예약을 받았고 10명이 일합니다.",
-    "SisKeep의 부스 임대료는 하루 RM1,000~RM1,250이며, 올해 초 마마무 공연에서 가방 약 40개를 맡으며 사업을 처음 시험했습니다.",
-    "오후 3시까지 RM310짜리 쿠알라룸푸르 투어 저지, RM290짜리 반팔 티셔츠(아시아), RM215짜리 패브릭 백 등 적어도 8개 품목이 매진됐습니다."
-   ],
-   "src": [
-    [
-     "Malay Mail (2026.12.11)",
-     "https://www.malaymail.com/news/showbiz/2026/12/11/rm10000-merch-haul-and-200-bag-storage-bookings-how-bts-fever-is-fuelling-kls-fan-economy/246850"
-    ]
-   ]
-  },
-  "life": {
-   "title": "ECRL 처음 탈 때, 외국인이 알아 둘 것",
-   "titleEn": "Riding the New ECRL: What Foreign Residents Should Know",
-   "intro": "12월 12일 운행을 시작한 동해안 철도 ECRL로 트렝가누나 클란탄 여행을 계획한다면, 표를 사기 전에 몇 가지를 확인해 두세요. 특히 첫 달 할인은 외국인 거주자에게는 적용되지 않습니다.",
-   "tips": [
-    [
-     "익스프레스는 네 역에만 서요",
-     "익스프레스는 곰박, 코타SAS, 쿠알라트렝가누, 코타바루에만 서고 트랜짓은 16개 역에 모두 섭니다. 곰박~코타바루 이코노미 편도는 트랜짓 RM125, 익스프레스 RM147부터이며, 수요에 따라 값이 달라지는 다이내믹 요금제입니다."
-    ],
-    [
-     "30% 개통 할인은 말레이시아 국민만",
-     "2026년 12월 12일부터 2027년 1월 12일까지 이코노미 요금 30% 할인이 있지만, ECRL 공식 사이트는 이 할인이 말레이시아 국민 전용이라고 밝힙니다."
-    ],
-    [
-     "예매는 공식 사이트에서",
-     "MRL은 사기를 피하려면 공식 사이트(ecrl.com.my) 같은 공식 채널에서만 표를 사라고 당부했고, 온라인 예매 시스템은 매일 오전 1시~5시에 점검으로 쉽니다."
-    ],
-    [
-     "역 창구는 개통일부터",
-     "역 매표 창구는 운행 첫날인 12월 12일부터 열고, ECRL 앱 예매는 나중에 열린다고 하지만 날짜는 아직 정해지지 않았습니다."
-    ],
-    [
-     "30분 일찍, 신분증 챙기기",
-     "공식 사이트는 출발 30분 전에 도착해 표와 신분증을 준비하라고 안내하며, 도움이 필요하면 고객센터(+609 519 5800, 오전 8시~오후 9시)에 연락할 수 있습니다."
-    ]
-   ],
-   "src": [
-    [
-     "ECRL 공식 사이트",
-     "https://www.ecrl.com.my/"
-    ],
-    [
-     "Malay Mail (2026.12.03)",
-     "https://malaymail.com/news/malaysia/2026/12/03/ready-to-ride-ecrl-opens-ticket-sales-on-dec-5-fares-from-rm125-one-way/245711"
-    ],
-    [
-     "SoyaCincau (2026.12.05)",
-     "https://soyacincau.com/2026/12/05/ecrl-tickets-now-on-sale-from-rm88-opening-day-schedule-online-queue/"
-    ]
-   ]
-  },
-  "music": {
-   "title": "Saturday in the Park",
-   "artist": "시카고 (Chicago)",
-   "year": "1972",
-   "mood": "느긋하게 밖으로 나서고 싶은 12월의 토요일",
-   "why": "로버트 램이 쓰고 1972년 앨범 『Chicago V』에 실린 곡으로, 빌보드 핫100 3위까지 올라 당시 밴드의 가장 높은 순위 싱글이 됐습니다. 통통 튀는 피아노와 밝은 브라스가 주말의 들뜬 기분을 그대로 옮겨 놓은 듯한 노래라, 토요일 오후 공원 산책길이나 나들이 가는 길에 들어 보세요.",
-   "query": "Chicago Saturday in the Park"
-  },
-  "shows": {
-   "intro": "쿠알라룸푸르와 클랑밸리에서 지금 볼 수 있거나 곧 열리는 전시와 공연입니다.",
-   "items": [
-    {
-     "kind": "전시",
-     "title": "오늘까지 이 땅을 누리며 (until today to enjoy this land)",
-     "when": "12월 13일 ~ 2027년 5월 9일",
-     "where": "일함 갤러리 (ILHAM Gallery) 5층, 쿠알라룸푸르",
-     "memo": "네팔의 칼라 쿨로(Kalā Kulo)와 함께 꾸민 전시로, 여러 작가와 그룹이 가족의 기억과 삶의 경험을 바탕으로 거의 두 세기에 걸친 이주와 이산을 풀어냅니다.",
-     "url": "https://ilhamgallery.com/exhibitions/until-today/"
-    },
-    {
-     "kind": "전시",
-     "title": "쉬자웨이: 시간이 흐를수록 늘 모호한 (Chia-Wei Hsu: Always Ambiguous With the Passage of Time)",
-     "when": "2027년 2월 28일까지",
-     "where": "일함 갤러리 (ILHAM Gallery) 3층, 쿠알라룸푸르",
-     "memo": "대만 작가 쉬자웨이가 영상, 가상현실, 3D 프린팅, 인터랙티브 AI, 드론 영상 등으로 동남아시아와 대만의 역사와 일상, 생태, 시간을 다룬 작품을 선보입니다.",
-     "url": "https://ilhamgallery.com/exhibitions/chiaweihsu/"
-    },
-    {
-     "kind": "전시",
-     "title": "툼부 (Tumbuh)",
-     "when": "12월 20일까지",
-     "where": "국립미술관 (National Art Gallery), 쿠알라룸푸르",
-     "memo": "시각예술가 아잠 아리스와 유키 문이 코코넛 껍질 300kg과 짚, 코이어 밧줄로 만든 높이 14피트(427cm)의 조각입니다.",
-     "url": "https://www.malaymail.com/news/life/2026/12/08/from-farm-waste-to-art-300kg-of-coconut-husk-becomes-14ft-sculpture-at-national-art-gallery/246294"
-    },
-    {
-     "kind": "K팝",
-     "title": "BTS 월드 투어 ‘아리랑’ 쿠알라룸푸르 (BTS WORLD TOUR 'ARIRANG' IN KUALA LUMPUR)",
-     "when": "12월 12일(토)·13일(일) 오후 7시 30분",
-     "where": "TM 국립경기장 (TM Stadium Nasional), 부킷잘릴",
-     "memo": "BTS가 2015년 이후 11년 만에 말레이시아에서 여는 두 차례의 스타디움 공연으로, 공식 티켓 판매처는 골라이브 아시아(Golive Asia)뿐이라고 공식 페이지는 안내합니다.",
-     "url": "https://www.livenation.my/bts-world-tour-arirang-in-kuala-lumpur-kuala-lumpur-edp1675786"
-    },
-    {
-     "kind": "영화 콘서트",
-     "title": "나 홀로 집에 인 콘서트 (Home Alone in Concert)",
-     "when": "12월 12일(토) 오후 8시",
-     "where": "데완 필하모닉 페트로나스 (Dewan Filharmonik PETRONAS)",
-     "memo": "1990년 영화 『나 홀로 집에』를 상영하며 말레이시아 필하모닉 오케스트라가 제라드 살롱가의 지휘로 존 윌리엄스의 음악을 화면에 맞춰 라이브로 연주하고, 영 코랄 아카데미 합창단이 함께합니다.",
-     "url": "https://www.mpo.com.my/season-2026/home-alone-in-concert"
-    },
-    {
-     "kind": "무용",
-     "title": "타크타 마하사리 (TAKHTA MAHASARI)",
-     "when": "12월 18~20일 오후 8시 30분",
-     "where": "KLPac 펜타스 1 (Pentas 1)",
-     "memo": "냘라 댄스 시어터(Nyala Dance Theatre)가 안무가 케롤 모타르와 함께 말레이-누산타라의 예술과 전통을 새롭게 풀어낸 90분(휴식 없음) 신작 무용으로, 말레이어로 공연합니다.",
-     "url": "https://www.klpac.org/shows/takhta-mahasari/"
-    },
-    {
-     "kind": "콘서트",
-     "title": "랜시 페스트: 더 파이널 (LANXY FEST: THE FINAL)",
-     "when": "12월 19일(토) 오후 5시",
-     "where": "KLPac 펜타스 2 (Pentas 2)",
-     "memo": "랜시 레코드(Lanxy Records)가 말레이시아 중국어권 음악 신의 얼터너티브, 인디, 팝, 록 음악인을 모은 360분(휴식 없음) 공연으로, HOW1E, J308, sunOceanus 등이 무대에 섭니다.",
-     "url": "https://www.klpac.org/shows/lanxy-fest-the-final/"
-    }
-   ]
-  },
-  "fact": {
-   "title": "1901년 12월 12일, 대서양을 건넌 무선 신호",
-   "titleEn": "December 12, 1901: Marconi's Wireless Signal Across the Atlantic",
-   "body": "1901년 12월 12일, 굴리엘모 마르코니는 영국 콘월의 폴듀에서 보낸 무선 신호를 약 3,500km 떨어진 뉴펀들랜드 세인트존스의 시그널 힐에서 받았다고 밝혔습니다. 그가 들었다고 보고한 것은 미리 정해 둔 모스 부호 ‘S’가 되풀이되는 소리였습니다.",
-   "more": [
-    "원래 받으려던 미국 케이프코드의 수신 설비가 폭풍에 망가져, 시그널 힐의 임시 수신소에서 연에 매단 안테나로 신호를 기다렸습니다.",
-    "자동 기록 없이 마르코니와 조수가 전화 수화기로 직접 들었기 때문에, 이후 사용한 파장과 낮 시간 전파 조건 등을 두고 의문도 제기됐습니다.",
-    "마르코니는 무선 전신 발전에 이바지한 공로로 1909년 페르디난트 브라운과 함께 노벨 물리학상을 받았습니다."
-   ],
-   "src": [
-    [
-     "Wikipedia: Guglielmo Marconi",
-     "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
-    ]
-   ]
-  }
  }
 ];
 /* ===== /DAYS ===== */
@@ -2982,5 +2961,6 @@ render();
 })();
 </script>
 
+</body></html>
 </body>
 </html>
