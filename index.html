@@ -684,6 +684,161 @@ const PHOTO = null; // 예: {src:"photo.jpg", caption:"한 줄 설명", date:"20
 /* ===== DAYS: 날짜별 콘텐츠. 최신 날짜가 맨 앞. 매일 새 객체를 맨 앞에 추가하고 14일치만 유지. ===== */
 const DAYS = [
  {
+  "date": "2026-12-20",
+  "quote": {
+   "ko": "친절하고, 너그럽고, 베풀고, 즐거운 때. 일 년이라는 긴 달력 가운데, 남자도 여자도 한마음이 된 듯 닫아 두었던 마음을 활짝 열고, 자기보다 낮은 처지의 사람들을 다른 길을 가는 딴 족속이 아니라 무덤까지 함께 가는 길동무로 여기는, 내가 아는 유일한 때.",
+   "en": "A kind, forgiving, charitable, pleasant time; the only time I know of, in the long calendar of the year, when men and women seem by one consent to open their shut-up hearts freely, and to think of people below them as if they really were fellow-passengers to the grave, and not another race of creatures bound on other journeys.",
+   "by": "찰스 디킨스, 『크리스마스 캐럴』 (1843)",
+   "pick": {
+    "kind": "책",
+    "title": "이처럼 사소한 것들 (Small Things Like These, 2021) · 클레어 키건",
+    "gist": "1985년 12월, 아일랜드의 작은 도시 뉴로스에서 석탄과 연료를 파는 빌 펄롱은 아내와 다섯 딸을 둔 성실한 가장입니다. 크리스마스를 앞둔 바쁜 어느 날, 마을 수녀원에 석탄을 배달하러 갔다가 그곳에 맡겨진 소녀들의 처지에 대해 마음에 걸리는 무언가를 보게 되지요. 128쪽 남짓한 짧은 소설은 연말의 분주한 거리를 천천히 걸으며, 평범한 한 사람이 못 본 척 지나치지 않기로 마음먹는 일이 얼마나 무겁고 또 귀한지 조용히 묻습니다.",
+    "after": "닫아 두었던 마음을 여는 일은 거창한 결심보다, 오늘 누군가의 사정 앞에서 한 걸음 멈춰 서는 데서 시작되는지도 몰라요."
+   }
+  },
+  "english": {
+   "title": "마트에서 오랜만에 친구와 마주치기",
+   "titleEn": "Running Into an Old Friend at the Grocery Store",
+   "situation": "장을 보던 A가 마트에서 몇 년 만에 옛 친구 B와 우연히 마주쳐요.",
+   "lines": [["A", "Oh my gosh, Jenna? I haven't seen you in ages!", "어머, 제나? 이게 얼마 만이야!"], ["B", "Mike! Wow, it's a small world. How have you been?", "마이크! 와, 세상 좁다. 그동안 어떻게 지냈어?"], ["A", "Pretty good. Just keeping busy, you know. What have you been up to?", "잘 지냈지. 그냥 이것저것 하느라 바빴어. 너는 뭐 하고 지냈어?"], ["B", "I actually moved back to town last month. I'm still settling in.", "사실 지난달에 이 동네로 다시 이사 왔어. 아직 자리 잡는 중이야."], ["A", "No way! We should totally catch up sometime.", "정말? 우리 언제 꼭 한번 밀린 얘기 하자."], ["B", "I'd love that. Are you free for coffee this week?", "좋지. 이번 주에 커피 한잔할 시간 돼?"], ["A", "This week's kind of crazy, but how about next Saturday?", "이번 주는 좀 정신없는데, 다음 주 토요일은 어때?"], ["B", "Works for me. Can I get your number again? I got a new phone and lost all my contacts.", "좋아. 번호 다시 알려 줄래? 휴대폰을 바꾸면서 연락처가 다 날아갔거든."], ["A", "Sure, here you go. Anyway, I'll let you get back to your shopping.", "그럼, 여기. 아무튼 장 마저 봐."], ["B", "It was so good running into you. Text me!", "이렇게 마주쳐서 너무 반가웠어. 문자해!"]],
+   "expressions": [
+    {"en": "in ages", "ko": "‘아주 오랫동안’. haven't seen you in ages처럼 부정문과 함께 써서 ‘이게 얼마 만이야’라는 반가움을 나타내요. for ages라고도 해요.", "eg": "I haven't been to the movies in ages."},
+    {"en": "It's a small world.", "ko": "‘세상 참 좁다’. 뜻밖의 장소에서 아는 사람을 만나거나 알고 보니 서로 아는 사이일 때 쓰는 말이에요.", "eg": "You know my cousin too? It's a small world."},
+    {"en": "keep busy", "ko": "‘바쁘게 지내다’. 근황을 물으면 특별한 일 없이 이것저것 하며 지낸다는 뜻으로 가볍게 대답할 때 자주 써요.", "eg": "Since I retired, I keep busy with gardening."},
+    {"en": "settle in", "ko": "‘(새 집이나 환경에) 자리 잡다, 적응하다’. 이사하거나 새 직장, 새 학교에 막 옮겼을 때 써요.", "eg": "Give the kids a few weeks to settle in at their new school."},
+    {"en": "run into (someone)", "ko": "‘(누구를) 우연히 마주치다’. 약속 없이 길이나 가게에서 아는 사람을 만났을 때 써요. bump into도 같은 뜻이에요.", "eg": "I ran into my old teacher at the bakery yesterday."}
+   ],
+   "pattern": {
+    "en": "We should ~ sometime.",
+    "ko": "‘우리 언제 한번 ~하자’. 대화의 ‘We should totally catch up sometime.’처럼 반가운 사람과 다음 만남을 가볍게 제안할 때 써요. totally를 넣으면 ‘꼭’이라는 들뜬 느낌이 더해져요.",
+    "examples": [["We should <b>grab</b> <b>lunch</b> sometime.", "우리 언제 점심 한번 먹자."], ["We should go <b>hiking</b> together sometime.", "언제 같이 등산 한번 가자."], ["We should have you over for <b>dinner</b> sometime.", "언제 너를 저녁 식사에 한번 초대해야겠다."]]
+   }
+  },
+  "news": [
+   {
+    "region": "말레이시아",
+    "tag": "생활 · 홍수",
+    "important": true,
+    "icon": "rain",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><path d="M14 36l5-11q2-4 6-4h20q4 0 6 4l6 11z"/><rect x="10" y="34" width="52" height="10" rx="3"/><path d="M6 46q5-4 10 0t10 0 10 0 10 0 10 0 10 0v8H6z"/><path d="M30 6v8M22 9l3 6M38 9l-3 6"/></g><path d="M22 7l-1.5 4M30 5v4M38 7l1.5 4M26 10l-1 3M34 10l1 3" stroke="#5BA7D6" stroke-width="1.8" stroke-linecap="round"/><path d="M14 36l5-11q2-4 6-4h20q4 0 6 4l6 11z" fill="#C8553D" stroke="#4A2E1A" stroke-width="1.5" stroke-linejoin="round"/><path d="M20 34l3.5-8q1-2 3-2h7v10zM38 24h6q2 0 3 2l3.5 8H38z" fill="#A9D9EC" stroke="#4A2E1A" stroke-width="1.2" stroke-linejoin="round"/><rect x="10" y="34" width="52" height="10" rx="3" fill="#C8553D" stroke="#4A2E1A" stroke-width="1.5"/><circle cx="14.5" cy="38" r="1.8" fill="#F7D36B" stroke="#4A2E1A" stroke-width=".9"/><circle cx="57.5" cy="38" r="1.8" fill="#F7D36B" stroke="#4A2E1A" stroke-width=".9"/><path d="M6 46q5-4 10 0t10 0 10 0 10 0 10 0 10 0v8H6z" fill="#5BA7D6" stroke="#2F4F6B" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 51q3-2 6 0M30 52q3-2 6 0M48 51q3-2 6 0" fill="none" stroke="#DDF0FA" stroke-width="1.4" stroke-linecap="round"/>'},
+    "title": "샤알람·클랑 곳곳 돌발 홍수, 케사스도 잠겨",
+    "titleEn": "Flash Floods Hit Shah Alam and Klang, Including Parts of the Kesas Highway",
+    "lead": "12월 19일 토요일 오후 큰비가 내린 뒤 샤알람과 클랑 여러 곳에 돌발 홍수가 났다고 더스타가 베르나마를 인용해 전했어요. 이 지역을 지나는 운전자와 주민이라면 비가 올 때 길 상황을 먼저 확인하세요.",
+    "pts": ["i-시티, 샤알람 고속도로(케사스), 풀라우 인다와 포트 클랑으로 가는 도로, 반다르 보타닉 등이 물에 잠긴 것으로 전해졌어요", "쿠알라랑갓 텔룩 판글리마 가랑의 SMK 텔룩 판글리마 가랑 주변 주택가도 침수됐다는 소식이 있었어요", "슬랑오르 소방구조국은 물에 갇힌 사람에 대한 구조 요청은 아직 받지 않았다고 밝혔고, 침수 구간에서는 차들이 거북이걸음을 했어요"],
+    "info": [["언제", "12월 19일(토) 오후"], ["어디", "샤알람 · 클랑 · 쿠알라랑갓 일부"]],
+    "src": "The Star (Bernama) · 12.19",
+    "url": "https://www.thestar.com.my/news/nation/2026/12/19/flash-floods-hit-several-areas-in-shah-alam-klang"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "유산 · 이야기",
+    "icon": "shophouse",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="40" width="52" height="13" rx="3"/><rect x="13" y="27" width="46" height="13" rx="3"/><rect x="16" y="14" width="40" height="13" rx="3"/><path d="M50 8l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1z"/></g><g stroke="#4A2E1A" stroke-width="1.5" stroke-linejoin="round"><rect x="10" y="40" width="52" height="13" rx="3" fill="#2F6B5A"/><rect x="13" y="27" width="46" height="13" rx="3" fill="#E0B44A"/><rect x="16" y="14" width="40" height="13" rx="3" fill="#C8553D"/></g><path d="M18 46.5h36M20 33.5h32" stroke="#FBF7EF" stroke-width="1.2" stroke-dasharray="3 2.4" stroke-linecap="round"/><g fill="#F5E4BA"><circle cx="24" cy="20.5" r="1.6"/><circle cx="32" cy="20.5" r="1.6"/><circle cx="40" cy="20.5" r="1.6"/><circle cx="48" cy="20.5" r="1.6"/></g><path d="M56 17v7M59 41v9M56 30v7" stroke="#4A2E1A" stroke-width="1" opacity=".5"/><path d="M50 8l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1z" fill="#F7D36B" stroke="#8A5A12" stroke-width="1.1" stroke-linejoin="round"/>'},
+    "title": "50년 넘은 페탈링 스트리트 옷감 가게의 마지막 인사",
+    "titleEn": "The Final Chapter for Petaling Street's Decades-Old People Textile",
+    "lead": "쿠알라룸푸르 페탈링 스트리트의 옷감 가게 ‘피플 텍스타일(Kedai Kain People)’이 올해 말 문을 닫는다고 FMT가 전했어요. 마지막을 기념해 가게 안에서 작은 전시도 열리고 있어요.",
+    "pts": ["1972년에 문을 연 가게를 1978년 고(故) 혼촌파 씨가 맡아 잡화점에서 남성복 옷감 전문점으로 바꿨어요", "지금은 두 딸 혼와이문(60)·혼와이쿤(63) 자매가 운영해 왔는데, 뒤를 이을 3세대가 없고 손님 발길도 줄어 문을 닫기로 했어요", "일본국제교류기금 쿠알라룸푸르와 디자인팀 INKAA가 사진, 영상, 인터뷰, 소량 컬렉션, 책자로 가게의 역사와 일본 옷감과의 오랜 인연을 담은 전시를 12월 31일까지 열어요"],
+    "info": [["전시", "‘People Textile (Kedai Kain People)’, 12월 31일까지"], ["어디", "가게 안, 페탈링 스트리트 (KL)"]],
+    "src": "FMT · 12.19",
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/19/the-final-chapter-for-decades-old-people-textile-on-petaling-street"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "스포츠",
+    "icon": "people",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><path d="M24 6h9l6 18h-9zM48 6h-9l-6 18h9z"/><circle cx="36" cy="38" r="15"/></g><path d="M24 6h9l6 18h-9z" fill="#3A6EA5" stroke="#1F2A36" stroke-width="1.5" stroke-linejoin="round"/><path d="M48 6h-9l-6 18h9z" fill="#C8553D" stroke="#7A2E1E" stroke-width="1.5" stroke-linejoin="round"/><circle cx="36" cy="38" r="15" fill="#F2CF6B" stroke="#8A5A12" stroke-width="1.6"/><circle cx="36" cy="38" r="10.5" fill="#F7D36B" stroke="#C98B1E" stroke-width="1.3"/><path d="M36 31.5l2 4.1 4.5.6-3.3 3.1.8 4.5-4-2.1-4 2.1.8-4.5-3.3-3.1 4.5-.6z" fill="#FFF6D6" stroke="#8A5A12" stroke-width="1" stroke-linejoin="round"/><path d="M26 32q3-5 8-6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>'},
+    "title": "아세안 대학 대회, 금 75개로 종합 우승",
+    "titleEn": "Malaysia Crowned Overall Champions at the 2026 ASEAN University Games",
+    "lead": "말레이시아가 2026 아세안 대학 경기대회(AUG)를 금메달 75개로 마치며 종합 우승을 차지했다고 베르나마가 전했어요. 처음 목표였던 금 55개를 훌쩍 넘겼어요.",
+    "pts": ["금 75, 은 73, 동 49개로, 2024년 수라바야·말랑 대회의 금 38개·종합 3위에서 크게 올라섰어요", "수영의 키우호옌은 금 5개를 따며 남자 자유형 400m(3:54.45)와 1,500m(15:37.80)에서 대회 기록을 새로 썼어요", "육상에서는 다니시 이프티카르 무함마드 로슬리가 100m, 200m, 4×100m 계주를 휩쓸었어요"],
+    "info": [["대회", "2026 아세안 대학 경기대회 (AUG)"], ["폐회식", "말라야대학교 Dewan Tunku Canselor"], ["다음 무대", "2027 세계대학경기대회 (한국)"]],
+    "src": "Bernama · 12.19",
+    "url": "https://www.bernama.com/en/sports/news.php?id=2649980"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "자연 · 동네",
+    "icon": "turtle",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><circle cx="17" cy="30" r="7"/><circle cx="55" cy="30" r="7"/><ellipse cx="36" cy="30" rx="18" ry="20"/></g><g stroke="#4A2E1A" stroke-width="1.5"><circle cx="17" cy="30" r="7" fill="#B08F70"/><circle cx="55" cy="30" r="7" fill="#B08F70"/></g><circle cx="17" cy="30" r="3.4" fill="#E8B9A0"/><circle cx="55" cy="30" r="3.4" fill="#E8B9A0"/><ellipse cx="36" cy="30" rx="18" ry="20" fill="#9A7A5E" stroke="#4A2E1A" stroke-width="1.5"/><path d="M30 13q6-4 12 0" fill="none" stroke="#7A5A44" stroke-width="2" stroke-linecap="round"/><path d="M24 30q0-9 12-9t12 9q0 6-4 9q-3 7-8 7t-8-7q-4-3-4-9z" fill="#E8C3A8" stroke="#4A2E1A" stroke-width="1.2"/><circle cx="30.5" cy="29" r="2.2" fill="#1B2321"/><circle cx="41.5" cy="29" r="2.2" fill="#1B2321"/><circle cx="31.2" cy="28.3" r=".7" fill="#fff"/><circle cx="42.2" cy="28.3" r=".7" fill="#fff"/><path d="M34 35.5h1M37 35.5h1" stroke="#4A2E1A" stroke-width="1.4" stroke-linecap="round"/><path d="M32 40q4 2.5 8 0" fill="none" stroke="#4A2E1A" stroke-width="1.3" stroke-linecap="round"/><circle cx="26.5" cy="35" r="2" fill="#F5A3A3" opacity=".7"/><circle cx="45.5" cy="35" r="2" fill="#F5A3A3" opacity=".7"/>'},
+    "title": "이웃이 된 원숭이, 쓰레기통 잠금장치로 지켜요",
+    "titleEn": "When Monkeys Become Our Neighbours",
+    "lead": "푸총의 주택가와 한 대학 기숙사 등에서 먹을 것을 찾아 내려오는 긴꼬리원숭이와 함께 살아가는 방법을 FMT가 베르나마를 인용해 소개했어요. 수의사 샤르미니 파라마시밤 씨가 세운 ‘애니멀 네이버스 프로젝트’의 경험이 담겼어요.",
+    "pts": ["긴꼬리원숭이는 말레이시아 토종으로 씨앗을 퍼뜨리는 동물이고, IUCN은 2022년 전 지구 평가에서 이 종을 멸종위기(Endangered)로 분류했어요", "천연자원·환경지속가능성부는 2020~2025년 원숭이와의 갈등으로 인한 농작물·재산 피해를 약 RM499만으로 추산해요", "프로젝트는 원숭이가 열기 어려운 스테인리스 쓰레기통 잠금장치를 만들었고, 먹이를 주지 말고 눈을 마주쳐 노려보거나 새끼에게 다가가지 말라고 당부해요"],
+    "info": [["조언", "먹이 주지 않기 · 쓰레기통 단단히 닫기 · 음식 밖에 두지 않기"], ["참고", "이를 드러내는 건 웃음이 아니라 불편하다는 신호일 수 있어요"]],
+    "src": "FMT (Bernama) · 12.18",
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/18/when-monkeys-become-our-neighbours"
+   },
+   {
+    "region": "세계",
+    "tag": "영국 입시",
+    "icon": "school",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><rect x="12" y="10" width="44" height="44" rx="4"/><circle cx="54" cy="46" r="10"/></g><rect x="12" y="10" width="44" height="44" rx="4" fill="#FBF7EF" stroke="#2F3B45" stroke-width="1.5"/><path d="M12 14q0-4 4-4h36q4 0 4 4v8H12z" fill="#3A6EA5" stroke="#2F3B45" stroke-width="1.5" stroke-linejoin="round"/><path d="M22 6v8M46 6v8" stroke="#4A2E1A" stroke-width="3" stroke-linecap="round"/><g fill="#D6C9B3"><rect x="17" y="27" width="6" height="5" rx="1"/><rect x="26" y="27" width="6" height="5" rx="1"/><rect x="35" y="27" width="6" height="5" rx="1"/><rect x="44" y="27" width="6" height="5" rx="1"/><rect x="17" y="36" width="6" height="5" rx="1"/><rect x="35" y="36" width="6" height="5" rx="1"/><rect x="17" y="45" width="6" height="5" rx="1"/><rect x="26" y="45" width="6" height="5" rx="1"/></g><rect x="26" y="36" width="6" height="5" rx="1" fill="#C8553D"/><ellipse cx="29" cy="38.5" rx="6" ry="5" fill="none" stroke="#C8553D" stroke-width="1.4"/><circle cx="54" cy="46" r="10" fill="#F2CF6B" stroke="#8A5A12" stroke-width="1.5"/><path d="M54 40v6l4 2.5" fill="none" stroke="#4A2E1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'},
+    "title": "UCAS 마감, 1월 13일 영국 시간 오후 6시",
+    "titleEn": "UCAS Equal Consideration Deadline for 2027 Entry: January 13, 6pm UK Time",
+    "lead": "영국 대학 입학지원 기관 UCAS가 2027년 입학 학부 과정 대부분의 ‘동등 심사’ 마감을 2027년 1월 13일 오후 6시(영국 시간)로 공식 안내하고 있어요. 말레이시아 시간으로는 1월 14일 새벽 2시예요.",
+    "pts": ["이 시각까지 UCAS에 도착한 지원서는 대학이 모두 똑같이 심사해야 해요 (옥스퍼드·케임브리지와 의대 등 10월 15일 마감 과정은 제외)", "마감 뒤에 낸 지원서는 대학이 반드시 검토할 의무는 없고, 제때 낸 지원서를 다 본 뒤 자리가 남았을 때만 검토할 수 있어요", "다섯 곳을 모두 지원하고도 합격 제안이 없으면 2월 25일부터 ‘Extra’로 한 곳을 더 지원할 수 있고, 6월 30일 오후 6시 이후 지원서는 자동으로 클리어링으로 넘어가요"],
+    "info": [["대상", "2027년 입학 영국 학부 지원자"], ["마감", "1월 13일 18:00 (영국) · 1월 14일 02:00 (말레이시아)"], ["확인", "UCAS 공식 안내 · 학교 진학 담당"]],
+    "src": "UCAS 공식 안내",
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+   },
+   {
+    "region": "세계",
+    "tag": "여행 · 유산",
+    "icon": "plane",
+    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><path d="M22 30q0-16 14-20q14 4 14 20z"/><rect x="18" y="29" width="36" height="25"/><rect x="8" y="18" width="7" height="36"/><rect x="57" y="18" width="7" height="36"/><path d="M36 10V4"/></g><path d="M36 10V4" stroke="#8A5A12" stroke-width="1.6" stroke-linecap="round"/><circle cx="36" cy="4" r="1.6" fill="#F2CF6B" stroke="#8A5A12" stroke-width=".8"/><g stroke="#4A2E1A" stroke-width="1.5" stroke-linejoin="round"><rect x="8" y="18" width="7" height="36" fill="#E9D3A0"/><rect x="57" y="18" width="7" height="36" fill="#E9D3A0"/><path d="M7 18l4.5-6 4.5 6zM56 18l4.5-6 4.5 6z" fill="#2B8CB8"/><path d="M22 30q0-16 14-20q14 4 14 20z" fill="#2B8CB8"/><rect x="18" y="29" width="36" height="25" fill="#E9D3A0"/><path d="M30 54V43q6-8 12 0v11z" fill="#1F5F80"/></g><path d="M28 17q3-4 7-5" fill="none" stroke="#A9E0F2" stroke-width="1.6" stroke-linecap="round"/><path d="M26 22v8M31 15v15M36 12v18M41 15v15M46 22v8" stroke="#1F6F93" stroke-width=".9"/><path d="M18 33h36" stroke="#2B8CB8" stroke-width="2.4"/><path d="M8 26h7M8 34h7M8 42h7M57 26h7M57 34h7M57 42h7" stroke="#2B8CB8" stroke-width="1.6"/><path d="M4 54h64" stroke="#4A2E1A" stroke-width="1.6" stroke-linecap="round"/>'},
+    "title": "푸른 돔의 도시, 사마르칸트에서 보낸 하루",
+    "titleEn": "A Day Amidst the Blue Domes of Samarkand",
+    "lead": "실크로드의 옛 길목, 우즈베키스탄 사마르칸트의 하루 여행을 베르나마 기자가 소개했어요. 말레이시아 여행객 사이에서 우즈베키스탄을 찾는 발길이 크게 늘고 있대요.",
+    "pts": ["주말레이시아 우즈베키스탄 대사관에 따르면 올해 1~8월 말레이시아인 방문객은 지난해 같은 기간 5,300명에서 1만 500명으로 거의 두 배가 됐어요", "도심에서 약 25km 떨어진 이맘 알부하리 단지는 올해 3월 새 단장을 마쳐 푸른 돔 14개, 미나렛 4개, 1만 명이 예배할 수 있는 모스크와 체험형 박물관을 갖췄어요", "레기스탄 광장은 15세기 울루그베그 마드라사와 17세기 셰르도르·틸랴코리 마드라사에 둘러싸여 있고, 기사는 오후에 아이스크림을 들고 계단에 앉아 쉬어 가길 권해요"],
+    "info": [["어디", "사마르칸트, 우즈베키스탄"], ["가는 길", "KL–타슈켄트 직항, 타슈켄트에서 고속열차 아프로시욥으로 약 2시간 30분"], ["입국", "말레이시아 여권은 최대 30일 무비자 (기사 기준)"]],
+    "src": "FMT (Bernama) · 12.19",
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/19/a-day-amidst-the-blue-domes-of-samarkand"
+   }
+  ],
+  "trend": {
+   "title": "넓은 발 여성을 위한 신발, 파라모어의 재출발",
+   "titleEn": "After Losing Her First Label to Copycats, Farah Che Lamin Relaunches With Faramore",
+   "asOf": "2026년 12월 19일 보도 기준",
+   "body": "말레이시아 신발 디자이너 파라 체 라민이 2016년에 세운 브랜드 라니아(Lania)는 말레이시아 여성들에게 인기를 끌었지만, 디자인을 베낀 제품이 시장에 나오면서 1년 안에 매출이 최대 60% 줄어 문을 닫았다고 FMT가 보도했습니다. 그는 2025년 5월 발볼이 넓은 여성을 위한 새 브랜드 파라모어(Faramore)로 다시 시작했습니다.",
+   "points": ["파라모어는 임신 중 발이 부어 편한 신발을 찾기 어려웠던 경험에서 출발했습니다.", "아프리카에서 들여온 구두 골(라스트)을 쓰고, 디자인은 시대극 『브리저튼』에서 영감을 받습니다.", "고객이 소재 때문에 물집이 생긴다고 알려 오면 소재를 바꾸는 방식으로 제품을 고칩니다.", "매출 목표를 따로 두지 않고 속도를 조절하며, 매장을 더 열고 싱가포르와 브루나이로 진출하는 것을 바라고 있습니다."],
+   "src": [["FMT (2026.12.19)", "https://www.freemalaysiatoday.com/category/leisure/2026/12/19/after-losing-her-shoe-business-farah-finds-her-footing-again"]]
+  },
+  "life": {
+   "title": "토요일 아침에만 열리는 ‘파사르 보르네오’",
+   "titleEn": "Pasar Borneo: A Saturday-Morning Taste of Sabah and Sarawak in Seri Kembangan",
+   "intro": "클랑밸리에서 사바·사라왁의 맛을 제대로 만나고 싶다면, 슬랑오르 스리 크음방안에 일주일에 한 번, 그것도 아침 네 시간만 서는 보르네오 장터를 기억해 두세요.",
+   "tips": [["토요일 오전 7~11시, 딱 네 시간", "장터는 Jalan Jinma 7, Pusat Perdagangan Seri Kembangan에서 매주 토요일 오전 7시부터 11시까지만 열립니다. 최신 소식은 장터의 인스타그램(@pasarborneo)과 페이스북에서 확인하세요."], ["사바·사라왁 상인 60여 곳", "매주 60곳이 넘는 가게를 사바와 사라왁 출신 상인들이 꾸리고, 낯선 재료를 손질하고 요리하는 법도 친절하게 알려 줍니다."], ["아침은 장터에서", "미 콜록, 미 캄푸아, 락사 사라왁, 소토 크닝아우, 잎에 싼 밥 리노폿, 대나무 통에 익힌 닭이나 생선 판수 같은 음식을 그 자리에서 맛볼 수 있습니다."], ["제철 과일은 그때그때 달라요", "타랍, 밤방안, 다바이, 두리안 달릿 같은 보르네오 과일이 나오지만, 철에 따라 종류가 바뀝니다."], ["장바구니엔 나물과 양념도", "미딩, 파쿠 같은 토종 나물, 들부추 로순, 흰 후추와 함께 보소우(bosou), 프카삼, 투하우 삼발 같은 발효 양념도 살 수 있습니다."]],
+   "src": [["SAYS (2025.08.08)", "https://says.com/my/lifestyle/eats/borneo-market-every-saturday-in-seri-kembangan"]]
+  },
+  "music": {
+   "title": "Last Christmas",
+   "artist": "왬! (Wham!)",
+   "year": "1984",
+   "mood": "크리스마스를 닷새 앞둔 일요일 오후",
+   "why": "조지 마이클이 곡을 쓰고 드럼 머신과 신시사이저, 썰매 방울까지 모든 파트를 혼자 연주해 1984년 12월에 낸 신스팝 크리스마스 곡이에요. 경쾌한 리듬 밑에 쓸쓸한 마음이 깔려 있어서, 트리 불빛 아래 느긋하게 선물 포장을 하는 일요일 오후에 틀어 두기 좋아요.",
+   "query": "Wham! Last Christmas"
+  },
+  "shows": {
+   "intro": "쿠알라룸푸르와 클랑밸리에서 지금 볼 수 있거나 곧 열리는 전시와 공연입니다.",
+   "items": [
+    {"kind": "전시", "title": "오늘까지 이 땅을 누리며 (until today to enjoy this land)", "when": "12월 13일 ~ 2027년 5월 9일", "where": "일함 갤러리 (ILHAM Gallery) 5층, 쿠알라룸푸르", "memo": "네팔의 칼라 쿨로(Kalā Kulo)와 함께 꾸민 전시로, 여러 작가와 그룹이 가족의 기억과 삶의 경험을 바탕으로 거의 두 세기에 걸친 이주와 이산을 풀어냅니다.", "url": "https://ilhamgallery.com/exhibitions/until-today/"},
+    {"kind": "전시", "title": "쉬자웨이: 시간이 흐를수록 늘 모호한 (Chia-Wei Hsu: Always Ambiguous With the Passage of Time)", "when": "2027년 2월 28일까지", "where": "일함 갤러리 (ILHAM Gallery) 3층, 쿠알라룸푸르", "memo": "대만 작가 쉬자웨이가 영상, 가상현실, 3D 프린팅, 인터랙티브 AI, 드론 영상 등으로 동남아시아와 대만의 역사와 일상, 생태, 시간을 다룬 작품을 선보입니다.", "url": "https://ilhamgallery.com/exhibitions/chiaweihsu/"},
+    {"kind": "전시", "title": "피플 텍스타일 (People Textile · Kedai Kain People)", "when": "12월 31일까지", "where": "피플 텍스타일 가게, 페탈링 스트리트, 쿠알라룸푸르", "memo": "올해 말 문을 닫는 50년 넘은 옷감 가게의 역사를 일본국제교류기금 쿠알라룸푸르와 디자인팀 INKAA가 사진, 영상, 인터뷰, 소량 컬렉션, 책자로 기록한 전시입니다.", "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/19/the-final-chapter-for-decades-old-people-textile-on-petaling-street"},
+    {"kind": "전시", "title": "1MDB: 소유를 넘어 (1MDB: Beyond Ownership)", "when": "2027년 5월 1일까지, 매일 오전 9시~오후 5시", "where": "국립미술관 (National Art Gallery) 갤러리 2B, 쿠알라룸푸르", "memo": "1MDB 사건과 관련된 미술품 가운데 파블로 피카소, 모리스 위트릴로, 발튀스, 호안 미로의 작품 네 점을 선보이며, 국립미술관 숍에서 RM5짜리 엽서를 사면 관람할 수 있습니다.", "url": "https://bernama.com/en/news.php?id=2645073"},
+    {"kind": "전시", "title": "툼부 (Tumbuh)", "when": "12월 20일까지", "where": "국립미술관 (National Art Gallery), 쿠알라룸푸르", "memo": "시각예술가 아잠 아리스와 유키 문이 코코넛 껍질 300kg과 짚, 코이어 밧줄로 만든 높이 14피트(427cm)의 조각입니다.", "url": "https://www.malaymail.com/news/life/2026/12/08/from-farm-waste-to-art-300kg-of-coconut-husk-becomes-14ft-sculpture-at-national-art-gallery/246294"},
+    {"kind": "무용", "title": "타크타 마하사리 (TAKHTA MAHASARI)", "when": "12월 18~20일 오후 8시 30분", "where": "KLPac 펜타스 1 (Pentas 1)", "memo": "냘라 댄스 시어터(Nyala Dance Theatre)가 안무가 케롤 모타르와 함께 말레이-누산타라의 예술과 전통을 새롭게 풀어낸 90분(휴식 없음) 신작 무용으로, 말레이어로 공연합니다.", "url": "https://www.klpac.org/shows/takhta-mahasari/"},
+    {"kind": "K팝", "title": "보이넥스트도어 투어 ‘노크 온 Vol.2’ 쿠알라룸푸르 (BOYNEXTDOOR TOUR 'KNOCK ON Vol.2')", "when": "12월 26일(토) 오후 5시", "where": "유니파이 아레나 (Unifi Arena), 부킷잘릴", "memo": "6인조 보이그룹 보이넥스트도어의 첫 말레이시아 공연으로, 더 선은 이번 쿠알라룸푸르 공연이 그룹의 2026년 투어 일정의 마지막 무대라고 전했습니다.", "url": "https://thesun.my/lifestyle/entertainment/boynextdoor-kualalumpur-december/"}
+   ]
+  },
+  "fact": {
+   "title": "1999년 12월 20일, 마카오가 중국으로 돌아가다",
+   "titleEn": "December 20, 1999: Portugal Hands Macau Over to China",
+   "body": "1999년 12월 20일 0시(현지 시각), 포르투갈이 마카오의 주권을 중화인민공화국에 넘겼습니다. 1557년 포르투갈 상인들이 자리를 잡은 뒤 이어진 442년의 포르투갈 통치가 이날로 끝났습니다.",
+   "more": ["반환은 1987년 4월 13일 베이징에서 두 나라 총리가 서명한 중국·포르투갈 공동선언에 따른 것입니다.", "마지막 포르투갈 총독은 바스쿠 조아킹 호샤 비에이라였습니다.", "위키백과는 이 반환이 중국과 아시아에서 유럽 제국주의의 끝을 알렸다고 설명합니다."],
+   "src": [["Wikipedia: Transfer of sovereignty over Macau", "https://en.wikipedia.org/wiki/Transfer_of_sovereignty_over_Macau"]]
+  }
+ },
+ {
   "date": "2026-12-19",
   "quote": {
    "ko": "마릴라 아주머니, 내일은 아직 실수가 하나도 없는 새날이라고 생각하면 참 좋지 않아요?",
@@ -2569,14 +2724,9 @@ const DAYS = [
     ]
    ]
   }
- },
- {
-  "date": "2026-12-14",
-  "quote": {"ko": "“진짜가 된다는 건 어떻게 만들어졌느냐의 문제가 아니란다.” 가죽 말이 말했어요. “그건 너에게 일어나는 일이야.”", "en": "“Real isn't how you are made,” said the Skin Horse. “It's a thing that happens to you.”", "by": "마저리 윌리엄스, 『벨벳 토끼』 (1922)",
-   "pick": {"kind": "책", "title": "클라라와 태양 (Klara and the Sun, 2021) · 가즈오 이시구로", "gist": "클라라는 태양빛으로 움직이는 ‘인공 친구(AF)’로, 가게 진열창 너머로 태양을 바라보며 자신을 데려갈 아이를 기다립니다. 그를 고른 아이는 외딴 초원 지대에 사는 열네 살 조시, 몸이 많이 아픈 소녀예요. 소설은 클라라의 조용하고 성실한 눈을 따라가며, 누군가를 오래 지켜보고 곁에 머무는 일이 사랑과 얼마나 닮아 있는지를 가만히 묻습니다.", "after": "진짜가 되는 일은 어쩌면, 누군가의 곁에서 오래 마음을 다하는 시간 속에서 아주 천천히 일어나는지도 몰라요."}
-  },
-  "english": {
-   "title": "연말 포틀럭 파티, 뭘 가져갈지 정하기", "titleEn": "Figuring Out What to Bring to a Holiday Potluck",
+ }
+/*CUT
+클라라는 태양빛으로 움직이는 ‘인공 친구(AF)’로, 가게 진열창 너머로 태양을 바라보며 자신을 데려갈 아이를 기다립니다. 그를 고른 아이는 외딴 초원 지대에 사는 열네 살 조시, 몸이 많이 아픈 소녀예요. 소설은 클라라의 조용하고 성실한 눈을 따라가며, 누군가를 오래 지켜보고 곁에 머무는 일이 사랑과 얼마나 닮아 있는지를 
    "situation": "A가 집에서 연말 포틀럭 파티를 열기로 하고, 친구 B와 각자 무엇을 가져올지 이야기해요.",
    "lines": [
     ["A", "Hey, we're doing a potluck at my place on the 20th. You in?", "있잖아, 20일에 우리 집에서 포틀럭 파티 하려고. 올 거지?"],
@@ -2602,53 +2752,40 @@ const DAYS = [
   },
   "news": [
    {"region": "말레이시아", "tag": "자연 · 동물", "icon": "turtle",
-    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><circle cx="19" cy="17" r="8"/><circle cx="53" cy="17" r="8"/><ellipse cx="36" cy="34" rx="23" ry="19"/></g><g stroke="#2F3B45" stroke-width="1.5" stroke-linejoin="round"><circle cx="19" cy="17" r="8" fill="#F4F1EA"/><circle cx="53" cy="17" r="8" fill="#F4F1EA"/><circle cx="19" cy="17" r="4" fill="#F5B8B0" stroke-width="1"/><circle cx="53" cy="17" r="4" fill="#F5B8B0" stroke-width="1"/><ellipse cx="36" cy="34" rx="23" ry="19" fill="#FBF8F1"/></g><path d="M36 16v6M30 17l1.5 5M42 17l-1.5 5M14 29h6M14.5 35l6-1M58 29h-6M57.5 35l-6-1" stroke="#3A3F45" stroke-width="2.2" stroke-linecap="round"/><circle cx="28" cy="31" r="3.2" fill="#6FA8D6" stroke="#2F3B45" stroke-width="1.1"/><circle cx="44" cy="31" r="3.2" fill="#6FA8D6" stroke="#2F3B45" stroke-width="1.1"/><circle cx="28" cy="31" r="1.4" fill="#1B2321"/><circle cx="44" cy="31" r="1.4" fill="#1B2321"/><ellipse cx="36" cy="41.5" rx="9" ry="6.5" fill="#fff" stroke="#2F3B45" stroke-width="1.2"/><path d="M32.5 37.5h7l-3.5 3.5z" fill="#E58C8C" stroke="#2F3B45" stroke-width="1" stroke-linejoin="round"/><path d="M36 41v2.5M36 43.5q-3 2.5-5 0M36 43.5q3 2.5 5 0" fill="none" stroke="#2F3B45" stroke-width="1.1" stroke-linecap="round"/><circle cx="22" cy="40" r="2.4" fill="#F5A3A3" opacity=".8"/><circle cx="50" cy="40" r="2.4" fill="#F5A3A3" opacity=".8"/>'},
     "title": "케마만 동물원에 하얀 벵골호랑이 쌍둥이", "titleEn": "Twin White Bengal Tiger Cubs Join the Family at Kemaman Zoo",
     "lead": "트렝가누의 케마만 동물원에서 10월 22일 하얀 벵골호랑이 암컷 쌍둥이 칼숨(Kalsom)과 즌타유(Jentayu)가 태어났다고 말레이메일이 베르나마를 인용해 전했어요. 수의사 팀과 사육사들이 가까이에서 돌보고 있고, 준비가 되면 관람객에게 선보일 예정이에요.",
     "pts": ["하얀 벵골호랑이 렐라 안디카와 루나 스로자 사이의 두 번째 출산으로, 올해 3월 14일에는 수컷 세 마리 로리·비마·DB가 태어났어요", "케마만 동물원에는 지금 여러 종의 동물 약 450마리가 살고 있어요", "주 정부 측은 새끼 호랑이들이 새 볼거리가 되고, 케마만에 있는 ECRL 두 역(크마식·추카이)도 방문객을 늘릴 것으로 기대해요"],
     "info": [["태어난 날", "10월 22일"], ["어디", "케마만 동물원 (트렝가누)"], ["공개", "준비되는 대로 (날짜 미정)"]],
-    "src": "Malay Mail (Bernama) · 12.13", "url": "https://www.malaymail.com/news/life/2026/12/13/looking-for-something-new-this-holiday-kemaman-zoos-white-bengal-tiger-family-grows-with-arrival-of-twin-cubs/247092"},
    {"region": "말레이시아", "tag": "여행 · 이야기", "icon": "plane",
-    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><path d="M8 43V22q0-6 6-6h36q5 0 7 4l7 10v13z"/><rect x="14" y="10" width="34" height="6"/><circle cx="20" cy="46" r="7"/><circle cx="52" cy="46" r="7"/></g><path d="M14 16v-5h34v5M21 11v5M28 11v5M35 11v5M42 11v5" fill="none" stroke="#4A2E1A" stroke-width="1.4" stroke-linejoin="round"/><path d="M8 43V22q0-6 6-6h36q5 0 7 4l7 10v13z" fill="#E9D3A0" stroke="#4A2E1A" stroke-width="1.5" stroke-linejoin="round"/><g fill="#BFE3EE" stroke="#4A2E1A" stroke-width="1.2" stroke-linejoin="round"><rect x="13" y="20" width="10" height="9" rx="1.5"/><rect x="26" y="20" width="10" height="9" rx="1.5"/><rect x="39" y="20" width="8" height="9" rx="1.5"/><path d="M50 20h1.5q2 0 3 1.5l5 8.5H50z"/></g><rect x="8.8" y="33" width="54.4" height="3" fill="#C8553D"/><path d="M6 43h60" stroke="#4A2E1A" stroke-width="2" stroke-linecap="round"/><circle cx="61" cy="38.5" r="1.8" fill="#F2CF6B" stroke="#4A2E1A" stroke-width="1"/><circle cx="20" cy="46" r="7" fill="#2F3B45" stroke="#1B2321" stroke-width="1.5"/><circle cx="20" cy="46" r="3" fill="#B8C0C4"/><circle cx="52" cy="46" r="7" fill="#2F3B45" stroke="#1B2321" stroke-width="1.5"/><circle cx="52" cy="46" r="3" fill="#B8C0C4"/>'},
     "title": "31년 된 4WD로 42개국, 8만 7천km", "titleEn": "Two Malaysian Women Drive a 1995 Land Cruiser 87,000km Across 42 Countries",
     "lead": "주라이나 이스마일(59, ‘나나’)과 이라 아즈하리(50), 두 말레이시아 여성이 1995년식 토요타 랜드크루저 ‘트루피’로 세 대륙 42개국, 약 8만 7,000km를 달린 육로 여행을 마쳤다고 베르나마가 전했어요.",
     "pts": ["2023년 8월 17일 남아프리카공화국 케이프타운에서 출발해 올해 10월 26일 크다의 부킷 카유 히탐으로 돌아왔어요", "아프리카·유럽·아시아 세 ‘시즌’으로 나눈 40개월 여정으로, 약 RM30만의 비용을 모두 스스로 마련했어요", "스웨덴에서 부품을 5주 동안 기다리고 파미르 하이웨이를 13일간 달렸으며, 차를 €5만에 사겠다는 제안은 세 번 거절했어요"],
     "info": [["차", "1995년식 토요타 랜드크루저 트루피"], ["다음 계획", "가까운 곳으로 네 번째 시즌, 육로 여행 전자책"], ["유튜브", "Kelana Dunia"]],
-    "src": "Malay Mail (Bernama) · 12.13", "url": "https://www.malaymail.com/news/life/2026/12/13/a-31-year-old-4wd-87000km-two-malaysian-women-complete-epic-42-country-overland-journey/246950"},
    {"region": "말레이시아", "tag": "음식 · 사람", "icon": "bowl",
-    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="36" cy="32" rx="26" ry="15"/><rect x="8" y="44" width="56" height="8" rx="3"/><path d="M58 7l1.5 3.5 3.5 1.5-3.5 1.5-1.5 3.5-1.5-3.5-3.5-1.5 3.5-1.5z"/><path d="M48 8l1 2.4 2.4 1-2.4 1-1 2.4-1-2.4-2.4-1 2.4-1z"/></g><rect x="8" y="44" width="56" height="8" rx="3" fill="#B07A4A" stroke="#4A2E1A" stroke-width="1.5"/><path d="M14 48h44" stroke="#8C5A3A" stroke-width="1" stroke-linecap="round"/><ellipse cx="36" cy="32" rx="26" ry="15" fill="#D9984F" stroke="#4A2E1A" stroke-width="1.5"/><path d="M17 27q19-13 38 0" fill="none" stroke="#E8B575" stroke-width="5" stroke-linecap="round"/><path d="M21 31q6-9 13-10M31 35q8-11 17-12M43 37q6-7 12-7" fill="none" stroke="#F5E4BA" stroke-width="2.4" stroke-linecap="round"/><circle cx="25" cy="38" r="1" fill="#FBF7EF"/><circle cx="38" cy="40" r="1" fill="#FBF7EF"/><circle cx="50" cy="39" r=".9" fill="#FBF7EF"/><path d="M58 7l1.5 3.5 3.5 1.5-3.5 1.5-1.5 3.5-1.5-3.5-3.5-1.5 3.5-1.5z" fill="#F7D36B" stroke="#8A5A12" stroke-width="1.1" stroke-linejoin="round"/><path d="M48 8l1 2.4 2.4 1-2.4 1-1 2.4-1-2.4-2.4-1 2.4-1z" fill="#F7D36B" stroke="#8A5A12" stroke-width="1" stroke-linejoin="round"/>'},
     "title": "쿠칭 출신 셰프, 방콕에서 미쉐린 2스타", "titleEn": "Kuching-Born Chef Michelle Goh Earns a Second Michelin Star for Mia in Bangkok",
     "lead": "사라왁 쿠칭에서 자란 셰프 미셸 고가 남편 퐁찬 ‘톱’ 러셀 셰프와 함께 운영하는 방콕 레스토랑 ‘미아(Mia)’가 미쉐린 가이드 태국 2027에서 두 번째 별을 받았다고 말레이메일이 보르네오포스트를 인용해 전했어요.",
     "pts": ["첫 별을 받은 지 3년 만이고, 기사는 그가 셰프 겸 오너로 미쉐린 별 두 개를 받은 첫 말레이시아 여성 셰프일 수 있다고 전했어요", "시드니 르 코르동 블루에서 공부한 그는 23살에 방콕의 레스토랑 ‘쉬링(Sühring)’ 페이스트리 책임자가 됐어요", "두 셰프는 싱가포르에서 사워도우 발효종 한 병을 사이에 두고 처음 만났고, 그 발효종으로 지금도 가게 빵을 구워요"],
     "info": [["가게", "미아 방콕 (Mia Bangkok)"], ["가이드", "미쉐린 가이드 태국 2027"], ["요리", "코스 순서는 유럽식, 간은 어린 시절 먹고 자란 맛으로"]],
-    "src": "Malay Mail (Borneo Post) · 12.12", "url": "https://www.malaymail.com/news/life/2026/12/12/seasoned-with-food-she-grew-up-with-kuching-born-chef-michelle-goh-earns-second-michelin-star-for-her-bangkok-restaurant-mia/246914"},
    {"region": "말레이시아", "tag": "유산 · 공예", "icon": "art",
-    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><path d="M36 5L57 24 36 45 15 24z"/><path d="M36 45q-5 3-1 6t-1 5" fill="none"/></g><g stroke="#4A2E1A" stroke-width="1.5" stroke-linejoin="round"><path d="M36 5L15 24h21z" fill="#C8553D"/><path d="M36 5L57 24H36z" fill="#F2CF6B"/><path d="M15 24L36 45V24z" fill="#2F6B5A"/><path d="M57 24L36 45V24z" fill="#3A6EA5"/></g><path d="M36 5v40M15 24h42" stroke="#4A2E1A" stroke-width="1" opacity=".6"/><g fill="#FBF7EF"><circle cx="28" cy="18" r="1.6"/><circle cx="31" cy="21" r="1"/><circle cx="44" cy="18" r="1.6"/><circle cx="41" cy="21" r="1"/><circle cx="28" cy="30" r="1.6"/><circle cx="31" cy="27" r="1"/><circle cx="44" cy="30" r="1.6"/><circle cx="41" cy="27" r="1"/></g><path d="M36 45q-5 3-1 6t-1 5" fill="none" stroke="#4A2E1A" stroke-width="1.4" stroke-linecap="round"/><path d="M31 48.5l3 1.5-3 1.8zM39 52l-3 1.2 3 1.8z" fill="#C8553D" stroke="#4A2E1A" stroke-width="1" stroke-linejoin="round"/>'},
     "title": "ECRL 열차를 그려 넣은 클란탄 연", "titleEn": "A Tumpat Kite Maker Paints the ECRL Train Onto Batik Wau",
     "lead": "클란탄 툼팟의 연 장인 므갓 마유지프 맛 유소프(44)가 ECRL 열차와 말레이시아 국기, 클란탄 전통 무늬를 넣은 칸팅 바틱 ‘와우(wau)’ 연을 만들고 있다고 말레이메일이 베르나마를 인용해 전했어요.",
     "pts": ["칸팅 바틱 와우 한 장을 만드는 데 하루쯤 걸리고, 하루에 두세 장을 만들어요", "색을 칠하지 않은 연은 RM20, 색을 입힌 연은 RM30이며, 세 장 넘게 사면 한 장에 RM25예요", "20년 넘게 연을 만들어 왔고, 학교와 회사 주문이 200~300장에 이를 때도 있으며 두 달 동안 약 1,500장을 만든 적도 있어요"],
     "info": [["가게", "Kedai Warisan Seni Wau Sobek dan Wau Batik"], ["어디", "Laman Warisan Seni Kampung Laut, 툼팟 (클란탄)"]],
-    "src": "Malay Mail (Bernama) · 12.13", "url": "https://www.malaymail.com/news/life/2026/12/13/ecrl-rolls-into-kelantan-and-a-wau-maker-has-the-souvenir-ready/247055"},
    {"region": "세계", "tag": "시험 일정", "icon": "school",
-    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><rect x="11" y="8" width="36" height="46" rx="2"/><path d="M48 46L60 22l5 2.5-12 24-5.5 4.5z"/><path d="M60 22l2-4 5 2.5-2 4z"/></g><rect x="11" y="8" width="36" height="46" rx="2" fill="#FBF7EF" stroke="#2F3B45" stroke-width="1.5"/><rect x="11" y="8" width="36" height="7" rx="2" fill="#A9D9EC" stroke="#2F3B45" stroke-width="1.5"/><path d="M17 22h20M17 29h20M17 36h14M17 43h18M17 49h10" stroke="#9FAAB0" stroke-width="1.5" stroke-linecap="round"/><path d="M39 21l1.6 1.8 3.4-4M39 28l1.6 1.8 3.4-4" fill="none" stroke="#2F6B5A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><g stroke="#4A2E1A" stroke-width="1.4" stroke-linejoin="round"><path d="M48 46L60 22l5 2.5-12 24z" fill="#F2CF6B"/><path d="M60 22l2-4 5 2.5-2 4z" fill="#E58C8C"/><path d="M48 46l5 2.5-5.5 4.5z" fill="#F0C987"/></g><path d="M47.5 51l.4-1.6 1.4.7z" fill="#2F3B45"/>'},
     "title": "에덱셀 IAL 1월 시험, 1월 8일 시작", "titleEn": "Pearson Edexcel IAL January 2027 Exams Begin on January 8",
     "lead": "피어슨 에덱셀이 2027년 1월 인터내셔널 A레벨(IAL) 시험의 최종 시간표를 공개했어요. 이번 1월 시험에 응시하는 국제학교 학생과 가족에게 해당돼요.",
     "pts": ["첫날인 1월 8일(금)에는 영어 1단원·수학 P1(오전)과 생물 1단원(오후) 시험이 있어요", "화학·물리 1단원은 1월 11일(월), 수학 P2는 1월 13일(수)이고, 마지막 시험은 1월 25일(월) 심리학 4단원이에요", "피어슨의 국제 센터 시작 시각 안내에 따르면 말레이시아 센터는 오전 시험을 현지 시각 오후 2시, 오후 시험을 오후 5시에 시작해요"],
     "info": [["기간", "2027년 1월 8일 ~ 1월 25일"], ["대상", "2027년 1월 IAL 응시생"], ["확인", "Pearson 공식 시간표 · 시험 센터 안내"]],
-    "src": "Pearson Edexcel 공식 안내", "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables-for-International-Advanced-Levels/ial-january-2027-final.pdf"},
    {"region": "세계", "tag": "역사 · 과학", "icon": "news",
-    "art": {"vb": "0 0 72 62", "svg": '<g fill="#fff" stroke="#fff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"><path d="M12 46L8 19l15 12 13-18 13 18 15-12-4 27z"/><rect x="11" y="44" width="50" height="9" rx="2"/><circle cx="8" cy="18" r="3"/><circle cx="36" cy="12" r="3"/><circle cx="64" cy="18" r="3"/></g><path d="M12 46L8 19l15 12 13-18 13 18 15-12-4 27z" fill="#F2CF6B" stroke="#8A5A12" stroke-width="1.5" stroke-linejoin="round"/><path d="M18 40q18-6 36 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".6"/><rect x="11" y="44" width="50" height="9" rx="2" fill="#DDA22F" stroke="#8A5A12" stroke-width="1.5"/><circle cx="23" cy="48.5" r="2.4" fill="#3A6EA5" stroke="#8A5A12" stroke-width="1"/><circle cx="36" cy="48.5" r="2.8" fill="#C8553D" stroke="#8A5A12" stroke-width="1"/><circle cx="49" cy="48.5" r="2.4" fill="#2F6B5A" stroke="#8A5A12" stroke-width="1"/><g fill="#F7D36B" stroke="#8A5A12" stroke-width="1.2"><circle cx="8" cy="18" r="3"/><circle cx="36" cy="12" r="3"/><circle cx="64" cy="18" r="3"/></g>'},
     "title": "정복왕 윌리엄의 무덤, 2027년 DNA 조사", "titleEn": "France Plans to Exhume William the Conqueror for a DNA Study in 2027",
     "lead": "1066년 잉글랜드를 정복한 정복왕 윌리엄의 유해를 2027년에 발굴해 DNA를 조사한다고, 연구를 이끌 법의학자 필리프 샤를리에가 밝혔다고 AFP가 전했어요.",
     "pts": ["프랑스 캉의 남자 수도원(Abbaye-aux-Hommes) 돌판 아래에는 넓적다리뼈 하나만 남아 있는 것으로 여겨져요", "무덤은 종교전쟁 때인 1562년에 약탈당했고, 프랑스혁명 때 일부가 부서졌어요", "건강 상태와 사인을 살피고, DNA가 잘 남아 있다면 머리카락·피부·눈 색도 알아볼 계획이며, 발굴 뒤 6~9개월 실험실 분석이 이어져요"],
     "info": [["어디", "프랑스 캉, 남자 수도원"], ["언제", "2027년"], ["의미", "2027년은 윌리엄 탄생 1,000주년"]],
-    "src": "Malay Mail (AFP) · 12.13", "url": "https://www.malaymail.com/news/life/2026/12/13/could-reveal-his-hair-colour-france-to-exhume-william-the-conqueror-in-2027-for-dna-study/246952"}
   ],
   "trend": {
    "title": "118 몰에 ‘소고118’, 브랜드 250개 백화점", "titleEn": "Sogo118 Opens as 118 Mall's Anchor Store With Nearly 250 Brands", "asOf": "2026년 11월 20일 보도 기준",
    "body": "메르데카 118 개발지구 안 118 몰에 백화점 ‘소고118(Sogo118)’이 몰의 주력 매장(앵커 테넌트)으로 문을 열었다고 더스타가 보도했습니다. 두 층, 7만 제곱피트 매장에 250개 가까운 브랜드가 들어섰으며, 말레이시아의 다섯 번째 소고 매장으로 소고 창립 32주년에 맞춰 열었습니다.",
    "points": ["G층에는 화장품·향수·시계·잡화·신발·핸드백·생활용품이, 1층에는 남성·여성·아동 패션과 장난감 등 생활용품이 들어섰습니다.", "말레이시아 브랜드 전용 공간 ‘더 홈그로운 에디트(The Homegrown Edit)’에는 찬텍 바텍(Chantek Batek), 로카 메이드(Loka Made) 등이 입점했습니다.", "한국 브랜드 스탠드오일(Stand Oil)이 말레이시아 첫 백화점 매장을 냈고, KN 키 응(KN Key Ng)과 챔피언(Champion)은 클랑밸리 백화점에 처음 들어섰습니다.", "숀 총 소고 그룹 CEO는 대중교통 연결과 개발지구 안 약 1만 1,000명의 직장인을 입지를 고른 이유로 들었습니다."],
-   "src": [["The Star (2026.11.20)", "https://www.thestar.com.my/metro/metro-news/2026/11/20/new-all-round-shopping-hub-in-kl"]]
   },
   "life": {
    "title": "기상청 경보, 두 종류를 구분하세요", "titleEn": "Reading MetMalaysia Alerts: Continuous Rain vs Thunderstorm Warnings",
@@ -2660,7 +2797,6 @@ const DAYS = [
     ["경보가 뜨면", "기상청은 넓은 공터를 피하고, 돌발 홍수와 쓰러지는 나무에 대비하라고 당부해요."],
     ["확인은 공식 창구에서", "최신 경보는 기상청 공식 웹사이트(met.gov.my)나 myCuaca 앱에서 확인할 수 있어요."]
    ],
-   "src": [["SAYS (2025.11.25)", "https://says.com/my/news/what-100mm-h-of-rain-mean-areas-are-at-risk-explained"], ["Malay Mail (2026.12.12)", "https://www.malaymail.com/news/malaysia/2026/12/12/metmalaysia-sounds-fresh-storm-alert-across-selangor-kl-perlis-and-eight-other-states-until-7pm/246984"], ["Malay Mail (2026.6.7)", "https://www.malaymail.com/news/malaysia/2026/06/07/heavy-rain-strong-winds-on-the-way-thunderstorm-warning-in-effect-for-johor-pahang-sarawak/222839"]]
   },
   "music": {"title": "Lovely Day", "artist": "빌 위더스 (Bill Withers)", "year": "1977", "mood": "한 주를 여는 월요일 아침", "why": "빌 위더스가 앨범 『Menagerie』에 담아 1977년 말 싱글로 낸 소울 곡으로, 끝부분에서 높은 음 하나를 18초 동안 끄는 대목으로 유명합니다. 느긋한 베이스와 따뜻한 목소리가 월요일 아침의 무거운 기분을 부드럽게 풀어 주니, 출근길이나 아침 커피와 함께 틀어 보세요.", "query": "Bill Withers Lovely Day"},
   "shows": {
@@ -2681,6 +2817,7 @@ const DAYS = [
    "src": [["Wikipedia: Amundsen's South Pole expedition", "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition"]]
   }
  }
+CUT*/
 ];
 /* ===== /DAYS ===== */
 
