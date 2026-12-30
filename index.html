@@ -684,6 +684,460 @@ const PHOTO = null; // 예: {src:"photo.jpg", caption:"한 줄 설명", date:"20
 /* ===== DAYS: 날짜별 콘텐츠. 최신 날짜가 맨 앞. 매일 새 객체를 맨 앞에 추가하고 14일치만 유지. ===== */
 const DAYS = [
  {
+  "date": "2026-12-31",
+  "quote": {
+   "ko": "낡은 해는 울려 보내고 새해는 울려 맞으라, 기쁜 종들아, 눈밭 너머로 울려라.",
+   "en": "Ring out the old, ring in the new, / Ring, happy bells, across the snow",
+   "by": "앨프리드 테니슨, 『인 메모리엄』 제106편 (1850)",
+   "pick": {
+    "kind": "영화",
+    "title": "리틀 포레스트 (Little Forest, 2018) · 임순례 감독",
+    "gist": "교사 임용시험에 떨어지고 서울의 아르바이트도 그만둔 혜원은 자신이 자란 작은 시골 마을로 돌아옵니다. 엄마는 집에 없고, 혜원은 어릴 적 친구 재하, 은숙과 어울리며 손수 밥을 지어 먹는 날들을 하루하루 보내지요. 홀로 딸을 키운 엄마가 끼니마다 만들어 두었던 ‘작은 숲’ 속에서, 영화는 잠시 멈춰 서는 일도 다시 시작하는 한 가지 방법이 될 수 있다고 조용히 말해 줍니다.",
+    "after": "묵은해를 보내는 종소리가 꼭 무언가를 끊어 내는 소리일 필요는 없으니, 오늘 밤엔 지나온 계절을 따뜻한 밥 한 끼처럼 천천히 곱씹으며 새해를 맞아도 좋겠어요."
+   }
+  },
+  "english": {
+   "title": "새해 첫 해돋이 보러 가자는 친구",
+   "titleEn": "Making Plans to Catch the First Sunrise of the Year",
+   "situation": "새해 전날, A가 친구들과 새해 첫 해돋이를 보러 새벽 등산을 가기로 했어요. 늦잠을 잘 생각이던 B에게 같이 가자고 권해요.",
+   "lines": [
+    [
+     "A",
+     "Hey, are you doing anything tomorrow morning? Like, super early?",
+     "있잖아, 내일 아침에 뭐 해? 그러니까, 엄청 이른 아침에?"
+    ],
+    [
+     "B",
+     "Early? I was planning to sleep in. Why, what's up?",
+     "이른 아침? 늦잠 잘 생각이었는데. 왜, 무슨 일 있어?"
+    ],
+    [
+     "A",
+     "A few of us are hiking up the hill to catch the first sunrise of the year. Want to tag along?",
+     "몇 명이서 새해 첫 해돋이 보러 언덕에 올라가려고. 같이 갈래?"
+    ],
+    [
+     "B",
+     "Ooh, that sounds amazing. What time are we talking, though?",
+     "와, 완전 좋겠다. 근데 몇 시쯤 얘기하는 거야?"
+    ],
+    [
+     "A",
+     "We're heading out around five thirty. Sunrise is a little after seven.",
+     "다섯 시 반쯤 출발해. 해는 일곱 시 조금 넘어서 떠."
+    ],
+    [
+     "B",
+     "Five thirty? Right after a New Year's Eve party? That's brutal.",
+     "다섯 시 반? 새해 전야 파티 끝나자마자? 그건 너무 가혹한데."
+    ],
+    [
+     "A",
+     "I know, but trust me, it's totally worth it. The view from the top is unreal.",
+     "알아, 근데 믿어 봐, 진짜 그럴 만한 가치가 있어. 꼭대기에서 보는 풍경이 말도 안 돼."
+    ],
+    [
+     "B",
+     "Okay, you twisted my arm. Should I bring anything?",
+     "좋아, 졌다 졌어. 뭐 챙겨 갈 거 있어?"
+    ],
+    [
+     "A",
+     "Just a headlamp and something warm. It gets chilly before the sun comes up.",
+     "헤드램프랑 따뜻한 옷만 챙겨. 해 뜨기 전엔 쌀쌀하거든."
+    ],
+    [
+     "B",
+     "Got it. I'll try not to stay out too late tonight, then. See you at five thirty!",
+     "알겠어. 그럼 오늘 밤엔 너무 늦게까지 놀지 않도록 해 볼게. 다섯 시 반에 보자!"
+    ]
+   ],
+   "expressions": [
+    {
+     "en": "sleep in",
+     "ko": "‘늦잠 자다, (일부러) 늦게까지 푹 자다’. 실수로 늦게 일어나는 oversleep과 달리, 쉬는 날 마음먹고 늦게 일어날 때 써요.",
+     "eg": "I love sleeping in on Sundays."
+    },
+    {
+     "en": "tag along",
+     "ko": "‘(남이 가는 데) 따라가다, 끼어서 같이 가다’. Want to tag along?은 부담 없이 ‘같이 갈래?’ 하고 권하는 아주 흔한 말이에요.",
+     "eg": "Mind if I tag along to the grocery store?"
+    },
+    {
+     "en": "What time are we talking?",
+     "ko": "‘몇 시 얘기하는 거야?’. 상대가 계획을 말했을 때 구체적인 시간이나 규모를 되묻는 구어 표현이에요. How much are we talking?처럼 응용해요.",
+     "eg": "A road trip sounds fun. How long are we talking?"
+    },
+    {
+     "en": "(totally) worth it",
+     "ko": "‘(고생할) 가치가 충분하다’. 힘들거나 비싸도 결과가 만족스러울 때 It's worth it.이라고 하고, totally를 붙이면 더 강해져요.",
+     "eg": "The line was long, but the food was totally worth it."
+    },
+    {
+     "en": "You twisted my arm.",
+     "ko": "‘(못 이기는 척) 설득당했어, 졌다’. 원래 ‘팔을 비틀다’에서 나온 말로, 사실은 하고 싶었던 일에 웃으며 넘어갈 때 농담처럼 써요.",
+     "eg": "Another slice of cake? Well, you twisted my arm."
+    }
+   ],
+   "pattern": {
+    "en": "Want to ~?",
+    "ko": "‘~할래?’. 대화의 ‘Want to tag along?’처럼 Do you want to ~?에서 앞부분을 빼고 친구 사이에서 가볍게 제안할 때 써요. 말할 때는 wanna처럼 들리기도 해요.",
+    "examples": [
+     [
+      "<b>Want</b> to grab <b>lunch</b> later?",
+      "이따 점심 먹을래?"
+     ],
+     [
+      "<b>Want</b> to <b>watch</b> a movie tonight?",
+      "오늘 밤에 영화 볼래?"
+     ],
+     [
+      "<b>Want</b> to come <b>over</b> this weekend?",
+      "이번 주말에 우리 집에 올래?"
+     ]
+    ]
+   }
+  },
+  "news": [
+   {
+    "region": "말레이시아",
+    "tag": "교통 · 새해",
+    "important": true,
+    "icon": "bus",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"31,7 41,7 50,47 22,47\"/><rect x=\"14\" y=\"46\" width=\"44\" height=\"8\" rx=\"2\"/></g><g stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"46\" width=\"44\" height=\"8\" rx=\"2\" fill=\"#C0392B\"/><polygon points=\"31,7 41,7 50,47 22,47\" fill=\"#F08A3C\"/><polygon points=\"28.2,19 43.8,19 45.6,27 26.4,27\" fill=\"#FFF8EC\"/><polygon points=\"25,33 47,33 48.6,40 23.4,40\" fill=\"#FFF8EC\"/></g><path d=\"M33 10l-2 8\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\".8\"/>"
+    },
+    "title": "KL 새해 전야, 밤 10시부터 18곳 통제",
+    "titleEn": "KL Closes Roads at 18 Locations From 10pm on New Year's Eve",
+    "lead": "쿠알라룸푸르 교통경찰이 12월 31일 새해 전야에 시내 18곳에서 도로를 막거나 우회시킨다고 말레이메일이 전했어요. 오늘 밤 차로 시내에 나가는 분들은 꼭 확인하세요.",
+    "pts": [
+     "이르면 밤 10시부터 상황에 따라 단계적으로 통제하고, 행사가 끝나면 교통 상황과 경찰 지시에 따라 차례로 다시 열어요",
+     "잘란 툰 라작, 잘란 부킷빈탕, 잘란 암팡, 잘란 파를리멘이 주요 대상 도로예요",
+     "경찰은 LRT·MRT·모노레일이나 차량 호출 서비스를 이용하고, 우회로를 미리 정해 두라고 당부했어요"
+    ],
+    "info": [
+     [
+      "언제",
+      "12월 31일 밤 10시부터"
+     ],
+     [
+      "혼잡 예상",
+      "메르데카 광장, 부킷빈탕·파빌리온, KLCC·KL타워, TRX, 선웨이 벨로시티, 데사 파크시티, 퍼블리카"
+     ],
+     [
+      "발표",
+      "수피안 압둘라 KL 교통수사단속국장"
+     ]
+    ],
+    "src": "Malay Mail · 12.30",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/30/heading-into-kl-for-new-years-eve-here-are-18-locations-to-watch-for-road-closures-and-diversions-from-as-early-as-10pm/249002"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "축제 · 새해",
+    "icon": "lantern",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"36.0,8.0 39.1,21.6 50.8,14.2 43.4,25.9 57.0,29.0 43.4,32.1 50.8,43.8 39.1,36.4 36.0,50.0 32.9,36.4 21.2,43.8 28.6,32.1 15.0,29.0 28.6,25.9 21.2,14.2 32.9,21.6\"/><circle cx=\"14\" cy=\"12\" r=\"3\"/><circle cx=\"58\" cy=\"50\" r=\"3\"/><circle cx=\"60\" cy=\"11\" r=\"2.5\"/></g><g stroke=\"#8A3A12\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"36.0,8.0 39.1,21.6 50.8,14.2 43.4,25.9 57.0,29.0 43.4,32.1 50.8,43.8 39.1,36.4 36.0,50.0 32.9,36.4 21.2,43.8 28.6,32.1 15.0,29.0 28.6,25.9 21.2,14.2 32.9,21.6\" fill=\"#F7D36B\"/><circle cx=\"36\" cy=\"29\" r=\"5\" fill=\"#E8644A\"/><circle cx=\"14\" cy=\"12\" r=\"3\" fill=\"#6FB3D9\" stroke=\"#2B4A5E\"/><circle cx=\"58\" cy=\"50\" r=\"3\" fill=\"#E85A8A\" stroke=\"#7A1E40\"/><circle cx=\"60\" cy=\"11\" r=\"2.5\" fill=\"#8FCB8A\" stroke=\"#2F5D49\"/></g><path d=\"M36 14v6\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\".85\"/>"
+    },
+    "title": "메르데카 118부터 KLCC까지, 오늘 밤 카운트다운",
+    "titleEn": "Six Ways to Count Down to 2027 in the Klang Valley",
+    "lead": "말레이메일이 클랑밸리에서 2027년을 맞을 수 있는 여섯 곳을 골랐어요. 복원 뒤 처음 새해 전야를 맞는 메르데카 스타디움에서는 무료 공연이 열려요.",
+    "pts": [
+     "메르데카 광장 ‘뉴 이어 페스티벌 2027’은 무료이고, 자정에 8분간 불꽃놀이와 술탄 압둘 사마드 빌딩 프로젝션 매핑이 펼쳐져요",
+     "메르데카 스타디움은 자정 불꽃놀이와 메르데카 118 빌딩 조명쇼를 열고, 어린 자녀를 둔 가족과 어르신을 위해 지붕 있는 관람석 3,000석을 따로 마련했어요",
+     "KL타워 ‘타워 테라스’ 패키지는 말레이시아인 RM50·외국인 RM100이고, 더 익스체인지 TRX는 밤 8시~새벽 1시에 드론쇼와 불꽃놀이를 열어요"
+    ],
+    "info": [
+     [
+      "메르데카 광장",
+      "12월 30일~1월 3일, 무료"
+     ],
+     [
+      "KLCC 파크",
+      "밤 8시부터 공연, 불꽃놀이는 미확정"
+     ],
+     [
+      "IOI 시티몰",
+      "오후 5시부터 ‘Konsert Malam Kita 2027’"
+     ]
+    ],
+    "src": "Malay Mail · 12.30",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/30/six-ways-to-count-down-to-2027-in-klang-valley-from-merdeka-118-to-klcc/248369"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "커뮤니티",
+    "icon": "heart",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M24 8L30 6Q36 12 42 6L48 8L62 18L56 29L50 25V55H22V25L16 29L10 18Z\"/></g><g stroke=\"#2B3A4A\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M24 8L30 6Q36 12 42 6L48 8L62 18L56 29L50 25V55H22V25L16 29L10 18Z\" fill=\"#F4F6FA\"/><path d=\"M30 6L36 16L42 6\" fill=\"#DCE6F0\"/><path d=\"M36 16V55\" fill=\"none\"/><rect x=\"40\" y=\"22\" width=\"7\" height=\"6\" rx=\"1\" fill=\"#DCE6F0\"/></g><g fill=\"#6FB3D9\" stroke=\"#2B3A4A\" stroke-width=\"1\"><circle cx=\"36\" cy=\"24\" r=\"1.4\"/><circle cx=\"36\" cy=\"33\" r=\"1.4\"/><circle cx=\"36\" cy=\"42\" r=\"1.4\"/></g>"
+    },
+    "title": "새 학기 앞두고 교복 셔츠 한 벌 RM2",
+    "titleEn": "Bahau Shop Sells School Uniforms for Just RM2 Ahead of the New Term",
+    "lead": "네게리슴빌란 바하우의 한 옷감·옷가게가 2027년 새 학기를 앞두고 흰 교복 셔츠와 바주 쿠룽을 한 벌에 RM2로 내놓았다고 말레이메일이 베르나마 기사로 전했어요.",
+    "pts": [
+     "주인 압둘 자바르 압드 하미드(65) 씨는 묵은 재고를 정리하면서, 특히 형편이 어려운 가정의 부모들을 돕고 싶었다고 했어요",
+     "색깔 있는 교복은 RM5이고, 찢어지거나 입던 옷이 아니라고 해요. 20년 넘게 장사하며 이런 할인은 처음이래요",
+     "네 자녀를 둔 한 아버지는 책과 문구를 빼고도 아이 한 명당 학교 준비에 RM100 넘게 든다고 했어요"
+    ],
+    "info": [
+     [
+      "어디",
+      "네게리슴빌란 즘폴 바하우 시내"
+     ],
+     [
+      "가격",
+      "흰 셔츠·바주 쿠룽 RM2, 색깔 교복 RM5"
+     ],
+     [
+      "참고",
+      "남은 치수에 따라 구매 가능"
+     ]
+    ],
+    "src": "Malay Mail (Bernama) · 12.30",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/30/yes-just-rm2-bahau-shop-offers-school-uniforms-at-bargain-prices-ahead-of-new-term/248936"
+   },
+   {
+    "region": "말레이시아",
+    "tag": "교육",
+    "icon": "school",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"18\" y=\"15\" width=\"36\" height=\"40\" rx=\"9\"/><path d=\"M29 15v-5a7 7 0 0 1 14 0v5\"/></g><g stroke=\"#2B4A5E\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M29 15v-5a7 7 0 0 1 14 0v5\" fill=\"none\" stroke-width=\"2.5\"/><rect x=\"18\" y=\"15\" width=\"36\" height=\"40\" rx=\"9\" fill=\"#E8644A\"/><rect x=\"24\" y=\"33\" width=\"24\" height=\"16\" rx=\"4\" fill=\"#F7D36B\"/><path d=\"M24 39h24\" fill=\"none\"/><circle cx=\"36\" cy=\"25\" r=\"3\" fill=\"#FFF8EC\"/></g><path d=\"M22 22q1-4 5-5\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linecap=\"round\" fill=\"none\" opacity=\".8\"/>"
+    },
+    "title": "6살 1학년, 7만 3,500명 입학 등록",
+    "titleEn": "About 73,500 Six-Year-Olds Register for Year One in 2027",
+    "lead": "2027학년도부터 6살도 초등 1학년에 들어갈 수 있게 되면서 약 7만 3,500명이 등록했다고 말레이메일이 베르나마 기사로 전했어요. 모하맛 아잠 아맛 교육총장은 6살과 7살이 같은 교육과정으로 한 반에서 배운다고 했어요.",
+    "pts": [
+     "2027학년도에는 선택 입학이고, 교육부는 2년 안에 선택으로 둘지 의무로 바꿀지 정해요. 이번 등록 수는 2029년 의무 입학 준비의 바탕이 돼요",
+     "나이로 반을 나누지 않고, 교사들은 교실 기반 평가(PBD)로 학습 정도를 살피며 뒤처진 부분을 도와요",
+     "교육부는 약 38만 명 규모의 학년을 예상하고 IBS 공법 교실 신축, 학생 분산, 땅이 좁은 곳의 2부제 수업을 계획하고 있어요"
+    ],
+    "info": [
+     [
+      "대상",
+      "2027학년도 초등 1학년 (6살 선택 입학)"
+     ],
+     [
+      "푸트라자야",
+      "1학년 등록 3,596명"
+     ]
+    ],
+    "src": "Malay Mail (Bernama) · 12.30",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/30/six-year-olds-in-year-one-same-syllabus-as-seven-year-olds-no-separate-classes-says-education-dg/248930"
+   },
+   {
+    "region": "세계",
+    "tag": "영국 입시",
+    "icon": "school",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"7\" width=\"34\" height=\"47\" rx=\"2\"/><polygon points=\"45,50 57,17 63,19 51,52 44,56\"/></g><g stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"7\" width=\"34\" height=\"47\" rx=\"2\" fill=\"#FFF8EC\"/><path d=\"M20 16h22M20 24h22M20 32h16M20 40h20\" fill=\"none\" stroke=\"#C9A97A\" stroke-width=\"1.3\"/><path d=\"M38 44l3 3 6-7\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"2\"/><polygon points=\"45,50 57,17 63,19 51,52\" fill=\"#F7D36B\"/><polygon points=\"57,17 58.5,13 64.5,15 63,19\" fill=\"#E85A8A\"/><polygon points=\"45,50 51,52 44,56\" fill=\"#F4E3C3\"/></g>"
+    },
+    "title": "영국 법대 LNAT, 대부분 1월 20일까지 예약",
+    "titleEn": "LNAT for 2027 Law Entry: Most Universities Need Booking by January 20",
+    "lead": "영국 여러 대학 법학과 지원에 필요한 법학 적성시험 LNAT의 공식 사이트가 2027년 가을 입학 주기의 마감 일정을 안내하고 있어요. 대학마다 마감이 달라서 지원한 대학의 날짜를 꼭 확인해야 해요.",
+    "pts": [
+     "브리스톨·더럼을 뺀 대부분의 LNAT 대학은 1월 20일까지 등록·예약하고 1월 25일까지 응시해야 해요",
+     "브리스톨과 더럼은 등록·예약, UCAS 제출(영국 시간 오후 6시), 응시를 모두 1월 13일까지 마쳐야 해요",
+     "킹스칼리지런던·LSE·UCL은 12월 31일까지 응시해야 하고, 옥스퍼드 법학 파운데이션 이어는 1월 13일까지예요"
+    ],
+    "info": [
+     [
+      "대상",
+      "2027년 가을 입학 LNAT 요구 법학과 지원자"
+     ],
+     [
+      "UCAS",
+      "1월 13일 오후 6시(영국) = 말레이시아 1월 14일 새벽 2시"
+     ],
+     [
+      "확인",
+      "LNAT 공식 안내 · 지원 대학"
+     ]
+    ],
+    "src": "LNAT 공식 안내",
+    "url": "https://lnat.ac.uk/registration/dates-and-deadlines/"
+   },
+   {
+    "region": "세계",
+    "tag": "세계 · 환경",
+    "icon": "leaf",
+    "art": {
+     "vb": "0 0 72 62",
+     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"36\" cy=\"24\" r=\"17\"/><rect x=\"31\" y=\"34\" width=\"10\" height=\"18\"/><path d=\"M12 54h48\"/></g><g stroke=\"#2F5D49\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M12 54h48\" stroke=\"#7A6A5A\" stroke-width=\"2.5\"/><rect x=\"31\" y=\"34\" width=\"10\" height=\"19\" fill=\"#9A6A3A\" stroke=\"#4A2E1A\"/><circle cx=\"36\" cy=\"24\" r=\"17\" fill=\"#4F9C8E\"/><circle cx=\"29\" cy=\"20\" r=\"6\" fill=\"#6BB38A\"/><circle cx=\"43\" cy=\"27\" r=\"5\" fill=\"#6BB38A\"/></g><path d=\"M26 15q3-3 7-3\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linecap=\"round\" fill=\"none\" opacity=\".8\"/>"
+    },
+    "title": "EU 산림벌채 규정 시행, 팜유도 대상",
+    "titleEn": "EU Deforestation Law Comes Into Force, Covering Palm Oil and Coffee",
+    "lead": "2020년 이후 숲을 베어 낸 땅에서 나온 상품의 EU 판매를 막는 EU 산림벌채 규정(EUDR)이 12월 30일부터 대기업과 중견기업에 적용됐다고 말레이메일이 AFP 기사로 전했어요.",
+    "pts": [
+     "대상은 소, 코코아, 커피, 팜유, 고무, 대두, 목재이고, 가죽은 대상에서 빠졌어요",
+     "유럽 기업은 상품 출처를 보여 주는 GPS 좌표와 위성 사진을 내야 하고, 수출업체에도 이를 요구하게 돼요",
+     "2023년 채택돼 원래 2024년 시행 예정이었지만 농업계와 여러 정부의 반대로 두 번 미뤄졌어요"
+    ],
+    "info": [
+     [
+      "시행",
+      "대·중견기업 2026년 12월 30일"
+     ],
+     [
+      "소규모 기업",
+      "2027년 6월 30일부터"
+     ]
+    ],
+    "src": "Malay Mail (AFP) · 12.30",
+    "url": "https://www.malaymail.com/news/world/2026/12/30/new-eu-deforestation-law-comes-into-force/248914"
+   }
+  ],
+  "trend": {
+   "title": "멜버른 프로즌 요거트 요치, TRX에 말레이시아 1호점",
+   "titleEn": "Melbourne's Yo-Chi Opens Its First Malaysian Outlet at The Exchange TRX",
+   "asOf": "2026년 12월 17일 보도 기준",
+   "body": "호주 멜버른에서 시작한 셀프서비스 프로즌 요거트 브랜드 요치(Yo-Chi)가 12월 17일 쿠알라룸푸르 더 익스체인지 TRX에 말레이시아 첫 매장을 열었다고 SAYS가 보도했습니다. 같은 날 TRX의 라오라오(llaollao) 매장 하루 한정 행사와 겹치면서 두 매장 모두 긴 줄이 늘어섰습니다.",
+   "points": [
+    "요치는 2012년 멜버른에서 처음 문을 열었고, 손님이 맛과 토핑을 직접 골라 무게만큼 값을 내는 방식입니다.",
+    "말레이시아 1호점은 더 익스체인지 TRX 2층, 애플 스토어 옆에 있습니다.",
+    "해외 첫 매장은 2025년 8월 싱가포르 오차드 센트럴이었고, 2026년 5월 싱가포르 스타 비스타에 두 번째 매장을, 2026년 8월 런던 노팅힐에 영국 첫 매장을 열었습니다.",
+    "같은 날 라오라오 TRX 매장은 오전 10시~오후 9시에 토핑 1개를 얹은 스몰 텁을 RM1.90에 팔았습니다."
+   ],
+   "src": [
+    [
+     "SAYS (2026.12.17)",
+     "https://says.com/my/news/concert-or-froyo-yo-chi-llaollao-draw-long-queues-of-eager-customers"
+    ],
+    [
+     "SAYS (2026.09.23)",
+     "https://says.com/my/lifestyle/eats/australian-frozen-yoghurt-chain-yo-chi-to-open-first-outlet-in-kl-this-december"
+    ]
+   ]
+  },
+  "life": {
+   "cat": "인문학 한 스푼",
+   "title": "‘올드 랭 사인’, 한 해 마지막 밤의 노래가 되기까지",
+   "titleEn": "How Auld Lang Syne Became the Song of New Year's Eve",
+   "intro": "자정이 되면 세계 곳곳에서 함께 부르는 ‘올드 랭 사인(Auld Lang Syne)’은 스코틀랜드 말로 ‘오래전, 지나간 날들’쯤을 뜻해요. 옛 친구를 잊어서야 되겠느냐고 묻는 이 노래가 어떻게 새해의 노래가 됐는지 따라가 볼게요.",
+   "tips": [
+    [
+     "시인이 받아 적은 옛 노래",
+     "스코틀랜드 시인 로버트 번스가 1788년 이 시를 『스코츠 뮤지컬 뮤지엄』에 보냈어요. 1711년 제임스 왓슨의 발라드에 이미 첫 연과 후렴이 있었고, 번스도 한 노인이 부르는 노래를 받아 적었다고 했어요."
+    ],
+    [
+     "지금 곡조는 1799년부터",
+     "오늘날 부르는 5음 음계 선율은 조지 톰슨이 1799년 에든버러에서 펴낸 『스코틀랜드 노래 선집』에서 처음 확인돼요. 번스는 원래 붙어 있던 곡조를 평범하다고 여겼어요."
+    ],
+    [
+     "호그마니에서 세계로",
+     "1640년 스코틀랜드 교회가 크리스마스를 금지한 뒤 새해맞이 ‘호그마니’가 대표적인 겨울 명절이 됐고, 19세기 이민자들이 이 노래를 세계로 가져갔어요. 1929년 가이 롬바도 악단이 새해 전야 라디오 방송에서 연주하며 더 널리 퍼졌어요."
+    ],
+    [
+     "마지막 연에서 엇갈리는 팔",
+     "스코틀랜드에서는 둥글게 손을 잡고 부르다가 마지막 연에서 팔을 엇갈려 양옆 사람의 손을 잡아요. 19세기 중반 프리메이슨 같은 친목 단체에서 생긴 이별의 관습이에요."
+    ],
+    [
+     "한국과 맺은 인연",
+     "이 선율은 1919~1945년 대한민국 임시정부의 애국가 곡조였고, 1945~1948년에는 지금 애국가와 가까운 가사로 불렸어요. 일본에서는 다른 가사를 붙인 ‘호타루노히카리’가 NHK 홍백가합전의 마지막을 장식해요."
+    ]
+   ],
+   "src": [
+    [
+     "Wikipedia: Auld Lang Syne",
+     "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+    ],
+    [
+     "National Geographic: Why we sing ‘Auld Lang Syne’ on New Year’s Eve",
+     "https://www.nationalgeographic.com/history/article/auld-lang-syne-new-years-eve-tradition"
+    ]
+   ]
+  },
+  "music": {
+   "title": "이젠 안녕",
+   "artist": "공일오비 (015B)",
+   "year": "1991",
+   "mood": "한 해에 손 흔드는 밤",
+   "why": "공일오비가 1991년 2집 『Second Episode』에 실은 곡이에요. 차분하게 흐르는 작별 노래라, 묵은해를 보내는 밤 지나온 시간에 고맙다고 인사하고 싶을 때 조용히 틀어 두기 좋아요.",
+   "query": "015B 이젠 안녕"
+  },
+  "shows": {
+   "intro": "쿠알라룸푸르와 클랑밸리에서 지금 볼 수 있거나 곧 열리는 전시와 공연입니다.",
+   "items": [
+    {
+     "kind": "전시",
+     "title": "오늘까지 이 땅을 누리며 (until today to enjoy this land)",
+     "when": "12월 13일 ~ 2027년 5월 9일",
+     "where": "일함 갤러리 (ILHAM Gallery) 5층, 쿠알라룸푸르",
+     "memo": "네팔의 칼라 쿨로(Kalā Kulo)와 함께 꾸민 전시로, 여러 작가와 그룹이 가족의 기억과 삶의 경험을 바탕으로 거의 두 세기에 걸친 이주와 이산을 풀어냅니다.",
+     "url": "https://ilhamgallery.com/exhibitions/until-today/"
+    },
+    {
+     "kind": "전시",
+     "title": "쉬자웨이: 시간이 흐를수록 늘 모호한 (Chia-Wei Hsu: Always Ambiguous With the Passage of Time)",
+     "when": "2027년 2월 28일까지",
+     "where": "일함 갤러리 (ILHAM Gallery) 3층, 쿠알라룸푸르",
+     "memo": "대만 작가 쉬자웨이가 영상, 가상현실, 3D 프린팅, 인터랙티브 AI, 드론 영상 등으로 동남아시아와 대만의 역사와 일상, 생태, 시간을 다룬 작품을 선보입니다.",
+     "url": "https://ilhamgallery.com/exhibitions/chiaweihsu/"
+    },
+    {
+     "kind": "전시",
+     "title": "피플 텍스타일 (People Textile · Kedai Kain People)",
+     "when": "12월 31일까지",
+     "where": "피플 텍스타일 가게, 페탈링 스트리트, 쿠알라룸푸르",
+     "memo": "올해 말 문을 닫는 50년 넘은 옷감 가게의 역사를 일본국제교류기금 쿠알라룸푸르와 디자인팀 INKAA가 사진, 영상, 인터뷰, 소량 컬렉션, 책자로 기록한 전시입니다.",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/19/the-final-chapter-for-decades-old-people-textile-on-petaling-street"
+    },
+    {
+     "kind": "전시",
+     "title": "1MDB: 소유를 넘어 (1MDB: Beyond Ownership)",
+     "when": "2027년 5월 1일까지, 매일 오전 9시~오후 5시",
+     "where": "국립미술관 (National Art Gallery) 갤러리 2B, 쿠알라룸푸르",
+     "memo": "1MDB 사건과 관련된 미술품 가운데 파블로 피카소, 모리스 위트릴로, 발튀스, 호안 미로의 작품 네 점을 선보이며, 국립미술관 숍에서 RM5짜리 엽서를 사면 관람할 수 있습니다.",
+     "url": "https://bernama.com/en/news.php?id=2645073"
+    },
+    {
+     "kind": "K팝",
+     "title": "NCT 127 다섯 번째 투어 ‘네오 시티 – 더 레드라인’ 쿠알라룸푸르 (NCT 127 5th Tour 'NEO CITY – THE REDLINE')",
+     "when": "2027년 1월 9일(토)",
+     "where": "유니파이 아레나 (Unifi Arena), 부킷잘릴",
+     "memo": "데뷔 10주년을 맞은 NCT 127의 쿠알라룸푸르 첫 대규모 아레나 공연으로, 더 스타는 티켓 가격이 RM399~RM1,099라고 전했습니다.",
+     "url": "https://www.thestar.com.my/lifestyle/entertainment/2026/11/13/k-pop-boy-group-nct-127-to-hold-concert-in-kl-on-jan-9"
+    },
+    {
+     "kind": "클래식",
+     "title": "투나잇 위드 더 3 테너 (Tonight with the 3 Tenors)",
+     "when": "2027년 1월 15~16일 오후 8시 30분, 17일 오후 3시",
+     "where": "KLPac 펜타스 1 (Pentas 1)",
+     "memo": "테너 솔로몬 총, 탄치셴, 구이푸천이 klpac 오케스트라(지휘 리콕렁)와 함께 푸치니 아리아, 이탈리아 노래, 『레 미제라블』과 『체스』의 곡 등을 부르는 95분(휴식 15분 포함) 공연으로, klpac의 2027년 첫 기금 마련 공연입니다.",
+     "url": "https://www.klpac.org/shows/tonight-with-the-3-tenors/"
+    },
+    {
+     "kind": "K팝",
+     "title": "키라스 첫 쿠알라룸푸르 팬 콘서트 2027 (KIIRAS 1st Kuala Lumpur Fan Concert 2027)",
+     "when": "2027년 1월 16일(토) 오후 7시, 17일(일) 오후 5시",
+     "where": "KLPac 펜타스 2 (Pentas 2)",
+     "memo": "6인조 K팝 걸그룹 키라스가 자신들의 노래와 안무 무대를 선보이는 120분 공연으로, 12세 이상 관람을 권합니다.",
+     "url": "https://www.klpac.org/shows/kiiras-1st-kuala-lumpur-fan-concert-2027/"
+    }
+   ]
+  },
+  "fact": {
+   "title": "12월 31일, 타임스스퀘어 새해 공이 처음 내려온 날",
+   "titleEn": "December 31, 1907: The First Times Square New Year's Eve Ball Drop",
+   "body": "1907년 12월 31일, 뉴욕 원 타임스스퀘어 꼭대기의 깃대에서 처음으로 ‘새해 전야 공(New Year's Eve Ball)’이 내려왔습니다. 제이컵 스타가 만든 첫 공은 철과 나무로 되어 있었고, 25와트 전구 100개를 달았으며, 지름 약 5피트에 무게는 700파운드였습니다.",
+   "more": [
+    "타임스스퀘어 새해맞이는 1904년 뉴욕타임스 본사 개관을 기념한 파티에서 시작됐고, 그때 20만 명이 넘게 모였습니다.",
+    "1942년과 1943년에는 전시 등화관제로 공 내리기가 멈췄고, 모인 사람들은 1분간 묵념한 뒤 음향 트럭에서 울리는 종소리를 들었습니다.",
+    "공을 떨어뜨려 시각을 알리는 ‘타임볼’은 1833년 영국 그리니치 왕립천문대에 처음 설치돼, 매일 오후 1시 배의 선장들이 시계를 맞추게 했습니다."
+   ],
+   "src": [
+    [
+     "Times Square official: History of New Year's Eve & the Times Square Ball",
+     "https://www.timessquarenyc.org/nye/nye-history-times-square-ball"
+    ]
+   ]
+  }
+ },
+ {
   "date": "2026-12-30",
   "quote": {
    "ko": "날마다 오늘이 한 해 중 가장 좋은 날이라고 마음에 새겨 두세요.",
@@ -2892,444 +3346,6 @@ const DAYS = [
     ]
    ]
   }
- },
- {
-  "date": "2026-12-25",
-  "quote": {
-   "ko": "그래도 돌아갈 이곳이 있다고 생각하니 좋았다. 온전히 자기만의 이 자리, 그를 다시 보고 이렇게나 반가워하며 언제나 똑같이 소박하게 맞아 주리라 믿을 수 있는 이 물건들이.",
-   "en": "But it was good to think he had this to come back to; this place which was all his own, these things which were so glad to see him again and could always be counted upon for the same simple welcome.",
-   "by": "케네스 그레이엄, 『버드나무에 부는 바람』 제5장 「즐거운 나의 집(Dulce Domum)」 (1908)",
-   "pick": {
-    "kind": "영화",
-    "title": "바튼 아카데미 (The Holdovers, 2023) · 알렉산더 페인 감독",
-    "gist": "1970년 12월, 미국 뉴잉글랜드의 남학교 바튼 아카데미에서 깐깐하기로 이름난 고전 교사 폴 허넘이 크리스마스 방학 동안 갈 곳 없는 학생들을 맡아 텅 빈 교정에 남게 됩니다. 어머니가 신혼여행을 떠나 홀로 남은 학생 앵거스, 베트남전에서 아들을 잃은 식당 책임자 메리까지, 저마다 집에 돌아가지 못한 세 사람이 눈 덮인 학교에서 어색하게 한 식탁에 앉지요. 영화는 서로를 피하던 사람들이 조금씩 곁을 내어 주는 겨울을 느긋하게 따라가며, 집이란 꼭 장소가 아니라 나를 반겨 주는 사람들일 수도 있다고 조용히 말해 줍니다.",
-    "after": "돌아갈 집이 멀리 있는 크리스마스에도, 오늘 함께 밥을 먹는 사람들이 잠시 우리의 집이 되어 줘요."
-   }
-  },
-  "english": {
-   "title": "크리스마스 아침, 선물이 조금 클 때",
-   "titleEn": "When Your Christmas Gift Runs a Little Big",
-   "situation": "크리스마스 아침, 룸메이트 B가 준 스웨터를 A가 열어 보고 입어 보는데 사이즈가 조금 커요.",
-   "lines": [
-    [
-     "A",
-     "Oh my gosh, you shouldn't have! Is this the sweater I was eyeing at the mall?",
-     "어머, 이런 걸 뭘! 이거 내가 쇼핑몰에서 눈독 들이던 그 스웨터야?"
-    ],
-    [
-     "B",
-     "Guilty as charged. I saw you staring at it and figured I'd surprise you.",
-     "딱 걸렸네. 네가 그거 계속 쳐다보길래 깜짝 선물 하려고 했지."
-    ],
-    [
-     "A",
-     "It's so soft. Hang on, let me try it on.",
-     "진짜 부드럽다. 잠깐만, 입어 볼게."
-    ],
-    [
-     "B",
-     "Well? How does it fit?",
-     "어때? 잘 맞아?"
-    ],
-    [
-     "A",
-     "Honestly, it runs a little big. The sleeves go past my fingertips.",
-     "솔직히 좀 크게 나왔나 봐. 소매가 손끝을 덮어."
-    ],
-    [
-     "B",
-     "Ugh, I was torn between a medium and a large. I should've gone with my gut.",
-     "아, 미디엄이랑 라지 사이에서 엄청 고민했거든. 처음 느낌대로 할걸."
-    ],
-    [
-     "A",
-     "Don't sweat it. It's the thought that counts.",
-     "신경 쓰지 마. 마음이 중요한 거지."
-    ],
-    [
-     "B",
-     "I kept the gift receipt, so you can exchange it for a smaller size anytime.",
-     "선물 영수증 챙겨 놨으니까 언제든 작은 사이즈로 바꾸면 돼."
-    ],
-    [
-     "A",
-     "Perfect. Maybe we can head over there together this weekend and grab lunch while we're at it.",
-     "완벽해. 이번 주말에 같이 가서 간 김에 점심도 먹자."
-    ],
-    [
-     "B",
-     "It's a date. Now open the little one. That one I'm sure about.",
-     "좋아, 약속. 이제 저 작은 것도 열어 봐. 그건 자신 있거든."
-    ]
-   ],
-   "expressions": [
-    {
-     "en": "You shouldn't have!",
-     "ko": "‘이런 걸 뭘 (안 해도 되는데)!’. 선물을 받았을 때 고마움과 반가움을 담아 하는 인사예요. 정말 하지 말았어야 했다는 뜻이 아니라 기쁨을 표현하는 관용구예요.",
-     "eg": "Flowers? Aw, you shouldn't have!"
-    },
-    {
-     "en": "Guilty as charged.",
-     "ko": "‘맞아, 내가 그랬어’. 원래는 ‘기소된 대로 유죄’라는 뜻인데, 일상에서는 작은 일을 장난스럽게 인정할 때 써요.",
-     "eg": "\"Did you eat the last cookie?\" \"Guilty as charged.\""
-    },
-    {
-     "en": "run big / run small",
-     "ko": "‘(옷이나 신발이) 표시된 사이즈보다 크게/작게 나오다’. 브랜드나 제품의 사이즈감을 말할 때 자연스럽게 써요.",
-     "eg": "These boots run small, so you might want to size up."
-    },
-    {
-     "en": "go with one's gut",
-     "ko": "‘직감을 따르다, 처음 느낌대로 하다’. 고민하다가 결정할 때나, 직감을 안 따라서 아쉬울 때 should've gone with my gut처럼 써요.",
-     "eg": "I couldn't decide, so I just went with my gut."
-    },
-    {
-     "en": "It's the thought that counts.",
-     "ko": "‘마음이 중요한 거지’. 선물이 완벽하지 않아도 준 사람의 마음이 고맙다고 할 때 쓰는 말이에요.",
-     "eg": "The cake fell apart, but hey, it's the thought that counts."
-    }
-   ],
-   "pattern": {
-    "en": "I was torn between A and B.",
-    "ko": "‘A랑 B 사이에서 (뭘 고를지) 고민했어’. 대화의 ‘I was torn between a medium and a large.’처럼 두 가지 사이에서 마음을 정하지 못했다고 말할 때 써요.",
-    "examples": [
-     [
-      "I was <b>torn</b> between the <b>pasta</b> and the <b>burger</b>.",
-      "파스타랑 버거 사이에서 고민했어."
-     ],
-     [
-      "We were <b>torn</b> between <b>staying in</b> and <b>going out</b>.",
-      "집에 있을지 나갈지 고민했어."
-     ],
-     [
-      "She was <b>torn</b> between the <b>blue</b> one and the <b>green</b> one.",
-      "그녀는 파란 것과 초록 것 사이에서 망설였어."
-     ]
-    ]
-   }
-  },
-  "news": [
-   {
-    "region": "말레이시아",
-    "tag": "생활 · 은행",
-    "important": true,
-    "icon": "coin",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"12\" width=\"40\" height=\"28\" rx=\"3\"/><path d=\"M8 42h52l-4 8H12z\"/><circle cx=\"56\" cy=\"16\" r=\"10\"/></g><g stroke=\"#2B3A4A\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"12\" width=\"40\" height=\"28\" rx=\"3\" fill=\"#4A5560\"/><rect x=\"18\" y=\"16\" width=\"32\" height=\"20\" rx=\"1\" fill=\"#CFE6F0\"/><path d=\"M22 22h16M22 27h20M22 32h12\" stroke=\"#8FB3C4\" stroke-width=\"1.6\"/><path d=\"M8 42h52l-4 8H12z\" fill=\"#B8C0C8\"/><path d=\"M28 46h12\" stroke=\"#6B7A88\" stroke-width=\"1.4\"/><circle cx=\"56\" cy=\"16\" r=\"10\" fill=\"#F2B33D\"/><circle cx=\"56\" cy=\"16\" r=\"7\" fill=\"#FFFDF5\"/><path d=\"M56 11.5V16l3 2\" fill=\"none\" stroke-width=\"1.6\"/></g>"
-    },
-    "title": "메이뱅크2u 웹사이트, 26일 오전 8시까지 닫혀요",
-    "titleEn": "Maybank2u Website Stays Offline Until 8am on December 26",
-    "lead": "메이뱅크가 계속되는 사이버 사건에 대비한 예방 조치로 메이뱅크2u 웹사이트를 12월 26일 오전 8시까지 열지 않는다고 말레이메일이 베르나마를 인용해 전했어요. 메이뱅크 인터넷뱅킹을 웹으로 쓰던 분들이 해당돼요.",
-    "pts": [
-     "그동안 MAE 앱과 셀프서비스 기기로는 계속 거래할 수 있고, 지점도 평소처럼 문을 열어요",
-     "앞서 메이뱅크는 2027년 1월 4일까지 매일 밤 10시부터 다음 날 오전 8시까지 웹사이트 정기 점검이 있다며 거래를 미리 계획하라고 안내했어요",
-     "도움이 필요하면 메이뱅크 그룹 고객센터 1‑300‑88‑6688로 연락하면 돼요"
-    ],
-    "info": [
-     [
-      "언제",
-      "12월 26일 오전 8시까지"
-     ],
-     [
-      "대체",
-      "MAE 앱 · 셀프서비스 기기 · 지점"
-     ],
-     [
-      "문의",
-      "1‑300‑88‑6688"
-     ]
-    ],
-    "src": "Malay Mail (Bernama) · 12.24",
-    "url": "https://www.malaymail.com/news/money/2026/12/24/maybank2u-website-to-remain-unavailable-until-8am-on-dec-26-as-precaution-amid-cyber-incidents/248308"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "축제 · 음식",
-    "icon": "bowl",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 28h52q0 24-26 24T10 28z\"/><ellipse cx=\"36\" cy=\"28\" rx=\"26\" ry=\"6\"/><path d=\"M46 14q8-6 16 0q-2 5-8 5q-6-1-8-5z\"/></g><g stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 28h52q0 24-26 24T10 28z\" fill=\"#B9693A\"/><path d=\"M16 38q20 6 40 0\" fill=\"none\" stroke=\"#8C4A22\" stroke-width=\"1.3\"/><ellipse cx=\"36\" cy=\"28\" rx=\"26\" ry=\"6\" fill=\"#C8553D\"/><ellipse cx=\"36\" cy=\"28\" rx=\"20\" ry=\"3.8\" fill=\"#D9683F\" stroke=\"none\"/><circle cx=\"28\" cy=\"28\" r=\"2\" fill=\"#F2CF6B\" stroke-width=\"1\"/><circle cx=\"40\" cy=\"27\" r=\"1.8\" fill=\"#F2CF6B\" stroke-width=\"1\"/><path d=\"M46 14q8-6 16 0q-2 5-8 5q-6-1-8-5z\" fill=\"#D93A2B\"/><path d=\"M62 14q2-3 5-3\" fill=\"none\" stroke=\"#2F6B5A\" stroke-width=\"2\"/><path d=\"M24 20q-2-4 1-7M32 19q-2-4 1-7\" fill=\"none\" stroke=\"#C9B79E\" stroke-width=\"1.6\"/></g>"
-    },
-    "title": "믈라카 포르투갈 마을의 크리스마스, 데빌 커리",
-    "titleEn": "Devil Curry and Christmas Lights in Melaka's Portuguese Settlement",
-    "lead": "믈라카 우중파시르의 포르투갈 정착촌이 크리스마스 불빛으로 반짝이며 가족이 모이는 명절을 준비하고 있다고 말레이메일이 베르나마 기사로 전했어요. 이 마을에는 크리스마스에 특히 즐겨 먹는 아주 매운 전통 음식 ‘카리 데발(데빌 커리)’이 있대요.",
-    "pts": [
-     "이 마을에서 나고 자란 제라드 드 코스타(62) 씨는 올해 집에 새 크리스마스 전구를 다는 데 3,000링깃 가까이 썼고, 주민들은 보통 11월 중순에 장식을 시작해 12월 21일까지 마친대요",
-     "손이 많이 가는 또 다른 전통 음식 ‘펭(Feng)’은 점점 보기 드물어지고 있대요",
-     "윌리엄 존 드 실바(28) 씨는 주민들이 음식을 하나씩 가져오는 포틀럭을 열고 방문객도 함께할 수 있다고 했어요"
-    ],
-    "info": [
-     [
-      "어디",
-      "포르투갈 정착촌, 우중파시르, 믈라카"
-     ],
-     [
-      "대표 음식",
-      "카리 데발 (데빌 커리)"
-     ]
-    ],
-    "src": "Malay Mail (Bernama) · 12.24",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/24/devil-curry-on-the-table-christmas-lights-everywhere-melakas-portuguese-settlement-celebrates-in-style/248318"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "여행 · 교통",
-    "icon": "bus",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M18 50V22q0-12 18-12t18 12v28z\"/><path d=\"M14 54h44\"/></g><g stroke=\"#2B3A4A\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M18 50V22q0-12 18-12t18 12v28z\" fill=\"#F4F6F8\"/><path d=\"M22 26q0-10 14-10t14 10v6H22z\" fill=\"#3A5A78\"/><path d=\"M18 38h36\" stroke=\"#2E8FB8\" stroke-width=\"3\"/><circle cx=\"25\" cy=\"44\" r=\"2.4\" fill=\"#F2CF6B\"/><circle cx=\"47\" cy=\"44\" r=\"2.4\" fill=\"#F2CF6B\"/><path d=\"M14 54h44\" stroke-width=\"2.4\"/><path d=\"M24 50l-4 4M48 50l4 4\" /></g><path d=\"M26 22q4-3 8-3\" fill=\"none\" stroke=\"#A9D9EC\" stroke-width=\"1.6\" stroke-linecap=\"round\"/>"
-    },
-    "title": "ECRL 코타바루역 공식 개장",
-    "titleEn": "Kelantan Sultan Opens the ECRL's Kota Bharu Station",
-    "lead": "클란탄의 술탄 무하맛 5세가 12월 23일 동해안철도(ECRL) 코타바루역을 공식 개장했다고 말레이메일이 베르나마를 인용해 전했어요. 술탄은 곰박 통합교통터미널에서 ECRL을 타고 코타바루까지 왔어요.",
-    "pts": [
-     "곰박에서 코타바루까지는 약 3시간 30분이 걸렸어요",
-     "말레이시아 레일 링크(MRL) 회장이자 정부 수석비서관(Chief Secretary)인 샴술 아즈리 아부 바카르는 이 철도가 클란탄 관광을 키우고 교역 기회를 열 것이라고 했어요",
-     "그는 특히 파사르 시티 카디자와 와캅 체 예 야시장 주변의 홈스테이, 호텔, 식당이 혜택을 볼 것으로 기대했어요"
-    ],
-    "info": [
-     [
-      "개장",
-      "12월 23일"
-     ],
-     [
-      "구간",
-      "곰박 ITT → 코타바루, 약 3시간 30분"
-     ]
-    ],
-    "src": "Malay Mail (Bernama) · 12.24",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/24/all-aboard-for-kota-bharu-kelantan-sultan-opens-ecrl-station-as-tourism-hopes-rise/248269"
-   },
-   {
-    "region": "말레이시아",
-    "tag": "교통 · 명절",
-    "icon": "lantern",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M8 20h40v6a4 4 0 0 0 0 8v6H8v-6a4 4 0 0 0 0-8z\"/><path d=\"M56 8v6\"/><ellipse cx=\"56\" cy=\"30\" rx=\"10\" ry=\"13\"/><path d=\"M56 43v8\"/></g><g stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M8 20h40v6a4 4 0 0 0 0 8v6H8v-6a4 4 0 0 0 0-8z\" fill=\"#F5E4BA\"/><path d=\"M36 21v18\" stroke-dasharray=\"2 2\" stroke-width=\"1.2\"/><path d=\"M13 26h16M13 31h12M13 36h14\" stroke=\"#B9A27A\" stroke-width=\"1.4\"/><path d=\"M56 8v6\"/><ellipse cx=\"56\" cy=\"30\" rx=\"10\" ry=\"13\" fill=\"#C8553D\"/><path d=\"M56 17v26M50 19q-4 11 0 22M62 19q4 11 0 22\" fill=\"none\" stroke=\"#8A2E1E\" stroke-width=\"1.1\"/><rect x=\"51\" y=\"14\" width=\"10\" height=\"3.5\" rx=\"1\" fill=\"#E0B44A\"/><rect x=\"51\" y=\"42.5\" width=\"10\" height=\"3.5\" rx=\"1\" fill=\"#E0B44A\"/><path d=\"M56 46v6M53.5 52h5\" stroke=\"#E0B44A\" stroke-width=\"1.6\"/></g>"
-    },
-    "title": "설 연휴 기차 12편 추가, 29일 정오 예매",
-    "titleEn": "KTMB Adds 12 Chinese New Year Trains, Tickets on Sale Dec 29",
-    "lead": "말레이시아 철도공사(KTMB)가 2027년 설(춘절)을 맞아 2월 2일부터 14일까지 ETS와 EMUPlus 열차 12편을 더 운행한다고 말레이메일이 베르나마를 인용해 전했어요. JB 센트럴–이포–JB 센트럴 노선도 새로 생겨요.",
-    "pts": [
-     "추가 열차표는 12월 29일 정오부터 팔아요",
-     "13일 동안 좌석은 27만 2,232석으로, 2026년 같은 기간보다 43% 많아요",
-     "ETS 하루 운행은 44편에서 월~목 50편, 금~일 58편으로 늘어요"
-    ],
-    "info": [
-     [
-      "운행",
-      "2027년 2월 2~14일"
-     ],
-     [
-      "예매",
-      "12월 29일 정오부터"
-     ]
-    ],
-    "src": "Malay Mail (Bernama) · 12.24",
-    "url": "https://www.malaymail.com/news/malaysia/2026/12/24/heading-home-for-chinese-new-year-ktmb-adds-12-train-services-tickets-go-on-sale-dec-29/248390"
-   },
-   {
-    "region": "세계",
-    "tag": "시험 일정",
-    "icon": "school",
-    "art": {
-     "vb": "0 0 72 62",
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"8\" y=\"12\" width=\"34\" height=\"42\" rx=\"2\"/><rect x=\"38\" y=\"20\" width=\"26\" height=\"24\" rx=\"2\"/></g><g stroke=\"#4A2E1A\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"8\" y=\"12\" width=\"34\" height=\"42\" rx=\"2\" fill=\"#FFFDF5\"/><path d=\"M13 19h20\" stroke=\"#3A6EA5\" stroke-width=\"2\"/><path d=\"M13 27h22M13 33h22M13 39h18M13 45h20\" stroke=\"#B9A27A\" stroke-width=\"1.3\"/><rect x=\"38\" y=\"20\" width=\"26\" height=\"24\" rx=\"2\" fill=\"#fff\"/><path d=\"M38 20h26v6H38z\" fill=\"#C8553D\"/><path d=\"M44 17v6M58 17v6\" stroke-width=\"1.8\"/><g fill=\"#B9A27A\" stroke=\"none\"><circle cx=\"44\" cy=\"31\" r=\"1.4\"/><circle cx=\"51\" cy=\"31\" r=\"1.4\"/><circle cx=\"58\" cy=\"31\" r=\"1.4\"/><circle cx=\"44\" cy=\"38\" r=\"1.4\"/><circle cx=\"58\" cy=\"38\" r=\"1.4\"/></g><circle cx=\"51\" cy=\"38\" r=\"3\" fill=\"none\" stroke=\"#C8553D\" stroke-width=\"1.4\"/></g>"
-    },
-    "title": "에드엑셀 IAL 1월 시험, 1월 8일 시작",
-    "titleEn": "Pearson Edexcel International A Level January 2027 Exams Start January 8",
-    "lead": "피어슨 에드엑셀이 2027년 1월 인터내셔널 A레벨(IAL) 최종 시험 시간표를 공식 안내하고 있어요. 1월 8일 금요일에 시작해 1월 25일 월요일에 끝나요.",
-    "pts": [
-     "1월 8일(금)에는 영어(English Language) 1단원과 수학 P1(오전), 생물 1단원(오후) 시험이 있어요",
-     "1월 11일(월)에는 화학 1단원(오전), 물리 1단원과 경제 1단원(오후) 시험이 있어요",
-     "마지막 날인 1월 25일(월) 오후에는 심리학 4단원과 수학 M3 시험이 있고, 모든 시험은 시간표에 적힌 날짜와 시간에 봐야 해요"
-    ],
-    "info": [
-     [
-      "대상",
-      "2027년 1월 IAL 응시생"
-     ],
-     [
-      "기간",
-      "1월 8일 ~ 1월 25일"
-     ],
-     [
-      "확인",
-      "시험 시작 시각은 국제 센터용 시작 시각 안내와 응시 센터 시간표"
-     ]
-    ],
-    "src": "Pearson 공식 안내",
-    "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables-for-International-Advanced-Levels/ial-january-2027-final.pdf"
-   },
-   {
-    "region": "세계",
-    "tag": "우주",
-    "icon": "plane",
-    "art": {
-     "vb": "0 0 66 92",
-     "tall": true,
-     "svg": "<g fill=\"#fff\" stroke=\"#fff\" stroke-width=\"7.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M33 8q8 8 8 22v40H25V30q0-14 8-22z\"/><path d=\"M25 62l-6 10h28l-6-10z\"/><rect x=\"48\" y=\"14\" width=\"8\" height=\"70\"/><path d=\"M48 44H38M48 52H38\"/></g><g stroke=\"#2B3A4A\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"48\" y=\"14\" width=\"8\" height=\"70\" fill=\"#9FAAB0\"/><path d=\"M48 24l8 8M56 24l-8 8M48 40l8 8M56 40l-8 8M48 56l8 8M56 56l-8 8M48 70l8 8M56 70l-8 8\" stroke-width=\"1\"/><path d=\"M33 8q8 8 8 22v40H25V30q0-14 8-22z\" fill=\"#E4E8EC\"/><path d=\"M25 30h16\" stroke=\"#9FAAB0\"/><path d=\"M25 62l-6 10h28l-6-10z\" fill=\"#B8C0C8\"/><path d=\"M48 44H39M48 52H39\" stroke=\"#4A5560\" stroke-width=\"3\"/><circle cx=\"33\" cy=\"20\" r=\"2.6\" fill=\"#A9D9EC\"/><path d=\"M27 76l-2 6M33 76v8M39 76l2 6\" stroke=\"#F2A65A\" stroke-width=\"2.2\"/></g><path d=\"M29 34v24\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\".8\"/>"
-    },
-    "title": "스페이스X, 스타십을 통째로 되찾다",
-    "titleEn": "SpaceX Recovers an Entire Starship Rocket for the First Time",
-    "lead": "스페이스X 스타십의 상단 우주선이 12월 22일 미국 텍사스 보카치카의 스타베이스 발사탑 팔에 붙잡혀 내려앉았다고 말레이메일이 AFP 기사로 전했어요. 하루 전 내려온 부스터에 이어, 궤도 로켓 전체를 되찾은 첫 사례라고 해요.",
-    "pts": [
-     "16번째 시험 비행으로, 부스터는 발사 몇 분 뒤 발사대로 돌아와 발사탑의 두 팔에 잡혔어요",
-     "상단 우주선은 궤도에 올라 스타링크 위성 24기를 내보냈고, 돌아올 때 속도는 시속 2만 6,000km가 넘었어요",
-     "약 1만 9,000장의 열 차폐 타일 가운데 2장이 발사 때 떨어졌지만 착륙을 멈출 정도는 아니었고, 다음 17번째 비행은 처음으로 플로리다에서 발사돼요"
-    ],
-    "info": [
-     [
-      "어디",
-      "스타베이스, 텍사스 보카치카"
-     ],
-     [
-      "비행",
-      "16번째 시험 비행"
-     ]
-    ],
-    "src": "Malay Mail (AFP) · 12.23",
-    "url": "https://www.malaymail.com/news/world/2026/12/23/spacex-recovers-entire-starship-rocket-for-first-time-landing-upper-stage-a-day-after-booster/248158"
-   }
-  ],
-  "trend": {
-   "title": "틱톡 보고 바탐으로, 연말 가족 여행 북적",
-   "titleEn": "TikTok Buzz and Affordable Getaways Send Malaysian Families to Batam",
-   "asOf": "2026년 12월 24일 보도 기준",
-   "body": "연말 학교 방학과 크리스마스 연휴를 맞아 인도네시아 바탐으로 떠나는 말레이시아 가족이 늘었다고 말레이메일이 베르나마를 인용해 보도했습니다. 조호르바루 파시르구당 페리 터미널은 이른 아침부터 아이와 짐을 든 가족들로 붐볐습니다.",
-   "points": [
-    "파시르구당 여객터미널 측은 승객 수가 평소의 약 세 배이며, 12월 24일 약 1,500명, 25일 약 2,000명이 바탐으로 떠날 것으로 예상하고 페리 운항을 두 배로 늘렸다고 밝혔습니다.",
-    "11명 가족과 사흘 일정으로 떠난 다르시니 무니안디(23) 씨는 틱톡과 소셜미디어를 보고 바탐을 골랐고, 페리·호텔·식사를 묶은 여행사 패키지를 이용했습니다.",
-    "셀랑오르 암팡에서 온 로샤이마 라자트(44) 씨는 가깝고 오가기 쉬우며 비용이 합리적이라 바탐을 택했고, 일정을 직접 짜고 현지 기사를 고용했습니다.",
-    "인도네시아도 학교 방학이 시작되면서 바탐에서 말레이시아로 들어오는 승객도 늘었습니다."
-   ],
-   "src": [
-    [
-     "Malay Mail (2026.12.24)",
-     "https://www.malaymail.com/news/malaysia/2026/12/24/tiktok-buzz-affordable-getaways-put-batam-on-malaysian-families-year-end-holiday-list/248338"
-    ]
-   ]
-  },
-  "life": {
-   "title": "믈라카의 또 다른 말, ‘파피아 크리스탕’",
-   "titleEn": "Papia Kristang: Melaka's Other Mother Tongue",
-   "intro": "믈라카의 포르투갈계 크리스탕 공동체에는 그들만의 말이 있어요. 크리스마스에 포르투갈 정착촌을 찾는다면, 그 마을의 뿌리가 된 이 언어를 조금 알고 가면 좋아요.",
-   "tips": [
-    [
-     "1511년 이후에 생긴 말",
-     "크리스탕어는 1511년 포르투갈 제국이 믈라카를 정복한 뒤 생겨난 크레올이에요. 포르투갈어 어휘가 바탕이고, 말레이어와 중국어, 인도 언어 등에서 온 말도 섞여 있어요."
-    ],
-    [
-     "이름의 뜻",
-     "‘파피아 크리스탕’은 포르투갈어 papear cristão(‘기독교도의 말’)에서 왔어요. 믈라카에서는 링구 마이(Linggu Mai, ‘모국어’)나 그냥 파피아라고도 불러요."
-    ],
-    [
-     "몇 마디 익혀 두기",
-     "엄마는 mai, 아빠는 pai, 아침 인사는 bong pamiang이에요. 비는 포르투갈어 chuva에서 온 chua라고 해요."
-    ],
-    [
-     "벨라칸도 크리스탕어에",
-     "새우 페이스트를 뜻하는 belacã(blacan)은 말레이어 belacan에서 왔어요. 말레이시아 부엌의 말이 이 언어에도 들어가 있는 셈이에요."
-    ],
-    [
-     "지켜 가는 언어",
-     "크리스탕어는 유네스코 『세계 위기 언어 지도』에서 ‘심각한 위기(Severely Endangered)’로 분류돼요. 조앤 마가렛 마벡은 교재와 표현집, 희곡을 써서 이 말을 지키는 데 힘을 보탰어요."
-    ]
-   ],
-   "src": [
-    [
-     "Wikipedia: Kristang language",
-     "https://en.wikipedia.org/wiki/Kristang_language"
-    ]
-   ]
-  },
-  "music": {
-   "title": "크리스마스니까 (Because It's Christmas)",
-   "artist": "성시경·박효신·이석훈·서인국·빅스 (Sung Si-kyung, Park Hyo-shin, Lee Seok-hoon, Seo In-guk, VIXX)",
-   "year": "2012",
-   "mood": "다 같이 모인 크리스마스 오후",
-   "why": "젤리피쉬엔터테인먼트 가수들이 ‘젤리 크리스마스 2012’로 함께 부른 캐럴로, 2012년 12월에 나와 가온 디지털 차트 1위에 올랐어요. 서로 다른 목소리가 차례로 이어지다 한데 모이는 경쾌한 노래라, 가족이나 친구들과 둘러앉은 크리스마스 오후에 틀어 두기 좋아요.",
-   "query": "크리스마스니까 성시경 박효신 이석훈 서인국 빅스"
-  },
-  "shows": {
-   "intro": "쿠알라룸푸르와 클랑밸리에서 지금 볼 수 있거나 곧 열리는 전시와 공연입니다.",
-   "items": [
-    {
-     "kind": "전시",
-     "title": "오늘까지 이 땅을 누리며 (until today to enjoy this land)",
-     "when": "12월 13일 ~ 2027년 5월 9일",
-     "where": "일함 갤러리 (ILHAM Gallery) 5층, 쿠알라룸푸르",
-     "memo": "네팔의 칼라 쿨로(Kalā Kulo)와 함께 꾸민 전시로, 여러 작가와 그룹이 가족의 기억과 삶의 경험을 바탕으로 거의 두 세기에 걸친 이주와 이산을 풀어냅니다.",
-     "url": "https://ilhamgallery.com/exhibitions/until-today/"
-    },
-    {
-     "kind": "전시",
-     "title": "쉬자웨이: 시간이 흐를수록 늘 모호한 (Chia-Wei Hsu: Always Ambiguous With the Passage of Time)",
-     "when": "2027년 2월 28일까지",
-     "where": "일함 갤러리 (ILHAM Gallery) 3층, 쿠알라룸푸르",
-     "memo": "대만 작가 쉬자웨이가 영상, 가상현실, 3D 프린팅, 인터랙티브 AI, 드론 영상 등으로 동남아시아와 대만의 역사와 일상, 생태, 시간을 다룬 작품을 선보입니다.",
-     "url": "https://ilhamgallery.com/exhibitions/chiaweihsu/"
-    },
-    {
-     "kind": "전시",
-     "title": "피플 텍스타일 (People Textile · Kedai Kain People)",
-     "when": "12월 31일까지",
-     "where": "피플 텍스타일 가게, 페탈링 스트리트, 쿠알라룸푸르",
-     "memo": "올해 말 문을 닫는 50년 넘은 옷감 가게의 역사를 일본국제교류기금 쿠알라룸푸르와 디자인팀 INKAA가 사진, 영상, 인터뷰, 소량 컬렉션, 책자로 기록한 전시입니다.",
-     "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/19/the-final-chapter-for-decades-old-people-textile-on-petaling-street"
-    },
-    {
-     "kind": "전시",
-     "title": "1MDB: 소유를 넘어 (1MDB: Beyond Ownership)",
-     "when": "2027년 5월 1일까지, 매일 오전 9시~오후 5시",
-     "where": "국립미술관 (National Art Gallery) 갤러리 2B, 쿠알라룸푸르",
-     "memo": "1MDB 사건과 관련된 미술품 가운데 파블로 피카소, 모리스 위트릴로, 발튀스, 호안 미로의 작품 네 점을 선보이며, 국립미술관 숍에서 RM5짜리 엽서를 사면 관람할 수 있습니다.",
-     "url": "https://bernama.com/en/news.php?id=2645073"
-    },
-    {
-     "kind": "전시",
-     "title": "아트마스 2026: 팝업 아티잔 갤러리 (ARTMAS 2026: Pop-up Artisan Gallery)",
-     "when": "12월 14일 ~ 27일",
-     "where": "라라포트 쿠알라룸푸르 (LaLaport Kuala Lumpur) 메인 아트리움",
-     "memo": "A4 아트 갤러리가 기획한 전시로, 말레이시아·인도네시아·독일·일본 작가 24명이 일러스트와 현대미술 작품을 쇼핑몰 한가운데에서 선보입니다.",
-     "url": "https://www.businesstoday.com.my/2026/12/18/view-art-in-a-whole-new-way-at-artmas-2026/"
-    },
-    {
-     "kind": "K팝",
-     "title": "보이넥스트도어 투어 ‘노크 온 Vol.2’ 쿠알라룸푸르 (BOYNEXTDOOR TOUR 'KNOCK ON Vol.2')",
-     "when": "12월 26일(토) 오후 5시",
-     "where": "유니파이 아레나 (Unifi Arena), 부킷잘릴",
-     "memo": "6인조 보이그룹 보이넥스트도어의 첫 말레이시아 공연으로, 더 선은 이번 쿠알라룸푸르 공연이 그룹의 2026년 투어 일정의 마지막 무대라고 전했습니다.",
-     "url": "https://thesun.my/lifestyle/entertainment/boynextdoor-kualalumpur-december/"
-    },
-    {
-     "kind": "클래식",
-     "title": "투나잇 위드 더 3 테너 (Tonight with the 3 Tenors)",
-     "when": "2027년 1월 15~16일 오후 8시 30분, 17일 오후 3시",
-     "where": "KLPac 펜타스 1 (Pentas 1)",
-     "memo": "테너 솔로몬 총, 탄치셴, 구이푸천이 klpac 오케스트라(지휘 리콕렁)와 함께 푸치니 아리아, 이탈리아 노래, 『레 미제라블』과 『체스』의 곡 등을 부르는 95분(휴식 15분 포함) 공연으로, klpac의 2027년 첫 기금 마련 공연입니다.",
-     "url": "https://www.klpac.org/shows/tonight-with-the-3-tenors/"
-    }
-   ]
-  },
-  "fact": {
-   "title": "1914년 크리스마스, 참호 사이의 휴전",
-   "titleEn": "Christmas 1914: The Truce in the Trenches",
-   "body": "제1차 세계대전 중이던 1914년 12월 24일부터 26일까지, 서부 전선 곳곳에서 영국군과 독일군 병사들이 공식 명령 없이 스스로 총을 내려놓았습니다. 독일군이 참호에 촛불과 크리스마스트리를 세우고 캐럴을 부르자 영국군도 캐럴로 답했고, 병사들은 서로 인사를 외친 뒤 두 진영 사이의 무인지대로 걸어 나왔습니다. 이 비공식 휴전에는 약 10만 명의 영국군과 독일군이 참여했습니다.",
-   "more": [
-    "병사들은 음식, 담배, 술, 단추, 모자 같은 작은 선물을 주고받았고, 전사자를 함께 수습해 합동 장례를 치르기도 했습니다.",
-    "교황 베네딕토 15세가 1914년 12월 7일 공식 휴전을 요청했지만 양측 모두 받아들이지 않았습니다.",
-    "1915년에도 일부 부대가 휴전을 했지만, 지휘관들의 엄격한 금지 명령으로 훨씬 드물었습니다."
-   ],
-   "src": [
-    [
-     "Wikipedia: Christmas truce",
-     "https://en.wikipedia.org/wiki/Christmas_truce"
-    ]
-   ]
-  }
  }
 ].filter(d => !d._drop);
 /* ===== /DAYS ===== */
@@ -3610,6 +3626,7 @@ render();
   start();
 })();
 </script>
+
 
 </body>
 </html>
